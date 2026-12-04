@@ -1,0 +1,770 @@
+771	drop	-	Tötungswunsch	-	-
+772	keep	lame	Freundesurlaub	-	-
+773	keep	sixteen	Eltern beleidigt	-	-
+774	edit	sixteen	Etwas mit jemandem aus der Runde	-	Ich hab noch nie etwas mit jemandem aus dieser Runde gehabt.
+775	keep	sixteen	Sex am See	-	-
+776	drop	-	Flugreise	-	-
+777	drop	-	Ferienfreizeit	-	-
+778	keep	lame	Nach der Nummer gefragt	-	-
+779	keep	lame	Baum umarmt	-	-
+780	drop	-	App-Vorschlag	-	-
+781	keep	sixteen	Sex im Freundeskreis	-	-
+782	keep	lame	Krokodil gegessen	-	-
+783	keep	sixteen	Etwas in der Beziehung verheimlicht	-	-
+784	keep	sixteen	Handschellen beim Sex	-	-
+785	keep	sixteen	Chefbeleidigung mitgehört	-	-
+786	keep	sixteen	Mit bester Freundin rumgemacht	-	-
+787	keep	naughty	Aus einem Bauchnabel getrunken	-	-
+788	keep	lame	Glatze gehabt	-	-
+789	keep	lame	Beziehung unter zwei Wochen	-	-
+790	edit	naughty	Bauchnabelfussel entfernt	-	Ich hab noch nie einen Fussel aus meinem Bauchnabel geholt.
+791	keep	naughty	Nach dem Po-Kratzen geschnuppert	-	-
+792	keep	naughty	Popel am Möbel abgestreift	-	-
+793	keep	naughty	Penis als Helikopter	-	-
+794	keep	sixteen	Für Pornos bezahlt	-	-
+795	keep	sixteen	Pornoseitenkonto	-	-
+796	keep	naughty	Füße ablecken lassen	-	-
+797	merge	naughty	Füße abgeleckt	796	-
+798	keep	naughty	Ohrenschmalz probiert	-	-
+799	keep	naughty	Eigenes Sperma probiert	-	-
+800	keep	naughty	Haarbürste anal benutzt	-	-
+801	keep	naughty	Oralsex im Flugzeug	-	-
+802	merge	naughty	Popel gegessen	610	-
+803	keep	sixteen	Auf Single-Status gewartet	-	-
+804	keep	lame	Geliehenes nicht zurückgegeben	-	-
+805	keep	lame	Große Klappe bereut	-	-
+806	drop	-	Eine Woche täglich getrunken	-	-
+807	drop	-	Substanzproblem befürchtet	-	-
+808	keep	naughty	Zu Hentai masturbiert	-	-
+809	keep	sixteen	Porno mit zwei Männern gesehen	-	-
+810	drop	-	Unspezifisches sexuelles Experiment	-	-
+811	edit	sixteen	Sex in der Öffentlichkeit	-	Ich hab noch nie an einem öffentlichen Ort Sex gehabt.
+812	keep	sixteen	Sex in der Sauna	-	-
+813	keep	sixteen	Sex im Pool	-	-
+814	keep	naughty	Furz als Sprachnachricht	-	-
+815	keep	naughty	Stinkender heimlicher Furz	-	-
+816	keep	naughty	Beim Oralsex geschluckt	-	-
+817	keep	lame	Für jemanden getanzt	-	-
+818	drop	-	Jemanden ernsthaft geschlagen	-	-
+819	keep	lame	Ex-Beziehung bereut	-	-
+820	keep	lame	Eltern angelogen	-	-
+821	keep	naughty	Furz abgestritten	-	-
+822	merge	naughty	In der Dusche gepinkelt	38	-
+823	drop	-	Unter der Dusche gefurzt	-	-
+824	keep	naughty	Nach dem Furz Unterwäsche geprüft	-	-
+825	keep	lame	Andere Person rasiert	-	-
+826	merge	naughty	Fremde Zahnbürste benutzt	611	-
+827	keep	naughty	Vor eigenem Furz geekelt	-	-
+828	keep	sixteen	Ohne Unterwäsche rausgegangen	-	-
+829	keep	sixteen	Sexspielzeug zu zweit	-	-
+830	keep	sixteen	Sexspielzeug allein	-	-
+831	keep	naughty	Ins Schwimmbecken gepinkelt	-	-
+832	drop	-	Öffentlich masturbiert	-	-
+833	keep	lame	Führerschein verloren	-	-
+834	drop	-	Betrunken am Steuer	-	-
+835	edit	sixteen	Sextraum über Mitspieler	-	Ich hab noch nie einen heißen Traum von jemandem aus dieser Runde gehabt.
+836	drop	-	Kind geschlagen	-	-
+837	drop	-	Stolz auf eigenen Furz	-	-
+838	keep	sixteen	Fetisch verraten	-	-
+839	keep	lame	Verabredung mit Ausrede abgesagt	-	-
+840	drop	-	Jemandem den Tod gewünscht	-	-
+841	keep	lame	Streit aus Langeweile provoziert	-	-
+842	keep	lame	Korb bekommen	-	-
+843	keep	sixteen	Fremde Unterwäsche getragen	-	-
+844	keep	lame	Fremden Rasierer benutzt	-	-
+845	edit	lame	Blaugemacht	-	Ich hab noch nie blau gemacht.
+846	drop	-	Erpressung	-	-
+847	keep	sixteen	Drogen ausprobiert	-	-
+848	drop	-	Über den Tod nachgedacht	-	-
+849	keep	lame	Körpertausch gewünscht	-	-
+850	keep	sixteen	Eltern bestohlen	-	-
+851	keep	lame	Geliehenes Geld nicht zurückgezahlt	-	-
+852	keep	sixteen	Trotz Beziehung auf jemand anderen gestanden	-	-
+853	keep	sixteen	Online Streit angefangen	-	-
+854	drop	-	Mobbing	-	-
+855	keep	lame	Eigener Witz kam nicht an	-	-
+856	drop	-	Leiche gesehen	-	-
+857	drop	-	Tierpornografie	-	-
+858	edit	sixteen	Partner nicht der eigene Typ	-	Ich hab noch nie jemanden gedatet, der eigentlich gar nicht mein Typ war.
+859	keep	naughty	Gemüse als Sexspielzeug	-	-
+860	keep	naughty	Körperflüssigkeit ins Auge	-	-
+861	keep	sixteen	Beim Sex aufs Ende gewartet	-	-
+862	merge	sixteen	Sextraum über Mitspieler	835	-
+863	keep	sixteen	Elternanruf beim Sex weggedrückt	-	-
+864	edit	sixteen	Zahl der Sexpartner beschönigt	-	Ich hab noch nie über die Anzahl meiner Sexualpartner gelogen.
+865	keep	naughty	Beim Oralsex geekelt	-	-
+866	merge	sixteen	Sex im Elternbett	51	-
+867	drop	-	Sex mit Lehrperson	-	-
+868	drop	-	Sex mit Verwandten	-	-
+869	merge	sixteen	Sex mit jemandem aus der Runde	774	-
+870	keep	sixteen	Privaten Porno gedreht	-	-
+871	edit	sixteen	Sex ohne Kondom	-	Ich hab noch nie Sex ohne Kondom gehabt.
+872	keep	sixteen	Ans Fremdgehen gedacht	-	-
+873	drop	-	Schwangerschaft verursacht	-	-
+874	drop	-	Sex wegen Aussehen abgestritten	-	-
+875	edit	sixteen	Etwas mit Geschwister aus der Runde	-	Ich hab noch nie etwas mit dem Bruder oder der Schwester von jemandem aus dieser Runde gehabt.
+876	keep	sixteen	Sex mit mehreren an einem Abend	-	-
+877	keep	sixteen	Sex mit dem Ex	-	-
+878	keep	sixteen	Eigenen Pornogeschmack hinterfragt	-	-
+879	keep	sixteen	Auf Füße gestanden	-	-
+880	drop	-	Beim Sex belauscht oder beobachtet	-	-
+881	keep	sixteen	Bekannte Person auf Pornoseite	-	-
+882	drop	-	Sex mit minderjähriger Person	-	-
+883	drop	-	Genitalien verspottet	-	-
+884	keep	sixteen	Betrunken Straßenschild geklaut	-	-
+885	drop	-	Betrunken Knochen gebrochen	-	-
+886	keep	naughty	Beim Vorglühen gekotzt	-	-
+887	drop	-	Unspezifischer Ärger mit Polizei	-	-
+888	keep	sixteen	Barrechnung geprellt	-	-
+889	drop	-	Kettenrauchen	-	-
+890	drop	-	Drogen gekauft	-	-
+891	drop	-	Harte Drogen genommen	-	-
+892	keep	lame	Krankmeldung aus Faulheit	-	-
+893	keep	sixteen	Date für Gratisessen	-	-
+894	keep	lame	Fremde Hausarbeit abgegeben	-	-
+895	keep	sixteen	Aus dem Club geflogen	-	-
+896	merge	sixteen	Geld von Eltern geklaut	850	-
+897	keep	lame	Online teurer weiterverkauft	-	-
+898	drop	-	Sonntags getrunken	-	-
+899	keep	sixteen	Fremdgegangen	-	-
+900	keep	sixteen	Gestrippt	-	-
+901	keep	sixteen	Kleidung beim One-Night-Stand vergessen	-	-
+902	keep	lame	Auf TikTok viral gehen wollen	-	-
+903	keep	sixteen	Nach Partynacht draußen aufgewacht	-	-
+904	keep	lame	Zoom-Störung vorgetäuscht	-	-
+905	keep	lame	Dreimal am Tag Essen bestellt	-	-
+906	keep	naughty	Getränk nach Erbrechen nie wieder angerührt	-	-
+907	drop	-	Betrunken Auto gefahren	-	-
+908	merge	sixteen	Liebe vorgetäuscht	262	-
+909	edit	sixteen	Ex online ausgekundschaftet	-	Ich hab noch nie heimlich das Profil meiner Ex oder meines Ex durchstöbert.
+910	keep	lame	Nachricht absichtlich unbeantwortet	-	-
+911	merge	sixteen	Getragene Kleidung zurückgegeben	67	-
+912	merge	sixteen	Falsches Alter beim Flirten	84	-
+913	merge	lame	Flugangst mit Alkohol gedämpft	166	-
+914	drop	-	Aus Rache etwas zerstört	-	-
+915	drop	-	Unspezifische Dauerblamage	-	-
+916	keep	lame	Eigene Schuld abgewälzt	-	-
+917	merge	lame	Gesang vor imaginärem Publikum	180	-
+918	merge	sixteen	Geld auf der Straße gefunden	40	-
+919	keep	lame	Schlange angefasst	-	-
+920	keep	lame	Tag im Schlafanzug	-	-
+921	keep	lame	Vor Angst gezittert	-	-
+922	merge	naughty	Fremde Zahnbürste benutzt	611	-
+923	merge	naughty	Ins Schwimmbecken gepinkelt	831	-
+924	keep	lame	Beim Zahnarzt geweint	-	-
+925	keep	sixteen	Eifersuchtsszene	-	-
+926	merge	lame	Ex-Beziehung bereut	819	-
+927	keep	lame	Horrorfilm allein geschaut	-	-
+928	merge	sixteen	Betrunken etwas verloren	568	-
+929	merge	lame	Strafzettel bekommen	10	-
+930	drop	-	Alkoholbedingter Blackout	-	-
+931	edit	lame	Vom Rad gefallen	-	Ich bin noch nie vom Fahrrad gefallen.
+932	drop	-	Unspezifischer Wutanfall	-	-
+933	merge	lame	Betrunken gespielt	132	-
+934	keep	lame	Tagebuch geführt	-	-
+935	keep	lame	Aus Scham online bestellt	-	-
+936	drop	-	Unspezifischer Diebstahl	-	-
+937	keep	lame	Sich selbst gegoogelt	-	-
+938	merge	lame	Flug verpasst	17	-
+939	drop	-	Allein sturzbetrunken	-	-
+940	keep	sixteen	Aus Versehen jemanden nackt gesehen	-	-
+941	merge	lame	Korb beim Dating	842	-
+942	merge	lame	Bei Schwiegereltern unbeliebt	113	-
+943	keep	lame	Nach Trennung Freundschaft angeboten	-	-
+944	merge	sixteen	Ohne Unterwäsche rausgegangen	828	-
+945	drop	-	Schadenfreude bei schwerem Unglück	-	-
+946	keep	sixteen	Im Flugzeug rumgemacht	-	-
+947	keep	sixteen	FKK-Strand besucht	-	-
+948	keep	lame	Tattoo bereut	-	-
+949	keep	lame	Für Job gelogen	-	-
+950	keep	sixteen	Mit Polizei gegen Strafzettel geflirtet	-	-
+951	keep	lame	Namen des Dates vergessen	-	-
+952	edit	lame	Baby aus Höflichkeit gelobt	-	Ich hab noch nie ein Baby süß genannt, obwohl ich das gar nicht fand.
+953	drop	-	Handschellen ohne Kontext	-	-
+954	merge	sixteen	Benutzte Ware zurückgegeben	67	-
+955	edit	sixteen	Betrunken den Ex angerufen	-	Ich hab noch nie betrunken meine Ex oder meinen Ex angerufen.
+956	merge	lame	Sich selbst gegoogelt	937	-
+957	merge	lame	Nachricht an falsche Nummer	242	-
+958	keep	lame	Körperhaare mit Wachs entfernt	-	-
+959	merge	naughty	Fremde Zahnbürste heimlich benutzt	611	-
+960	edit	sixteen	Geschwister gleichzeitig gedatet	-	Ich hab noch nie zwei Geschwister gleichzeitig gedatet.
+961	keep	sixteen	Im Handy des Partners geschnüffelt	-	-
+962	edit	sixteen	Falsche Nummer gegeben	-	Ich hab noch nie jemandem absichtlich eine falsche Telefonnummer gegeben.
+963	keep	lame	Verletzung als Ausrede vorgetäuscht	-	-
+964	drop	-	Ohne Erinnerung fremd aufgewacht	-	-
+965	drop	-	Parkrempler mit Fahrerflucht	-	-
+966	keep	lame	Dating-Apps benutzt	-	-
+967	merge	sixteen	Fremde Unterwäsche getragen	843	-
+968	keep	sixteen	Vom Klo angerufen	-	-
+969	keep	lame	Tür im falschen Moment geöffnet	-	-
+970	drop	-	Mit vielen Kleidern geschlafen	-	-
+971	merge	lame	Peinliches Foto verschickt	164	-
+972	keep	lame	Ersten Schritt gemacht	-	-
+973	edit	lame	Heiratsantrag gemacht	-	Ich hab noch nie einen Heiratsantrag gemacht.
+974	drop	-	Online-Einkauf	-	-
+975	keep	lame	Promiposter aufgehängt	-	-
+976	drop	-	Krankenhaus nach peinlichem Unfall	-	-
+977	merge	sixteen	Trotz Beziehung an andere gedacht	852	-
+978	keep	lame	Romantisches Dinner vorbereitet	-	-
+979	keep	lame	Beim Küssen gelacht	-	-
+980	merge	lame	Im Kino eingeschlafen	70	-
+981	keep	sixteen	Beziehung ohne Liebe	-	-
+982	keep	lame	Sekt in der Badewanne	-	-
+983	drop	-	Für Partybegleitung bezahlt	-	-
+984	drop	-	Verliebt gewesen	-	-
+985	keep	lame	Schlechter Anmachspruch	-	-
+986	drop	-	Zwei Wochen ohne Date	-	-
+987	drop	-	Allein im Meer	-	-
+988	keep	sixteen	Beziehung mit großem Altersunterschied	-	-
+989	merge	sixteen	Liebe vorgetäuscht	262	-
+990	drop	-	Einladung abgelehnt	-	-
+991	keep	sixteen	Biss- oder Kratzspuren	-	-
+992	drop	-	Zehn Drinks probiert	-	-
+993	drop	-	Alle Wünsche besprochen	-	-
+994	keep	lame	Beim Date blamiert	-	-
+995	keep	lame	Alltagsprobleme beim ersten Date	-	-
+996	keep	lame	Liebeslied geschrieben	-	-
+997	keep	sixteen	Vor Mittag betrunken	-	-
+998	drop	-	Etwas gezeichnet	-	-
+999	keep	lame	Jemand schrieb Lied über mich	-	-
+1000	drop	-	Unspezifisch über eigene Identität gelogen	-	-
+1001	keep	lame	Unterschrift der Mutter gefälscht	-	-
+1002	merge	sixteen	Hund auf Schnauze geküsst	1401	-
+1003	keep	lame	Beim Spiel geschummelt	-	-
+1004	edit	lame	Chef fürs Konzert belogen	-	Ich hab noch nie meinen Chef oder meine Chefin angelogen, um auf ein Konzert zu gehen.
+1005	keep	sixteen	Im Dating-Profil gelogen	-	-
+1006	drop	-	Unspezifische Cheflüge	-	-
+1007	merge	sixteen	Partnerhandy heimlich benutzt	961	-
+1008	edit	lame	Geist gesehen	-	Ich hab noch nie geglaubt, einen Geist gesehen zu haben.
+1009	keep	lame	Geschenk zurückgegeben	-	-
+1010	keep	lame	Schnurrbart getragen	-	-
+1011	edit	lame	Promi getroffen	-	Ich hab noch nie einen Star kennengelernt.
+1012	drop	-	Kalorien gezählt	-	-
+1013	keep	sixteen	Noch betrunken aufgewacht	-	-
+1014	edit	lame	Stundenlang gechattet	-	Ich hab noch nie stundenlang mit jemandem geschrieben.
+1015	drop	-	Auto zerstört	-	-
+1016	edit	lame	Actionfilmszene nachgemacht	-	Ich hab noch nie versucht, zu Hause eine Actionfilmszene nachzumachen.
+1017	drop	-	Freunden den Rücken gekehrt	-	-
+1018	drop	-	Urlaub ruiniert	-	-
+1019	merge	naughty	Ins Schwimmbecken gepinkelt	831	-
+1020	keep	lame	In der Schule geweint	-	-
+1021	drop	-	Saunabesuch	-	-
+1022	keep	lame	Arbeit verschlafen	-	-
+1023	drop	-	Uniform getragen	-	-
+1024	edit	lame	In beste Freundschaft verliebt	-	Ich hab noch nie Gefühle für meine beste Freundin oder meinen besten Freund entwickelt.
+1025	drop	-	Komplett gelbes Outfit	-	-
+1026	drop	-	Geritten	-	-
+1027	drop	-	Kuchen gebacken	-	-
+1028	drop	-	Europareise	-	-
+1029	drop	-	Gewählt	-	-
+1030	drop	-	Unspezifische Angst	-	-
+1031	keep	lame	Haare selbst geschnitten	-	-
+1032	edit	lame	Butter pur gegessen	-	Ich hab noch nie Butter pur gegessen.
+1033	drop	-	Computerspiele gespielt	-	-
+1034	keep	lame	Nachts durchgelernt	-	-
+1035	drop	-	Sieben Tage durchgefeiert	-	-
+1036	drop	-	Instrument gelernt	-	-
+1037	drop	-	Falle geplant	-	-
+1038	keep	sixteen	Alkohol geext	-	-
+1039	keep	lame	Trennungsspruch benutzt	-	-
+1040	keep	naughty	Beim Lachen eingenässt	-	-
+1041	merge	sixteen	Sex mit dem Ex	877	-
+1042	keep	sixteen	Dreier	-	-
+1043	keep	sixteen	Beim Masturbieren erwischt	-	-
+1044	merge	sixteen	Öffentlicher Sex	811	-
+1045	keep	sixteen	Sex mit einem Fremden	-	-
+1046	keep	sixteen	Nacktbilder verschickt	-	-
+1047	keep	naughty	Analsex	-	-
+1048	keep	sixteen	Stripclub besucht	-	-
+1049	keep	sixteen	One-Night-Stand	-	-
+1050	keep	sixteen	Sex ohne Anziehung	-	-
+1051	drop	-	Sexuell übertragbare Infektion	-	-
+1052	merge	sixteen	Fremdgegangen	899	-
+1053	merge	lame	Beim Dating abgewiesen	842	-
+1054	merge	sixteen	Sex ohne Schutz	871	-
+1055	drop	-	Schwangerschaft	-	-
+1056	drop	-	Schwangerschaftsabbruch	-	-
+1057	merge	sixteen	Dreier mit zwei Männern	1042	-
+1058	merge	sixteen	Dreier mit zwei Frauen	1042	-
+1059	edit	sixteen	Etwas am Arbeitsplatz angefangen	-	Ich hab noch nie etwas mit jemandem von der Arbeit gehabt.
+1060	merge	sixteen	Sex im Freien	311	-
+1061	merge	sixteen	Handschellen beim Sex	784	-
+1062	keep	sixteen	Klaps beim Sex	-	-
+1063	keep	sixteen	Rollenspiel beim Sex	-	-
+1064	edit	sixteen	Sex mit vergebener Person	-	Ich hab noch nie mit jemandem geschlafen, der verheiratet oder vergeben war.
+1065	keep	sixteen	Sex mit großem Altersunterschied	-	-
+1066	merge	sixteen	Sexspielzeug beim Sex	829	-
+1067	merge	sixteen	One-Night-Stand mit Fremden	1045	-
+1068	keep	sixteen	Neben unbekannter Person aufgewacht	-	-
+1069	keep	sixteen	Sex im Auto	-	-
+1070	merge	sixteen	Sex im Kostüm	1063	-
+1071	merge	sixteen	Sex im Pool oder Whirlpool	813	-
+1072	keep	sixteen	Mehrere Orgasmen	-	-
+1073	keep	naughty	Oralsex	-	-
+1074	keep	sixteen	Sex unter Alkohol- oder Drogeneinfluss	-	-
+1075	drop	-	Unspezifische Scham beim Sex	-	-
+1076	keep	sixteen	Sexfantasie über bekannte Person	-	-
+1077	merge	sixteen	Rollenspiele beim Sex	1063	-
+1078	drop	-	Unspezifisch Sexuelles bereut	-	-
+1079	merge	naughty	Eigenes Sperma probiert	799	-
+1080	keep	sixteen	Sex mit unerfahrener Person	-	-
+1081	keep	sixteen	Sex länger als zwei Stunden	-	-
+1082	drop	-	Jemandem beim Sex zugesehen	-	-
+1083	drop	-	Sex vor unbeteiligten Personen	-	-
+1084	keep	sixteen	Sex mit einem Promi	-	-
+1085	merge	sixteen	Dreier mit gleichgeschlechtlicher Person	1042	-
+1086	drop	-	Unspezifisches erotisches Tabu	-	-
+1087	keep	sixteen	Sex auf öffentlicher Toilette	-	-
+1088	keep	sixteen	Sextraum über Zeichentrickfigur	-	-
+1089	keep	sixteen	Sex mit gleichem Geschlecht	-	-
+1090	keep	sixteen	Telefonsex	-	-
+1091	merge	sixteen	Nacktselfie verschickt oder erhalten	1046	-
+1092	drop	-	Unspezifischer Sextraum	-	-
+1093	keep	naughty	Orgasmus durch Analstimulation	-	-
+1094	keep	sixteen	Essen beim Sex	-	-
+1095	keep	sixteen	Sex mit schwangerer Person	-	-
+1096	drop	-	Dreier ohne Wissen einer Person	-	-
+1097	keep	sixteen	Sexting	-	-
+1098	merge	sixteen	Telefonsex	1090	-
+1099	merge	sixteen	Nacktfoto verschickt	1046	-
+1100	keep	sixteen	One-Night-Stand nach Onlinekontakt	-	-
+1101	drop	-	Sex vor dem 18. Geburtstag	-	-
+1102	keep	sixteen	Sex ohne feste Beziehung	-	-
+1103	keep	sixteen	Aus Freundschaft Plus wurde Beziehung	-	-
+1104	keep	sixteen	Sex mit Onlinebekanntschaft	-	-
+1105	keep	sixteen	Offene Beziehung	-	-
+1106	keep	sixteen	Polyamore Beziehung	-	-
+1107	keep	sixteen	Gruppensex	-	-
+1108	merge	sixteen	Gruppensex	1107	-
+1109	merge	sixteen	Sex mit mehreren an einem Tag	876	-
+1110	drop	-	Beim Sex beobachtet	-	-
+1111	drop	-	Sex vor unbeteiligter Person	-	-
+1112	keep	sixteen	Vor jemandem masturbiert	-	-
+1113	merge	naughty	Von jemandem mit der Hand befriedigt	1173	-
+1114	merge	sixteen	Telefonsex mit Bekanntschaft	1090	-
+1115	merge	sixteen	Dreier mit zwei Gleichgeschlechtlichen	1042	-
+1116	keep	sixteen	Für Sex bezahlt	-	-
+1117	keep	sixteen	Für Sex bezahlt worden	-	-
+1118	keep	sixteen	Nacktbilder an Fremde	-	-
+1119	keep	sixteen	Nacktbilder von Fremden	-	-
+1120	merge	sixteen	Für Sex bezahlt	1116	-
+1121	merge	sixteen	Mehrere Liebesbeziehungen zugleich	1106	-
+1122	merge	sixteen	Sex mit vergebener Person	1064	-
+1123	merge	sixteen	Affäre gehabt	899	-
+1124	keep	sixteen	Sextraum über andere trotz Beziehung	-	-
+1125	edit	sixteen	Partner beim Sex mit anderer Person gesehen	-	Ich hab noch nie mit Einverständnis aller zugesehen, wie mein Partner oder meine Partnerin mit jemand anderem Sex hatte.
+1126	edit	sixteen	Sex mit anderer Person vor Partner	-	Ich hab noch nie mit jemand anderem Sex gehabt, während mein Partner oder meine Partnerin mit Einverständnis aller zugesehen hat.
+1127	drop	-	Dreier ohne Wissen einer Person	-	-
+1128	keep	sixteen	Verhaftet worden	-	-
+1129	drop	-	Unspezifischer Diebstahl	-	-
+1130	keep	lame	Beim Test geschummelt	-	-
+1131	merge	lame	Eltern angelogen	820	-
+1132	merge	lame	Schule geschwänzt	73	-
+1133	keep	lame	Nacht durchgemacht	-	-
+1134	drop	-	Auf einer Party gewesen	-	-
+1135	drop	-	Betrunken gewesen	-	-
+1136	drop	-	Zigarette geraucht	-	-
+1137	merge	sixteen	Drogen genommen	847	-
+1138	keep	sixteen	In Lehrperson verknallt	-	-
+1139	keep	lame	In einer Klasse durchgefallen	-	-
+1140	drop	-	In Schlägerei verwickelt	-	-
+1141	drop	-	Beziehung gehabt	-	-
+1142	drop	-	Konzert besucht	-	-
+1143	drop	-	Ein Date gehabt	-	-
+1144	drop	-	Jemanden geküsst	-	-
+1145	drop	-	Verliebt gewesen	-	-
+1146	keep	lame	Auf eine unbekannte Person gestanden	-	-
+1147	merge	lame	SMS an falsche Person	242	-
+1148	keep	lame	Ohne Zähneputzen ins Bett	-	-
+1149	keep	lame	Im Unterricht eingeschlafen	-	-
+1150	merge	naughty	In Öffentlichkeit gefurzt	815	-
+1151	keep	sixteen	Öffentlich gerülpst	-	-
+1152	keep	sixteen	Öffentlich in Nase gebohrt	-	-
+1153	drop	-	Vom Versagen geträumt	-	-
+1154	keep	naughty	Ins Bett gemacht	-	-
+1155	keep	lame	Öffentlich geweint	-	-
+1156	drop	-	Todeswunsch aus Scham	-	-
+1157	keep	naughty	Vor Angst eingenässt	-	-
+1158	edit	sixteen	Beim Sex gelacht	-	Ich hab noch nie beim Sex gelacht.
+1159	drop	-	Beim Masturbieren zugesehen	-	-
+1160	keep	sixteen	Draußen gepinkelt	-	-
+1161	drop	-	Für Sex absichtlich betrunken	-	-
+1162	keep	lame	Jemandem einen Korb gegeben	-	-
+1163	keep	sixteen	Nackt im Whirlpool	-	-
+1164	merge	sixteen	Fremdgegangen	899	-
+1165	edit	sixteen	Trotz Beziehung Interesse signalisiert	-	Ich hab noch nie jemandem zu verstehen gegeben, dass ich auf die Person stehe, obwohl ich in einer Beziehung war.
+1166	keep	sixteen	Beziehung mit vergebener Person angefangen	-	-
+1167	keep	sixteen	Date als Eifersuchtsmanöver	-	-
+1168	keep	sixteen	Mit Freundeskreis des Partners geflirtet	-	-
+1169	merge	sixteen	One-Night-Stand	1049	-
+1170	merge	sixteen	Sex mit gerade kennengelernter Person	1045	-
+1171	merge	sixteen	Falscher Name beim Sex	3	-
+1172	keep	sixteen	Beim Sex an andere Person gedacht	-	-
+1173	edit	naughty	Mit der Hand befriedigt	-	Ich hab noch nie jemanden mit der Hand befriedigt oder bin so befriedigt worden.
+1174	merge	sixteen	Masturbiert beim Telefonieren	1090	-
+1175	merge	sixteen	Orgasmus vorgetäuscht	294	-
+1176	keep	sixteen	Sich nackt im Spiegel betrachtet	-	-
+1177	keep	sixteen	Eigene Nacktfotos gemacht	-	-
+1178	merge	sixteen	Eigenes Nacktfoto verschickt	1046	-
+1179	drop	-	Unspezifische Nacktheit vor anderen	-	-
+1180	drop	-	Ins Gesicht gespuckt	-	-
+1181	drop	-	Verbale Erniedrigung beim Sex	-	-
+1182	keep	sixteen	Sex mit verhasster Person	-	-
+1183	merge	sixteen	Sich beim Sex gefilmt	870	-
+1184	merge	sixteen	Sex mit großem Altersunterschied	1065	-
+1185	merge	sixteen	Essen beim Vorspiel	1094	-
+1186	merge	sixteen	Sexspielzeug zur Selbstbefriedigung	830	-
+1187	keep	sixteen	Gleichgeschlechtlicher Kuss	-	-
+1188	merge	naughty	Oralsex gegeben	1073	-
+1189	keep	sixteen	Sex mit Fremden in einer Bar	-	-
+1190	merge	sixteen	Öffentlicher Sex	811	-
+1191	keep	sixteen	Beim One-Night-Stand Namen verschwiegen	-	-
+1192	keep	sixteen	Kuss für eine Wette	-	-
+1193	merge	sixteen	Striptease aufgeführt	900	-
+1194	keep	sixteen	Unterwäsche als Andenken	-	-
+1195	drop	-	Online gespielt	-	-
+1196	merge	sixteen	Sex mit mehreren in 24 Stunden	876	-
+1197	keep	sixteen	Frühstück nach One-Night-Stand	-	-
+1198	edit	sixteen	Morgendlicher Heimweg nach One-Night-Stand	-	Ich bin noch nie morgens nach einem One-Night-Stand in meinem Partyoutfit nach Hause gegangen.
+1199	keep	sixteen	Eng im Club getanzt	-	-
+1200	keep	sixteen	Sexshop besucht	-	-
+1201	merge	sixteen	Sex im Flugzeug	726	-
+1202	keep	sixteen	Lapdance bekommen	-	-
+1203	edit	sixteen	Sex auf Küchenarbeitsplatte	-	Ich hab noch nie auf einer Küchenarbeitsplatte Sex gehabt.
+1204	merge	sixteen	Sex in Umkleide	404	-
+1205	keep	sixteen	Sex mit Partner aus Freundeskreis	-	-
+1206	merge	sixteen	Von jemandem aus der Runde geträumt	835	-
+1207	merge	sixteen	Falsche Telefonnummer gegeben	962	-
+1208	keep	sixteen	Fremdgehen eines Freundes gedeckt	-	-
+1209	drop	-	Sich beim Masturbieren beobachtet	-	-
+1210	merge	sixteen	Rollenspiel beim Sex	1063	-
+1211	keep	sixteen	Mit älterem Geschwister aus Freundeskreis rumgemacht	-	-
+1212	drop	-	Nacktbilder von Freunden gemacht	-	-
+1213	drop	-	Lottogewinn	-	-
+1214	merge	sixteen	Online getrollt	853	-
+1215	merge	naughty	Beim Lachen eingenässt	1040	-
+1216	keep	sixteen	Cannabis probiert	-	-
+1217	keep	lame	Tattoo stechen lassen	-	-
+1218	keep	lame	Fiktiven Partner erfunden	-	-
+1219	keep	lame	Krankheit für Aufmerksamkeit vorgetäuscht	-	-
+1220	drop	-	Teures Accessoire	-	-
+1221	keep	sixteen	Getränk ins Gesicht geschüttet	-	-
+1222	merge	sixteen	Fremde Unterwäsche getragen	843	-
+1223	keep	sixteen	Über 24 Stunden gefeiert	-	-
+1224	keep	lame	Ungebeten auf Party aufgetaucht	-	-
+1225	keep	lame	Eigenes Kartenspiel erfunden	-	-
+1226	merge	lame	Dating-App benutzt	966	-
+1227	keep	sixteen	Sexy Spitznamen erfunden	-	-
+1228	keep	sixteen	Büromaterial mitgehen lassen	-	-
+1229	keep	lame	Krankheit zum Schulschwänzen vorgetäuscht	-	-
+1230	drop	-	Mitschüler gemobbt	-	-
+1231	keep	naughty	Beim Schulausflug gekotzt	-	-
+1232	keep	sixteen	Mit Lehrperson geflirtet	-	-
+1233	drop	-	Mitschüler beschimpft	-	-
+1234	drop	-	Mitschüler bestohlen	-	-
+1235	keep	lame	Unter der Dusche gesungen	-	-
+1236	drop	-	Film mit US-Altersfreigabe	-	-
+1237	keep	lame	Küssen am Kissen geübt	-	-
+1238	keep	lame	Flaschendrehen gespielt	-	-
+1239	merge	lame	Promi getroffen	1011	-
+1240	drop	-	Poker gespielt	-	-
+1241	drop	-	Mit Unbekannten online gechattet	-	-
+1242	drop	-	Kind die Hose heruntergezogen	-	-
+1243	merge	naughty	Vor Mitschülern gefurzt	815	-
+1244	merge	lame	Beim Test geschummelt	1130	-
+1245	keep	lame	Essen unter Bett versteckt	-	-
+1246	keep	lame	Grimassen hinter dem Rücken von Eltern oder Lehrern	-	-
+1247	merge	lame	Im Bad gesungen	1235	-
+1248	keep	lame	Vor Spiegel getanzt	-	-
+1249	keep	naughty	Milchzahn gezogen und präsentiert	-	-
+1250	keep	lame	Sich als Katze vorgestellt	-	-
+1251	merge	sixteen	Vater Geld geklaut	850	-
+1252	keep	lame	Stifte der Geschwister ungefragt genommen	-	-
+1253	keep	lame	Schlafendem Geschwister Gesicht bemalt	-	-
+1254	merge	lame	Geschwister fälschlich beschuldigt	916	-
+1255	keep	lame	Bis zur Übelkeit gegessen	-	-
+1256	drop	-	Schwimmen gelernt	-	-
+1257	keep	lame	Sternschnuppe gesehen	-	-
+1258	keep	lame	Versehentlich zwei verschiedene Socken	-	-
+1259	drop	-	Knochenbruch	-	-
+1260	merge	lame	Eltern angelogen	820	-
+1261	merge	sixteen	Betrunken draußen geschlafen	903	-
+1262	drop	-	Whiskey in großen Mengen	-	-
+1263	keep	sixteen	Jemanden betrunken angerufen	-	-
+1264	keep	sixteen	Beim Sport Alkohol getrunken	-	-
+1265	keep	sixteen	Spruch auf Alkohol geschoben	-	-
+1266	keep	sixteen	In Bus oder Bahn getrunken	-	-
+1267	drop	-	Glühbirne gewechselt	-	-
+1268	drop	-	Trinkspiel gespielt	-	-
+1269	keep	lame	Flasche mit Flasche geöffnet	-	-
+1270	drop	-	Allein Alkohol getrunken	-	-
+1271	keep	sixteen	Für mehr Selbstvertrauen getrunken	-	-
+1272	edit	sixteen	Beim Sex verletzt	-	Ich hab noch nie nach dem Sex wegen einer kleinen Verletzung ein Pflaster gebraucht.
+1273	keep	naughty	Nach geextem Bier gekotzt	-	-
+1274	keep	sixteen	Body Shot gemacht	-	-
+1275	drop	-	An Wahl teilgenommen	-	-
+1276	drop	-	Schmuck geschenkt bekommen	-	-
+1277	keep	naughty	Beim Lachen Essen oder Getränk aus der Nase	-	-
+1278	keep	lame	Aussehen hypothetischer Kinder ausgemalt	-	-
+1279	keep	lame	Beziehungstipps im Internet gesucht	-	-
+1280	merge	lame	Speed-Dating ausprobiert	303	-
+1281	keep	lame	Jemandem das Herz gebrochen	-	-
+1282	keep	lame	Mit Schulschwarm aller gedatet	-	-
+1283	keep	sixteen	Im Kino rumgemacht	-	-
+1284	keep	sixteen	Sich für Partner geschämt	-	-
+1285	merge	sixteen	Partnerpasswort erraten wollen	8	-
+1286	edit	sixteen	Instagram-Profil ausgekundschaftet	-	Ich hab noch nie heimlich das Instagram-Profil einer anderen Person durchforstet.
+1287	merge	lame	Ex-Beziehung bereut	819	-
+1288	keep	sixteen	Knutschfleck versteckt	-	-
+1289	merge	sixteen	Partner angelogen	783	-
+1290	keep	sixteen	Per Nachricht Schluss gemacht	-	-
+1291	keep	lame	Im Aufzug geküsst	-	-
+1292	keep	sixteen	Sexy Selfie verschickt	-	-
+1293	merge	sixteen	Partnerhandy durchsucht	961	-
+1294	keep	sixteen	Mit Freunden geduscht	-	-
+1295	merge	sixteen	Verhaftet worden	1128	-
+1296	keep	lame	Beste Freundschaft angelogen	-	-
+1297	merge	sixteen	Fremdes Handy durchstöbert	961	-
+1298	keep	lame	Über unverstandenen Witz gelacht	-	-
+1299	merge	naughty	Furz jemand anderem zugeschoben	821	-
+1300	keep	lame	Liedtext beim lauten Singen verhauen	-	-
+1301	keep	sixteen	Heimlicher Schwarm in Runde	-	-
+1302	keep	lame	Tafel Schokolade allein gegessen	-	-
+1303	keep	lame	Post wegen zu weniger Likes gelöscht	-	-
+1304	keep	sixteen	Mit Eltern über Sexleben gesprochen	-	-
+1305	keep	lame	Interesse im Gespräch vorgetäuscht	-	-
+1306	keep	lame	Gekauftes Essen als selbstgemacht ausgegeben	-	-
+1307	drop	-	Erfindung gemacht	-	-
+1308	keep	lame	Krankheit gegen Hausarbeit vorgetäuscht	-	-
+1309	keep	lame	Fremdes Essen aus Kühlschrank gegessen	-	-
+1310	keep	lame	Monster unterm Bett vermutet	-	-
+1311	keep	sixteen	Auf Konzert oder Festival geschlichen	-	-
+1312	merge	lame	Anderen Körper gewünscht	849	-
+1313	merge	sixteen	Eltern Geld geklaut	850	-
+1314	keep	naughty	Nach Toilettengang Hände nicht gewaschen	-	-
+1315	drop	-	Notwendige Hilfe unterlassen	-	-
+1316	keep	naughty	Tierfutter gegessen	-	-
+1317	keep	sixteen	Lehrperson in Social Media ausgekundschaftet	-	-
+1318	keep	lame	Verweis bekommen	-	-
+1319	drop	-	Privates zur Demütigung veröffentlicht	-	-
+1320	drop	-	Wertvolles aus Wut zerstört	-	-
+1321	keep	lame	Anruf wegen erwarteter Probleme ignoriert	-	-
+1322	keep	lame	Schuloutfit kopiert	-	-
+1323	keep	sixteen	Schwarm auf Geschwister aus der Runde	-	-
+1324	keep	lame	Kleidung aus der Schmutzwäsche angezogen	-	-
+1325	merge	naughty	Fremde Zahnbürste benutzt	611	-
+1326	keep	naughty	Unterwäsche länger als zwei Tage getragen	-	-
+1327	merge	lame	Ganze Tafel Schokolade gegessen	1302	-
+1328	keep	lame	Nach Spielniederlage geweint	-	-
+1329	keep	sixteen	Übernachtung beim Partner vor Eltern verheimlicht	-	-
+1330	keep	sixteen	Party vor Eltern verheimlicht	-	-
+1331	merge	lame	Beim Test geschummelt	1130	-
+1332	keep	lame	Bei Castingshow mitgemacht	-	-
+1333	merge	sixteen	Getragene Kleidung zurückgegeben	67	-
+1334	drop	-	Lebensmittelvergiftung	-	-
+1335	drop	-	Sonnenbrand mit Blasen	-	-
+1336	keep	lame	Heimlich ins Sonnenstudio gegangen	-	-
+1337	keep	lame	Nicht berechnete Ware verschwiegen	-	-
+1338	merge	lame	Herz gebrochen	1281	-
+1339	keep	naughty	Toilette verstopft	-	-
+1340	drop	-	Blut gespendet	-	-
+1341	drop	-	Jemanden öffentlich angebrüllt	-	-
+1342	keep	sixteen	Betrogen worden	-	-
+1343	drop	-	Opfer eines Gerüchts	-	-
+1344	drop	-	Kein Trinkgeld gegeben	-	-
+1345	drop	-	Polizisten beschimpft	-	-
+1346	merge	sixteen	Falsche Telefonnummer gegeben	962	-
+1347	keep	lame	Bei ersehnter Gelegenheit gekniffen	-	-
+1348	keep	sixteen	Anruf aus dem Gefängnis	-	-
+1349	merge	lame	Strafzettel bekommen	10	-
+1350	merge	lame	Geist gesehen	1008	-
+1351	keep	lame	Hochzeit mit jemandem ausgemalt	-	-
+1352	keep	lame	Reine Onlinebeziehung	-	-
+1353	keep	sixteen	Für einen Vorteil geflirtet	-	-
+1354	merge	sixteen	Fremdes Passwort geraten	8	-
+1355	merge	lame	Sich selbst gegoogelt	937	-
+1356	keep	sixteen	Fake-Account angelegt	-	-
+1357	keep	lame	Telefonat vorgetäuscht	-	-
+1358	merge	lame	Promi getroffen	1011	-
+1359	keep	lame	Fremdes Netflix-Passwort geteilt	-	-
+1360	keep	sixteen	Auf fiese Weise Schluss gemacht	-	-
+1361	drop	-	Fremdes Geld ausgegeben	-	-
+1362	merge	lame	Fremdes Kühlschrankessen gegessen	1309	-
+1363	keep	lame	Haltestelle verschlafen	-	-
+1364	keep	lame	Fremder Person Drink ausgegeben	-	-
+1365	keep	lame	Gefälschte Markenware getragen	-	-
+1366	keep	sixteen	Eintritt geprellt	-	-
+1367	drop	-	Aussehen der Mitspieler bewertet	-	-
+1368	drop	-	Diät ausprobiert	-	-
+1369	keep	lame	Strafe durch Lüge oder Tränen abgewendet	-	-
+1370	merge	naughty	Furz anderen zugeschoben	821	-
+1371	merge	lame	Im Unterricht oder bei Arbeit geschlafen	1149	-
+1372	merge	sixteen	Fremde Handynachrichten gelesen	961	-
+1373	keep	sixteen	Date vorab online ausgekundschaftet	-	-
+1374	drop	-	Trennung durch Manipulation bewirkt	-	-
+1375	keep	sixteen	Falsches Alibi geliefert	-	-
+1376	keep	sixteen	Polizei angelogen	-	-
+1377	keep	lame	Sich vorgedrängelt	-	-
+1378	drop	-	Todesangst	-	-
+1379	keep	sixteen	Ex absichtlich eifersüchtig gemacht	-	-
+1380	keep	lame	Kaugummi im Haar	-	-
+1381	keep	lame	Kontakt wegen einer Nachricht abgebrochen	-	-
+1382	keep	lame	Ferienflirt gehabt	-	-
+1383	keep	lame	Viralen Post veröffentlicht	-	-
+1384	keep	lame	Rede vor mehr als 50 Leuten	-	-
+1385	drop	-	Kind beschimpft	-	-
+1386	keep	naughty	Kaugummi unter Möbel geklebt	-	-
+1387	merge	lame	Beim Horrorfilm laut geschrien	36	-
+1388	merge	sixteen	Geld gefunden und behalten	40	-
+1389	merge	lame	Geheimnis ausgeplaudert	98	-
+1390	drop	-	Schlägerei miterlebt	-	-
+1391	merge	sixteen	Ohne Unterwäsche rausgegangen	828	-
+1392	merge	lame	Über fünf Stunden telefoniert	128	-
+1393	merge	lame	Schlange gehalten	919	-
+1394	merge	lame	Tag im Schlafanzug	920	-
+1395	merge	sixteen	Übernachtungsort vor Eltern verschwiegen	1329	-
+1396	merge	lame	Peinliches Foto verschickt	164	-
+1397	keep	sixteen	Date mit Ex aus Freundeskreis	-	-
+1398	merge	sixteen	Nackt geschlafen	236	-
+1399	keep	lame	Liebesnachricht geschrieben	-	-
+1400	keep	lame	Vor Publikum gesungen	-	-
+1401	keep	sixteen	Tier auf Schnauze geküsst	-	-
+1402	merge	lame	Hausaufgaben abgeschrieben	325	-
+1403	drop	-	Wette verloren	-	-
+1404	drop	-	Schwere Verletzung oder Bruch	-	-
+1405	drop	-	Unspezifischer Gewinn	-	-
+1406	keep	sixteen	Mehrere Personen in 24 Stunden geküsst	-	-
+1407	keep	lame	Geschenk weiterverschenkt	-	-
+1408	merge	sixteen	Fiesen Social-Media-Kommentar geschrieben	853	-
+1409	drop	-	Unspezifischer Streich	-	-
+1410	merge	lame	Nachricht an falsche Person	242	-
+1411	keep	sixteen	Fremdes Bad oder Kühlschrank inspiziert	-	-
+1412	keep	lame	Über Tattoo nachgedacht	-	-
+1413	keep	lame	Vor Freude geweint	-	-
+1414	keep	lame	Jemanden geghostet	-	-
+1415	keep	lame	Über Wahlentscheidung gelogen	-	-
+1416	keep	lame	Marathon gelaufen	-	-
+1417	keep	lame	Artikel ungelesen weiterverbreitet	-	-
+1418	merge	lame	An Spuk geglaubt	1008	-
+1419	keep	lame	Für Freunde gelogen	-	-
+1420	drop	-	Auf Demonstration gewesen	-	-
+1421	merge	lame	Krankheit vorgetäuscht	1219	-
+1422	keep	lame	Entschuldigung bereut	-	-
+1423	edit	lame	Entschuldigung erfunden	-	Ich hab noch nie eine Ausrede erfunden, statt mich ehrlich zu entschuldigen.
+1424	keep	sixteen	In der Kirche geflucht	-	-
+1425	keep	lame	Allein verreist	-	-
+1426	keep	lame	Zwei Burger oder Pizzen allein gegessen	-	-
+1427	keep	lame	Draußen übernachtet	-	-
+1428	merge	lame	Person erfunden und von ihr erzählt	1218	-
+1429	merge	lame	Krankheit für Mitleid erfunden	1219	-
+1430	merge	lame	Post wegen zu weniger Likes gelöscht	1303	-
+1431	drop	-	Aus Wut etwas nach jemandem geworfen	-	-
+1432	merge	lame	Handy ins Klo fallen lassen	584	-
+1433	merge	sixteen	Social-Media-Profile durchforstet	1286	-
+1434	keep	lame	Jemanden im Chat oder sozialen Medien blockiert	-	-
+1435	keep	lame	Ganze Serie an einem Tag geschaut	-	-
+1436	drop	-	Unscharfer Shoppingbetrag	-	-
+1437	keep	lame	Zwei Tage dasselbe angezogen	-	-
+1438	merge	lame	Date mit Ausrede abgebrochen	127	-
+1439	keep	lame	Kuss mit verhasster Person geträumt	-	-
+1440	drop	-	Zukunftsangst	-	-
+1441	keep	lame	Über eigenen Witz gelacht	-	-
+1442	drop	-	Unspezifische Überraschung	-	-
+1443	merge	lame	Im Schlaf geredet	616	-
+1444	keep	lame	Handydisplay zerbrochen	-	-
+1445	drop	-	Aus Wut etwas kaputt gemacht	-	-
+1446	merge	lame	Telefonat vorgetäuscht	1357	-
+1447	keep	lame	Sich für schlaueste Person der Runde gehalten	-	-
+1448	merge	naughty	Fremde Toilette verstopft	1339	-
+1449	keep	lame	Aus Versehen etwas angezündet	-	-
+1450	merge	sixteen	In fremde Schränke geschaut	1411	-
+1451	keep	sixteen	Geschwister des Partners daten wollen	-	-
+1452	keep	lame	Beste Freundschaft hinterfragt	-	-
+1453	merge	sixteen	Nachrichten vor Partner versteckt	783	-
+1454	merge	sixteen	Fiese Trennung bereut	1360	-
+1455	merge	sixteen	Partner peinlich gefunden	1284	-
+1456	drop	-	Mobbing	-	-
+1457	keep	lame	Für eigenen Fehler teuer bezahlt	-	-
+1458	keep	lame	Eltern mussten für eigenen Fehler zahlen	-	-
+1459	keep	lame	Für ungewollten Job beworben	-	-
+1460	keep	sixteen	Heimlichen Flirt öffentlich schlechtgeredet	-	-
+1461	merge	sixteen	Date aus Eifersuchtsmanöver	1167	-
+1462	keep	sixteen	Mit bearbeitetem Bild geflirtet	-	-
+1463	merge	lame	Küssen am Kissen geübt	1237	-
+1464	merge	sixteen	Schlaf vorgetäuscht, um keinen Sex zu haben	620	-
+1465	merge	sixteen	Beziehung ohne Liebe	981	-
+1466	merge	sixteen	Nach Fehlverhalten rausgeworfen	895	-
+1467	merge	lame	Geheimnis verraten	98	-
+1468	drop	-	Mitspieler hintergangen	-	-
+1469	merge	sixteen	Sexshop besucht	1200	-
+1470	merge	sixteen	Gegangen ohne zu bezahlen	888	-
+1471	merge	sixteen	Sextraum über Mitspieler	835	-
+1472	keep	sixteen	Nackt gebadet	-	-
+1473	drop	-	Jemanden auf Tinder angeschrieben	-	-
+1474	merge	sixteen	Für OnlyFans bezahlt	794	-
+1475	keep	sixteen	Eigenes OnlyFans-Konto erwogen	-	-
+1476	keep	sixteen	Aufreizende Datingprofilbilder hochgeladen	-	-
+1477	merge	sixteen	Fremdes Körperfoto im Datingprofil	1005	-
+1478	keep	lame	Liebe auf den ersten Blick	-	-
+1479	keep	lame	Date im Restaurant sitzen gelassen	-	-
+1480	keep	sixteen	Fremde Person geküsst	-	-
+1481	merge	sixteen	Schwarm für Lehrer oder Chef	1138	-
+1482	drop	-	Zigarette oder E-Zigarette geraucht	-	-
+1483	merge	sixteen	Stripclub besucht	1048	-
+1484	merge	sixteen	Per Chat Schluss gemacht	1290	-
+1485	drop	-	Streit zwischen anderen provoziert	-	-
+1486	keep	lame	Mehr als zwei Beziehungen in einem Jahr	-	-
+1487	merge	sixteen	Offene Beziehung	1105	-
+1488	keep	lame	Blind Date gehabt	-	-
+1489	merge	sixteen	Vor jemandem gestrippt	900	-
+1490	merge	sixteen	Joint geraucht	1216	-
+1491	merge	sixteen	Jemanden betrunken angerufen	1263	-
+1492	merge	sixteen	Fremde Unterwäsche getragen	843	-
+1493	keep	sixteen	Sex am Strand	-	-
+1494	merge	sixteen	One-Night-Stand	1049	-
+1495	merge	sixteen	Date mit großem Altersunterschied	988	-
+1496	merge	sixteen	Sex im Auto	1069	-
+1497	merge	sixteen	Öffentlicher Sex	811	-
+1498	keep	lame	Missliebige Person angeschwärzt	-	-
+1499	keep	lame	Essen vom Boden gegessen	-	-
+1500	merge	sixteen	Nacktbilder verschickt	1046	-
+1501	keep	sixteen	Sexstellungen gegoogelt	-	-
+1502	merge	sixteen	Dreier	1042	-
+1503	keep	sixteen	Nacktbilder bekommen	-	-
+1504	drop	-	Sexuell übertragbare Infektion	-	-
+1505	drop	-	Unspezifische wichtige Handlung im Suff	-	-
+1506	merge	sixteen	Sex im Flugzeug	726	-
+1507	keep	naughty	Beim Date gekotzt	-	-
+1508	keep	sixteen	Beim Sex eingeschlafen	-	-
+1509	drop	-	Bewusst falsches Gerücht verbreitet	-	-
+1510	merge	lame	Auf einer Party geweint	631	-
+1511	keep	sixteen	Im Polizeiauto mitgefahren	-	-
+1512	keep	lame	Absichtlich schlechten Rat gegeben	-	-
+1513	merge	lame	Eigene Schuld abgewälzt	916	-
+1514	keep	naughty	Essen aus Müll gegessen	-	-
+1515	merge	sixteen	Sex mit vergebener Person	1064	-
+1516	keep	naughty	Jemanden angekotzt	-	-
+1517	drop	-	Betrunken Auto gefahren	-	-
+1518	merge	lame	Schlechter Anmachspruch	985	-
+1519	merge	sixteen	Falscher Name beim Sex	3	-
+1520	keep	sixteen	Sex ohne den Namen zu kennen	-	-
+1521	keep	sixteen	Über Beziehungsstatus gelogen	-	-
+1522	merge	sixteen	Im Sexshop eingekauft	1200	-
+1523	merge	sixteen	Orgasmus vorgetäuscht	294	-
+1524	merge	sixteen	Sex mit Person aus Schule oder Job	1059	-
+1525	merge	sixteen	Erotisches Rollenspiel	1063	-
+1526	keep	sixteen	Über sich auf Social Media gelogen	-	-
+1527	merge	naughty	In der Öffentlichkeit gekotzt	260	-
+1528	edit	sixteen	Jemanden beim Sex überrascht	-	Ich hab noch nie aus Versehen jemanden beim Sex erwischt.
+1529	merge	naughty	Klo verstopft	1339	-
+1530	drop	-	Heimliche Bildaufnahme einer Person	-	-
+1531	keep	sixteen	Im Stripclub auf der Bühne getanzt	-	-
+1532	keep	sixteen	Andere am FKK-Strand oder in Sauna ausgecheckt	-	-
+1533	keep	sixteen	Jemanden bei Polizei verpfiffen	-	-
+1534	keep	lame	Lob für fremde Arbeit kassiert	-	-
+1535	drop	-	Herkunft eines blauen Auges verschwiegen	-	-
+1536	merge	sixteen	Etwas aus Schule oder Job mitgehen lassen	1228	-
+1537	keep	sixteen	Dokument gefälscht	-	-
+1538	keep	sixteen	Beim Spiel um Einsatz betrogen	-	-
+1539	merge	sixteen	Nachricht aus dem Gefängnis	1348	-
+1540	keep	sixteen	Eine Nacht im Gefängnis	-	-

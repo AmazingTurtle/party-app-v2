@@ -50,7 +50,11 @@ asset URLs, and German card labels have one typed app-local owner. A pure
 game-domain random pool copies the source catalog, keys entries explicitly,
 shuffles unseen entries, returns every key once per cycle, avoids a repeat at
 the cycle boundary, and never mutates imported content. Separate browser
-adapters persist each prompt category and card game independently.
+adapters persist each prompt category and card game independently. The
+route-local Ich hab noch nie drawer picks a category by relative weight, then
+picks an unseen card uniformly within it. Its stable card IDs live in the
+catalog, and it reuses the versioned session-history adapter. Its draft mix
+and adult opt-in never leave the mounted game.
 
 ## Verification
 

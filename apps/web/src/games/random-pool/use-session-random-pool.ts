@@ -11,9 +11,10 @@ export type SessionRandomPoolId =
   | 'big-kings-cup/cards'
   | 'bus-driver/cards'
   | 'five-seconds/questions'
-  | 'never-have-i-ever/questions'
+  | 'never-have-i-ever/categorized-questions'
   | 'truth-or-dare/dare'
-  | 'truth-or-dare/truth';
+  | 'truth-or-dare/truth'
+  | 'wer-wuerde-eher/questions';
 
 export interface UseSessionRandomPoolOptions<T> {
   getKey: (item: T) => string;
@@ -109,24 +110,46 @@ export function getSessionRandomPoolStorageKey(id: SessionRandomPoolId) {
   return `${storageKeyPrefix}.${id}`;
 }
 
+export function createSessionRandomPoolHistory(id: SessionRandomPoolId) {
+  const storage = getSessionStorage();
+  const storageKey = getSessionRandomPoolStorageKey(id);
+  let canPersist = storage !== undefined;
+
+  return {
+    read() {
+      return storage === undefined
+        ? undefined
+        : readStoredState(storage, storageKey);
+    },
+    write(state: RandomPoolState) {
+      if (storage !== undefined && canPersist) {
+        try {
+          storage.setItem(storageKey, JSON.stringify(serializeState(state)));
+        } catch {
+          canPersist = false;
+        }
+      }
+    },
+  };
+}
+
 export function useSessionRandomPool<T extends NonNullable<unknown>>(
   poolItems: readonly T[],
   { getKey, id }: UseSessionRandomPoolOptions<T>,
 ): (() => T) | undefined {
   const poolRef = useRef<RandomPool<T>>(undefined);
-  const storageRef = useRef<Storage>(undefined);
-  const canPersistRef = useRef(true);
+  const historyRef =
+    useRef<ReturnType<typeof createSessionRandomPoolHistory>>(undefined);
   const configurationRef = useRef<{
     getKey: (item: T) => string;
     poolItems: readonly T[];
-    storageKey: string;
+    id: SessionRandomPoolId;
   }>(undefined);
   const isHydrated = useSyncExternalStore(
     subscribeToHydration,
     getClientHydrationSnapshot,
     getServerHydrationSnapshot,
   );
-  const storageKey = getSessionRandomPoolStorageKey(id);
 
   const draw = useCallback(() => {
     const currentConfiguration = configurationRef.current;
@@ -136,40 +159,24 @@ export function useSessionRandomPool<T extends NonNullable<unknown>>(
       pool === undefined ||
       currentConfiguration?.getKey !== getKey ||
       currentConfiguration.poolItems !== poolItems ||
-      currentConfiguration.storageKey !== storageKey
+      currentConfiguration.id !== id
     ) {
-      const storage = getSessionStorage();
-      const initialState =
-        storage === undefined
-          ? undefined
-          : readStoredState(storage, storageKey);
-
-      storageRef.current = storage;
-      canPersistRef.current = storage !== undefined;
+      const history = createSessionRandomPoolHistory(id);
+      const initialState = history.read();
+      historyRef.current = history;
       pool = createRandomPool(poolItems, {
         getKey,
         ...(initialState === undefined ? {} : { initialState }),
       });
       poolRef.current = pool;
-      configurationRef.current = { getKey, poolItems, storageKey };
+      configurationRef.current = { getKey, poolItems, id };
     }
 
     const item = pool.draw();
-    const storage = storageRef.current;
-
-    if (storage !== undefined && canPersistRef.current) {
-      try {
-        storage.setItem(
-          storageKey,
-          JSON.stringify(serializeState(pool.getState())),
-        );
-      } catch {
-        canPersistRef.current = false;
-      }
-    }
+    historyRef.current?.write(pool.getState());
 
     return item;
-  }, [getKey, poolItems, storageKey]);
+  }, [getKey, id, poolItems]);
 
   return isHydrated ? draw : undefined;
 }

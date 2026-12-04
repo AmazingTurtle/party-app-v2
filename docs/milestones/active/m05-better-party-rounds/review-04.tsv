@@ -1,0 +1,776 @@
+2311	keep	lame	Wunsch beim Auspusten der Geburtstagskerzen	-	-
+2312	merge	lame	Radfahren ohne Stützräder ausprobiert	2368	-
+2313	keep	lame	Sandburg am Strand gebaut	-	-
+2314	merge	lame	Auf einen Baum geklettert	2345	-
+2315	drop	-	Irgendjemandem einen Streich gespielt	-	-
+2316	keep	lame	Geheimsprache mit Freunden erfunden	-	-
+2317	merge	lame	Der Familie ein Lied vorgesungen	2374	-
+2318	merge	lame	Glühwürmchen zu fangen versucht	2351	-
+2319	drop	-	Mit Spielschleim gespielt	-	-
+2320	keep	lame	Im Regen getanzt	-	-
+2321	keep	lame	Mit Filzstift auf die eigene Haut gemalt	-	-
+2322	keep	lame	Schneeflocke mit der Zunge aufgefangen	-	-
+2323	keep	lame	Beim Pusten auf eine Pusteblume etwas gewünscht	-	-
+2324	keep	lame	Teeparty mit Kuscheltieren veranstaltet	-	-
+2325	drop	-	Einen Schneemann gebaut	-	-
+2326	drop	-	Einen Drachen steigen lassen wollen	-	-
+2327	edit	lame	Spielzeug als Schulklasse unterrichtet	-	Ich hab noch nie so getan, als wären meine Spielsachen eine Schulklasse, die ich unterrichte.
+2328	merge	lame	Versucht, einen Frosch oder eine Eidechse zu fangen	2372	-
+2329	keep	lame	Sich vor einem Käfer oder einer Spinne erschrocken	-	-
+2330	keep	lame	Sich als Pirat oder Meerjungfrau verkleidet	-	-
+2331	edit	lame	Mit Kuscheltieren zu jonglieren versucht	-	Ich hab noch nie versucht, mit Kuscheltieren zu jonglieren.
+2332	keep	lame	Beim Selfie eine Grimasse gezogen	-	-
+2333	merge	lame	Geschwistern oder Freunden einen Streich gespielt	2387	-
+2334	drop	-	Skateboard oder Roller ausprobiert	-	-
+2335	drop	-	Beim Detektivspielen ein Rätsel gelöst	-	-
+2336	keep	lame	Einen Roboter aus Pappkartons gebaut oder es versucht	-	-
+2337	keep	lame	Schleim oder Knete selbst herzustellen versucht	-	-
+2338	merge	lame	Handstand oder Purzelbaum ausprobiert	2361	-
+2339	keep	lame	Sich mit Kleidung der Eltern verkleidet	-	-
+2340	merge	lame	Andere mit einem Zaubertrick beeindrucken wollen	2356	-
+2341	keep	lame	Eine Deckenburg im Wohnzimmer gebaut oder es versucht	-	-
+2342	edit	lame	Sich bei einer Sternschnuppe etwas gewünscht	-	Ich hab mir noch nie beim Anblick einer Sternschnuppe etwas gewünscht.
+2343	keep	lame	Vorm Spiegel in eine Haarbürste gesungen	-	-
+2344	drop	-	Mit Recyclingmaterial gebastelt	-	-
+2345	edit	lame	Auf einen Baum geklettert und nicht mehr runtergekommen	-	Ich bin noch nie auf einen Baum geklettert und dann nicht mehr runtergekommen.
+2346	keep	lame	Handstand im Schwimmbecken versucht	-	-
+2347	edit	lame	Eine eigene Choreografie ausgedacht	-	Ich hab mir noch nie eine eigene Choreografie ausgedacht.
+2348	keep	lame	Gemüse heimlich dem Haustier zugesteckt oder es versucht	-	-
+2349	merge	lame	Geheime Codesprache mit Freunden erfunden	2316	-
+2350	keep	lame	Geheimen Handschlag mit einem Lieblingsmenschen erfunden	-	-
+2351	keep	lame	Glühwürmchen in einem Glas zu fangen versucht	-	-
+2352	keep	lame	Angst vor einem unheimlichen Geräusch im Dunkeln gehabt	-	-
+2353	merge	lame	Eine Sandburg größer als man selbst bauen wollen	2313	-
+2354	edit	lame	Beim Radschlagen gescheitert	-	Ich hab noch nie versucht, ein Rad zu schlagen, und es nicht hinbekommen.
+2355	drop	-	Superheld oder Prinzessin gespielt	-	-
+2356	edit	lame	Einen Zaubertrick bei der Vorführung vermasselt	-	Ich hab noch nie bei einer Vorführung einen Zaubertrick vermasselt.
+2357	edit	lame	Beim Seilspringen übers Seil gestolpert	-	Ich bin noch nie beim Seilspringen übers Seil gestolpert.
+2358	merge	lame	Eltern oder Geschwistern einen Streich gespielt	2387	-
+2359	edit	lame	Vor dem Geburtstag heimlich nach Geschenken geschaut	-	Ich hab noch nie vor meinem Geburtstag heimlich nach meinen Geschenken geschaut.
+2360	drop	-	Beim Kochspielen ein Fantasiegericht zubereitet	-	-
+2361	edit	lame	Beim Handstand umgekippt	-	Ich bin noch nie bei einem Handstand umgekippt.
+2362	edit	lame	Beim Malen eine riesige Sauerei veranstaltet	-	Ich hab noch nie beim Malen eine riesige Sauerei veranstaltet.
+2363	drop	-	Versucht, einen Fisch zu fangen, und keinen erwischt	-	-
+2364	drop	-	Beim Purzelbaum auf dem Rücken gelandet	-	-
+2365	merge	lame	Alle Kerzen in einem Atemzug ausgepustet und sich etwas gewünscht	2311	-
+2366	merge	lame	Geheimsprache aus erfundenen Wörtern gebastelt	2316	-
+2367	edit	lame	Unter der eigenen Kissenburg begraben worden	-	Ich hab noch nie eine Kissenburg gebaut, die über mir zusammengebrochen ist.
+2368	edit	lame	Beim Fahrradfahren ohne Stützräder hingefallen	-	Ich bin noch nie beim Fahrenlernen ohne Stützräder vom Fahrrad gefallen.
+2369	keep	lame	Beim Vortanzen hingefallen	-	-
+2370	edit	lame	Am Steineflitschen gescheitert	-	Ich hab noch nie versucht, einen Stein übers Wasser springen zu lassen, und ihn sofort versenkt.
+2371	keep	naughty	Für Eindruck im Freundeskreis etwas Ekliges probiert	-	-
+2372	keep	lame	Am Teich versucht, Frösche zu fangen	-	-
+2373	keep	lame	Beim Trampolinsalto auf dem Bauch gelandet	-	-
+2374	edit	lame	Eigenes Quatschlied vor der Familie gesungen	-	Ich hab noch nie ein albernes Lied erfunden und es meiner Familie vorgesungen.
+2375	keep	sixteen	Öffentlich nackt unterwegs gewesen	-	-
+2376	merge	lame	Für einen Promi geschwärmt	1957	-
+2377	merge	sixteen	Interesse für Gratisdrinks vorgetäuscht	2497	-
+2378	keep	lame	Für einen mehr als doppelt so alten Promi geschwärmt	-	-
+2379	keep	lame	Interesse an fremdem Hobby vorgetäuscht	-	-
+2380	keep	lame	Interesse an einem Film vorgetäuscht, um Zeit zu zweit zu haben	-	-
+2381	merge	lame	Essen vom Boden gegessen	1499	-
+2382	keep	naughty	Essen aus dem Müll zurückgeholt und gegessen	-	-
+2383	edit	lame	Mit Kleidung geschwommen	-	Ich bin noch nie mit Klamotten ins Wasser gegangen und geschwommen.
+2384	merge	lame	Im Kino eingeschlafen	70	-
+2385	drop	-	Eine Schnecke getötet	-	-
+2386	keep	sixteen	Einen Scherzanruf gemacht	-	-
+2387	keep	lame	Einer befreundeten Person einen Streich gespielt	-	-
+2388	drop	-	Einen Autoreifen gewechselt	-	-
+2389	merge	lame	Zuerst „Ich liebe dich“ gesagt	2443	-
+2390	merge	lame	Jemandem einen Liebesbrief geschrieben	247	-
+2391	merge	sixteen	In der Öffentlichkeit rumgemacht	2503	-
+2392	keep	sixteen	Romantische Begegnung im Kollegium gehabt	-	-
+2393	keep	lame	Sich selbst einen Liebesbrief geschrieben	-	-
+2394	keep	lame	Sich auf den ersten Blick verliebt	-	-
+2395	keep	sixteen	Im Whirlpool rumgemacht	-	-
+2396	drop	-	Als Paar im Bett gefrühstückt	-	-
+2397	drop	-	Mit einer Partnerperson zusammengewohnt	-	-
+2398	drop	-	Eine toxische Beziehung erlebt	-	-
+2399	keep	sixteen	Nur wegen der körperlichen Anziehung liiert gewesen	-	-
+2400	keep	lame	Trotz fehlender Gemeinsamkeiten zusammen gewesen	-	-
+2401	drop	-	Der Partnerperson einen Kosenamen gegeben	-	-
+2402	keep	lame	Unter dem Mistelzweig geküsst	-	-
+2403	drop	-	Länger als ein Jahr in einer Beziehung gewesen	-	-
+2404	keep	sixteen	Dessous für die Partnerperson gekauft	-	-
+2405	drop	-	Die Partnerperson massiert	-	-
+2406	keep	lame	Von Untreue in der eigenen Beziehung geträumt	-	-
+2407	keep	lame	Ein Liebesgeständnis bereut	-	-
+2408	edit	lame	Sich beim ersten Kuss verliebt	-	Ich hab mich noch nie beim ersten Kuss mit jemandem verliebt.
+2409	keep	lame	Bereut, mit dem Partner oder der Partnerin zusammengezogen zu sein	-	-
+2410	merge	lame	Mit dem Partner oder der Partnerin Urlaub gemacht	2448	-
+2411	keep	sixteen	Aus einem One-Night-Stand wurde eine Beziehung	-	-
+2412	keep	lame	Aus einer Urlaubsbekanntschaft wurde eine Beziehung	-	-
+2413	keep	lame	Ein Überraschungsdate geplant	-	-
+2414	keep	lame	Ein Liebesgedicht oder Liebeslied geschrieben	-	-
+2415	merge	lame	Ein besonderes Essen für die Beziehung gekocht	2438	-
+2416	keep	lame	Spontan zu zweit verreist	-	-
+2417	merge	lame	Dem Partner oder der Partnerin ohne Anlass etwas geschenkt	2439	-
+2418	drop	-	Aus nicht näher benannten falschen Gründen liiert gewesen	-	-
+2419	drop	-	Zu zweit einen Sonnenaufgang oder Sonnenuntergang angeschaut	-	-
+2420	keep	sixteen	Eine Beziehung mit deutlichem Altersunterschied geführt	-	-
+2421	keep	lame	Als Paar einen Roadtrip gemacht	-	-
+2422	edit	lame	Ein neues Hobby wegen des Partners oder der Partnerin angefangen	-	Ich hab noch nie ein Hobby angefangen, weil es meinem Partner oder meiner Partnerin wichtig war.
+2423	edit	lame	Den Partner oder die Partnerin bei der Arbeit mit einem Mittagessen-Date überrascht	-	Ich hab noch nie meinen Partner oder meine Partnerin bei der Arbeit abgeholt, um zusammen Mittag zu essen.
+2424	edit	lame	Als Paar campen gegangen	-	Ich war noch nie mit meinem Partner oder meiner Partnerin campen.
+2425	merge	lame	Eine Fernbeziehung geführt	419	-
+2426	keep	sixteen	Zwei Menschen gleichzeitig geliebt	-	-
+2427	keep	sixteen	Den Partner emotional betrogen	-	-
+2428	keep	lame	Die Familie dem Partner vorgezogen	-	-
+2429	keep	lame	Sich beim ersten Date verliebt	-	-
+2430	edit	lame	Den Partner mit einer anderen Person verglichen	-	Ich hab mir noch nie gewünscht, mein Partner oder meine Partnerin wäre mehr wie jemand anderes.
+2431	edit	lame	Versucht, den Partner oder die Partnerin grundlegend zu ändern	-	Ich hab noch nie versucht, meinen Partner oder meine Partnerin grundlegend zu ändern.
+2432	edit	sixteen	Als Paar über denselben Promi fantasiert	-	Ich hab noch nie gemeinsam mit meinem Partner oder meiner Partnerin über einen Promi fantasiert.
+2433	edit	lame	Daran gezweifelt, als Paar zusammenzupassen	-	Ich hab noch nie daran gezweifelt, dass wir als Paar zusammenpassen.
+2434	edit	lame	Bereut, mit jemandem zusammengekommen zu sein	-	Ich hab noch nie bereut, mit jemandem zusammengekommen zu sein.
+2435	edit	lame	Den Partner oder die Partnerin für selbstverständlich gehalten	-	Ich hab meinen Partner oder meine Partnerin noch nie für selbstverständlich gehalten.
+2436	edit	sixteen	In einer Beziehung über jemand anderen fantasiert	-	Ich hab noch nie in einer Beziehung über jemand anderen fantasiert.
+2437	merge	lame	Mit jemandem, den man mochte, langsam getanzt	2447	-
+2438	edit	lame	Ein romantisches Abendessen gekocht	-	Ich hab noch nie ein romantisches Abendessen für meinen Partner oder meine Partnerin gekocht.
+2439	edit	lame	Ein Überraschungsgeschenk ohne Anlass gemacht	-	Ich hab meinen Partner oder meine Partnerin noch nie einfach so mit einem Geschenk überrascht.
+2440	merge	lame	Eine Reise nur zu zweit geplant	2448	-
+2441	merge	lame	Dem Partner einen Liebesbrief geschrieben	247	-
+2442	edit	lame	Mitten am Tag eine süße oder flirtende Nachricht geschickt	-	Ich hab meinem Partner oder meiner Partnerin noch nie mitten am Tag nur deshalb eine flirtende Nachricht geschickt, um ein Lächeln auszulösen.
+2443	keep	lame	Als erste Person „Ich liebe dich“ gesagt	-	-
+2444	keep	lame	Einen Feiertag statt mit der Familie nur zu zweit verbracht	-	-
+2445	keep	lame	Nur dem Partner zuliebe auf ein Konzert oder Event gegangen	-	-
+2446	drop	-	Den kranken Partner gepflegt	-	-
+2447	edit	lame	Als Paar ohne Musik langsam getanzt	-	Ich hab noch nie mit meinem Partner oder meiner Partnerin ohne Musik langsam getanzt.
+2448	edit	lame	Einen romantischen Urlaub zu zweit gemacht	-	Ich hab noch nie mit meinem Partner oder meiner Partnerin einen romantischen Urlaub gemacht.
+2449	keep	lame	Den Partner mit Frühstück im Bett überrascht	-	-
+2450	keep	lame	Eine Paarmassage bekommen	-	-
+2451	drop	-	Die Eltern des Partners kennengelernt	-	-
+2452	edit	lame	Als Paar Partnerlook gekauft	-	Ich hab noch nie mit meinem Partner oder meiner Partnerin Kleidung für einen Partnerlook gekauft.
+2453	drop	-	Ein Paar-Selfie gemacht	-	-
+2454	edit	lame	Mit dem Partner oder der Partnerin die Nacht durchgeredet	-	Ich hab noch nie mit meinem Partner oder meiner Partnerin die ganze Nacht durchgeredet.
+2455	edit	lame	Auf jemanden eifersüchtig gewesen, der sich mit dem Partner unterhielt	-	Ich war noch nie auf jemanden eifersüchtig, nur weil sich die Person mit meinem Partner oder meiner Partnerin unterhalten hat.
+2456	merge	lame	Ein Date als Überraschungsabend geplant	2413	-
+2457	edit	lame	Sich als Paar im Regen geküsst	-	Ich hab noch nie meinen Partner oder meine Partnerin im Regen geküsst.
+2458	keep	lame	Zwei Tage lang nicht geduscht	-	-
+2459	drop	-	Einen Zirkus besucht	-	-
+2460	keep	naughty	Ein Insekt gegessen	-	-
+2461	edit	lame	Einen Matschkuchen gebacken	-	Ich hab noch nie einen Kuchen aus Matsch gebacken.
+2462	merge	lame	Eine Sandburg gebaut	2313	-
+2463	merge	lame	Bei einem Film geweint	581	-
+2464	keep	lame	So getan, als würde man einen Fremden kennen	-	-
+2465	edit	lame	Einen Kurs nicht bestanden	-	Ich bin noch nie in einem Kurs durchgefallen.
+2466	keep	lame	Oben im Etagenbett geschlafen	-	-
+2467	drop	-	Harry-Potter-Buch gelesen	-	-
+2468	drop	-	Grease gesehen	-	-
+2469	drop	-	Sudoku gelöst	-	-
+2470	keep	lame	Frei erfundene Geschichte erzählt	-	-
+2471	drop	-	Kreuzworträtsel gelöst	-	-
+2472	edit	sixteen	Ex-Profil durchforstet	-	Ich hab noch nie das Social-Media-Profil meines Ex oder meiner Ex durchforstet.
+2473	keep	lame	Über Kollegen gelästert	-	-
+2474	merge	lame	Frische Bekanntschaft geküsst	2551	-
+2475	keep	lame	Öffentlich gesungen	-	-
+2476	keep	lame	Betrunken einen absurden Kauf gemacht	-	-
+2477	merge	lame	Wiederholt den falschen Namen benutzt	3047	-
+2478	merge	lame	Flug verpasst	17	-
+2479	keep	naughty	Dieselbe Unterhose zwei Tage getragen	-	-
+2480	merge	naughty	Über einen Tag keine Zähne geputzt	2904	-
+2481	merge	lame	Öffentlich geweint	1155	-
+2482	merge	lame	Kopf kahl rasiert	4	-
+2483	keep	lame	Eigenen Song aufgenommen	-	-
+2484	keep	lame	Gegen den Unmut von Freunden und Familie gedatet	-	-
+2485	keep	lame	Gefeuert worden	-	-
+2486	edit	lame	Standort vor einem Freund verborgen	-	Ich hab noch nie meinen Standort vor einem Freund oder einer Freundin verborgen.
+2487	drop	-	Beliebigen Chatverlauf gelöscht	-	-
+2488	keep	naughty	Nach dem Badputzen keine Hände gewaschen	-	-
+2489	merge	lame	Lob für fremde Arbeit kassiert	1534	-
+2490	edit	lame	Hausverbot bekommen	-	Ich hab noch nie irgendwo Hausverbot bekommen.
+2491	keep	lame	Bei einer TikTok-Challenge mitgemacht	-	-
+2492	keep	sixteen	Nackt Abendessen gekocht	-	-
+2493	keep	sixteen	Gefälschten Ausweis benutzt	-	-
+2494	merge	lame	Beim Date blamiert	994	-
+2495	merge	lame	Beim Test geschummelt	1130	-
+2496	merge	naughty	Fremde Zahnbürste benutzt	611	-
+2497	keep	sixteen	Für ein Gratisgetränk geflirtet	-	-
+2498	keep	naughty	Betrunken auf einen Fremden gekotzt	-	-
+2499	keep	naughty	Nach dem 15. Geburtstag ins Bett gemacht	-	-
+2500	keep	sixteen	Nackt in einem fremden Pool geschwommen	-	-
+2501	keep	sixteen	Nackt das Haus verlassen	-	-
+2502	keep	sixteen	Mit einer Lehrkraft geflirtet	-	-
+2503	keep	sixteen	In der Öffentlichkeit rumgemacht	-	-
+2504	keep	sixteen	Etwas mit dem Ex aus dem Freundeskreis angefangen	-	-
+2505	keep	sixteen	Zungenkuss mit einem Fremden im Club	-	-
+2506	merge	sixteen	Beim Sex eingeschlafen	1508	-
+2507	keep	sixteen	Sexy Selfie gemacht	-	-
+2508	edit	sixteen	Beim Sex Genuss vorgetäuscht	-	Ich hab noch nie beim Sex so getan, als würde sich etwas gut anfühlen.
+2509	keep	sixteen	Unterwäsche verloren	-	-
+2510	keep	lame	Nummer an eine frische Bekanntschaft gegeben	-	-
+2511	keep	lame	Mit einem Barkeeper geflirtet	-	-
+2512	keep	sixteen	Einen sexy Spitznamen gehabt	-	-
+2513	keep	sixteen	Mehrere Personen am selben Tag geküsst	-	-
+2514	keep	lame	Mit erfundener Nachricht aus einem Date geflüchtet	-	-
+2515	drop	-	In eine Prügelei geraten	-	-
+2516	keep	sixteen	In einen Elternteil aus dem Freundeskreis verknallt gewesen	-	-
+2517	keep	lame	Hässliches Tattoo stechen lassen	-	-
+2518	drop	-	Tränen vorgetäuscht, um etwas zu bekommen	-	-
+2519	drop	-	Unspezifischer Gesetzesverstoß	-	-
+2520	keep	lame	Fremdes Geheimnis verraten	-	-
+2521	keep	naughty	Nach dem Stuhlgang keine Hände gewaschen	-	-
+2522	keep	lame	Lebensmittelvergiftung gehabt	-	-
+2523	edit	lame	Begeisterung über ein Geschenk vorgetäuscht	-	Ich hab noch nie so getan, als würde mir ein Geschenk gefallen.
+2524	merge	sixteen	In einer Beziehung fremdgegangen	1774	-
+2525	merge	lame	Für ein Geschwister aus dem Freundeskreis geschwärmt	2260	-
+2526	keep	lame	Unerwünschtes Geschenk weitergeschenkt	-	-
+2527	drop	-	Über frühes Gehen aus dem Club gelogen	-	-
+2528	keep	lame	Einen Influencer geküsst	-	-
+2529	keep	lame	Augenbrauen abrasiert	-	-
+2530	drop	-	Absichtlich Streit angefangen	-	-
+2531	keep	sixteen	In ein Festival oder einen Club hineingeschlichen	-	-
+2532	merge	lame	Anvertrautes Geheimnis ausgeplaudert	2520	-
+2533	keep	lame	Mit offenen Augen geküsst	-	-
+2534	keep	lame	Kreditkarte bis ans Limit ausgereizt	-	-
+2535	edit	lame	Mehrere Personen gleichzeitig gedatet	-	Ich hab noch nie mehrere Personen gleichzeitig gedatet.
+2536	keep	sixteen	Ein Date vorher gegoogelt	-	-
+2537	keep	lame	Elternteil zum Date mitgenommen	-	-
+2538	merge	sixteen	Ex aus dem Freundeskreis gedatet	2504	-
+2539	merge	sixteen	Knutschfleck versteckt	1288	-
+2540	keep	sixteen	Mit einem Date jemanden eifersüchtig gemacht	-	-
+2541	edit	lame	Rückruf versprochen und nicht angerufen	-	Ich hab noch nie versprochen anzurufen und es dann gelassen.
+2542	edit	sixteen	Beim Ausgehen keine Unterwäsche getragen	-	Ich war noch nie abends ohne Unterwäsche unterwegs.
+2543	edit	lame	Lästernachricht an die betroffene Person geschickt	-	Ich hab noch nie aus Versehen eine Lästernachricht an die Person geschickt, um die es ging.
+2544	keep	lame	Für eine Person desselben Geschlechts geschwärmt	-	-
+2545	keep	sixteen	Fremde Post gelesen	-	-
+2546	keep	lame	Beim Kussversuch einen Korb bekommen	-	-
+2547	merge	sixteen	Liebe vorgetäuscht	262	-
+2548	keep	lame	Beim Date versetzt worden	-	-
+2549	drop	-	Single-Status als widersprüchliche Ausrede	-	-
+2550	keep	lame	Jemanden ohne Anziehung gedatet	-	-
+2551	keep	lame	Eine fremde Person geküsst	-	-
+2552	merge	sixteen	Nackt gebadet	1472	-
+2553	merge	sixteen	Beim Sex Handschellen getragen	261	-
+2554	edit	lame	Sich einen Knochen gebrochen	-	Ich hab mir noch nie einen Knochen gebrochen.
+2555	keep	lame	Etwas Paranormales erlebt	-	-
+2556	drop	-	Körperliche Auseinandersetzung gehabt	-	-
+2557	edit	lame	Beim Reinschleichen ins Kino erwischt worden	-	Ich wurde noch nie dabei erwischt, wie ich mich ohne Ticket in eine Kinovorstellung schleichen wollte.
+2558	edit	lame	Aus einer Bar oder einem Club geflogen	-	Ich bin noch nie aus einer Bar oder einem Club geflogen.
+2559	keep	lame	Im Meeting Verständnis vorgetäuscht	-	-
+2560	merge	lame	Namen eines Kollegen sofort vergessen	1977	-
+2561	keep	lame	Schlechtes Internet als Ausrede vorgeschoben	-	-
+2562	keep	lame	Nachricht über jemanden versehentlich an genau diese Person geschickt	-	-
+2563	keep	lame	Vor Kollegen versteckt, um Gespräche zu vermeiden	-	-
+2564	edit	lame	Fähigkeiten im Lebenslauf übertrieben	-	Ich hab noch nie meine Fähigkeiten im Lebenslauf besser dargestellt, als sie waren.
+2565	edit	lame	Auf der Arbeit eine Idee geklaut bekommen	-	Mir wurde noch nie auf der Arbeit eine Idee geklaut.
+2566	keep	lame	Teamerfolg als eigenen ausgegeben	-	-
+2567	drop	-	Unspezifische Lüge im Lebenslauf	-	-
+2568	drop	-	Dating-App benutzt	-	-
+2569	keep	lame	Fünf Jahre jüngere Person gedatet	-	-
+2570	merge	lame	Für jemanden aus dem Kollegium geschwärmt	1988	-
+2571	keep	lame	Für einen Kunden geschwärmt	-	-
+2572	keep	lame	Heiratsantrag bekommen	-	-
+2573	keep	lame	Die Art der Trennung bereut	-	-
+2574	keep	sixteen	Etwas vorm Partner vom Handy gelöscht	-	-
+2575	edit	sixteen	Anzüglicher Traum von unerwarteter Person	-	Ich hab noch nie einen anzüglichen Traum von jemandem gehabt, von dem ich das nie erwartet hätte.
+2576	keep	sixteen	Nacktfoto bekommen	-	-
+2577	keep	lame	Beim ersten Date zu viel getrunken	-	-
+2578	keep	sixteen	Im Sexshop gewesen	-	-
+2579	keep	sixteen	Sugar Daddy oder Sugar Mommy gehabt	-	-
+2580	merge	sixteen	Für Pornos bezahlt	794	-
+2581	keep	sixteen	Eine Freundschaft plus gehabt	-	-
+2582	keep	sixteen	Sex beim ersten Date gehabt	-	-
+2583	keep	lame	Ein Match aus einer Dating-App getroffen	-	-
+2584	keep	sixteen	Sex mit jemandem aus dem Kollegium gehabt	-	-
+2585	keep	sixteen	Sex mit einer Person desselben Geschlechts gehabt	-	-
+2586	keep	sixteen	Beim Pornoschauen erwischt worden	-	-
+2587	keep	sixteen	Anzügliche Nachricht an die falsche Person geschickt	-	-
+2588	keep	sixteen	Am FKK-Strand gewesen	-	-
+2589	edit	sixteen	Lapdance gegeben oder bekommen	-	Ich hab noch nie einen Lapdance gegeben oder bekommen.
+2590	keep	sixteen	Anzügliches Foto an den Ehepartner geschickt	-	-
+2591	keep	sixteen	Essbare Körperfarbe benutzt	-	-
+2592	merge	sixteen	Morgens in den Klamotten vom Vorabend heimgegangen	1198	-
+2593	edit	lame	Wieder mit dem Ex zusammengekommen	-	Ich bin noch nie wieder mit meinem Ex oder meiner Ex zusammengekommen.
+2594	keep	lame	Über eine Schönheits-OP nachgedacht	-	-
+2595	keep	lame	Bezahlten Fitnesskurs sausen lassen	-	-
+2596	keep	sixteen	Sex gehabt, ohne den Namen zu kennen	-	-
+2597	keep	lame	In einer Beziehung betrogen worden	-	-
+2598	keep	sixteen	Mit dem Partner eines Geschwisters rumgemacht	-	-
+2599	merge	lame	Hochzeitsrede gehalten	213	-
+2600	keep	sixteen	Geld aus Papas Geldbeutel genommen	-	-
+2601	keep	lame	Mehrmals geheiratet	-	-
+2602	keep	lame	Reine Online-Beziehung geführt	-	-
+2603	edit	sixteen	Online-Profil eines früheren Schwarms durchforstet	-	Ich hab noch nie das Social-Media-Profil eines früheren Schwarms durchforstet.
+2604	drop	-	Unspezifische sexuelle Fantasie	-	-
+2605	edit	lame	Ohne Gefühle in einer Beziehung geblieben	-	Ich bin noch nie in einer Beziehung geblieben, obwohl ich keine Gefühle mehr für die andere Person hatte.
+2606	merge	sixteen	Körperlich oder emotional fremdgegangen	1774	-
+2607	drop	-	Unspezifische Beziehungsreue	-	-
+2608	keep	sixteen	Dating-App in einer festen Beziehung benutzt	-	-
+2609	keep	sixteen	Über Beziehungsstatus gelogen, um Bindung zu vermeiden	-	-
+2610	merge	sixteen	Rollenspiel beim Sex	1063	-
+2611	keep	sixteen	Versöhnungssex gehabt	-	-
+2612	keep	sixteen	Dem Partner einen Knutschfleck verpasst	-	-
+2613	keep	sixteen	Beim Partner mit Lust auf Sex abgeblitzt	-	-
+2614	keep	sixteen	Wegen schlechtem Sex Schluss gemacht	-	-
+2615	keep	sixteen	Gemeinsam mit dem Partner Pornos geschaut	-	-
+2616	drop	-	Nach dem Sex ohnmächtig geworden	-	-
+2617	keep	sixteen	Partner um Intimrasur gebeten	-	-
+2618	merge	sixteen	Dessous in einer Beziehung verschenkt	2404	-
+2619	keep	sixteen	Sex im Stehen gehabt	-	-
+2620	keep	sixteen	Sex im Zelt gehabt	-	-
+2621	keep	sixteen	Schlechte Laune nach dem Sex	-	-
+2622	keep	sixteen	Zu müde für Sex	-	-
+2623	drop	-	Vage Abwertung der eigenen Beziehungsperson	-	-
+2624	merge	sixteen	In einer Beziehung fremdgegangen	1774	-
+2625	keep	sixteen	Beziehungsperson beim Fremdgehen im Bett erwischt	-	-
+2626	merge	sixteen	Beim Sex eingeschlafen	1508	-
+2627	drop	-	Mit jemandem gebadet	-	-
+2628	keep	sixteen	Der Beziehungsperson einen sexy Spitznamen gegeben	-	-
+2629	merge	sixteen	Gemeinsam einen Porno geschaut	2615	-
+2630	edit	sixteen	Dirty Talk mit der Beziehungsperson	-	Ich hab noch nie beim Sex Dirty Talk ausprobiert.
+2631	keep	sixteen	Gemeinsam im Sexshop gewesen	-	-
+2632	merge	sixteen	Sexspielzeug beim Sex benutzt	493	-
+2633	keep	sixteen	Fremde Unterwäsche zur Arbeit getragen	-	-
+2634	edit	sixteen	Sexfantasie über ein Geschwister der Beziehungsperson	-	Ich hab noch nie davon fantasiert, mit dem Bruder oder der Schwester meiner Partnerin oder meines Partners Sex zu haben.
+2635	keep	sixteen	Beim Sex trotz aller Mühe zu laut gewesen	-	-
+2636	keep	sixteen	Jemanden geküsst, während die Beziehungsperson nebenan war	-	-
+2637	keep	naughty	Beim Sex ineinander stecken geblieben	-	-
+2638	edit	sixteen	Beim Sex einvernehmlich die Kontrolle abgegeben	-	Ich hab noch nie beim Sex einvernehmlich die Kontrolle abgegeben.
+2639	merge	sixteen	Beim Sex Handschellen benutzt	261	-
+2640	keep	sixteen	Eine akrobatische Sexstellung ausprobiert	-	-
+2641	merge	sixteen	Sex ohne Kondom gehabt	871	-
+2642	keep	sixteen	Beim Sex aufs Handy geschaut	-	-
+2643	keep	sixteen	Sexnachrichten vor der Beziehungsperson versteckt	-	-
+2644	keep	sixteen	Sexwünsche für sich behalten	-	-
+2645	merge	sixteen	Beim Sex an jemand anderen gedacht	20	-
+2646	keep	sixteen	Gemeinsam auf einer Swingerparty gewesen	-	-
+2647	keep	sixteen	Beim Sex von jemandem aus dem Freundeskreis fantasiert	-	-
+2648	keep	sixteen	Heimlich Social-Media-Konten der Beziehungsperson durchstöbert	-	-
+2649	keep	lame	Bei den Schwiegereltern in spe einen schlechten Eindruck gemacht	-	-
+2650	keep	lame	Beziehungsperson bei etwas Peinlichem erwischt	-	-
+2651	keep	lame	Einen Liebesbrief später bereut	-	-
+2652	merge	naughty	Einen Furz jemand anderem in die Schuhe geschoben	2908	-
+2653	keep	naughty	Vor den Eltern der Beziehungsperson gefurzt	-	-
+2654	merge	sixteen	Rollenspiel im Bett ausprobiert	1063	-
+2655	keep	lame	Über eine frühere Beziehung gelogen	-	-
+2656	keep	lame	Mit einer zu anhänglichen Person zusammen gewesen	-	-
+2657	merge	lame	Beziehungsgeschenk weitergeschenkt	2526	-
+2658	keep	lame	Auf eine frühere Beziehung eifersüchtig gewesen	-	-
+2659	keep	lame	Schon im ersten Beziehungsmonat die Eltern kennengelernt	-	-
+2660	drop	-	Mit einem Kosenamen angesprochen worden	-	-
+2661	keep	sixteen	Geflirtet, obwohl man vergeben war	-	-
+2662	keep	lame	Ein für die Beziehungsperson gekauftes Geschenk selbst behalten	-	-
+2663	keep	sixteen	Private Mails oder Nachrichten der Beziehungsperson durchstöbert	-	-
+2664	drop	-	Eine Paartherapie gemacht	-	-
+2665	drop	-	Beziehungsperson mit Schweigen bestraft	-	-
+2666	keep	lame	Gefühle vorgetäuscht, um eine Trennung zu verhindern	-	-
+2667	keep	lame	Sich trotz Beziehung wie das fünfte Rad gefühlt	-	-
+2668	keep	lame	Sich in der Beziehung ignoriert gefühlt	-	-
+2669	keep	lame	Jemanden mit Kindern gedatet	-	-
+2670	keep	lame	Beziehungsperson mochte den eigenen Freundeskreis nicht	-	-
+2671	keep	lame	Sich eine Hochzeit mit der Beziehungsperson ausgemalt	-	-
+2672	drop	-	Von der Beziehungsperson bekocht worden	-	-
+2673	keep	lame	In der Öffentlichkeit mit der Beziehungsperson gestritten	-	-
+2674	merge	lame	Begeisterung für ein Geschenk vorgetäuscht	2523	-
+2675	edit	lame	Ein großes Geheimnis in der Beziehung verschwiegen	-	Ich hab noch nie meiner Partnerin oder meinem Partner ein großes Geheimnis verschwiegen.
+2676	keep	lame	Eine Party für den Erfolg der Beziehungsperson organisiert	-	-
+2677	merge	lame	Mit der Beziehungsperson bis morgens geredet und gelacht	2454	-
+2678	keep	lame	Über das eigene Ziel gelogen	-	-
+2679	keep	lame	Beim Besuch der Beziehungsperson so getan, als wäre niemand da	-	-
+2680	drop	-	Als Paar auf einer Party gewesen	-	-
+2681	edit	lame	Von der Beziehungsperson beim Lügen erwischt worden	-	Ich bin noch nie von meiner Partnerin oder meinem Partner bei einer Lüge erwischt worden.
+2682	keep	lame	Ein Halloween-Partnerkostüm getragen	-	-
+2683	keep	lame	Sympathie für die Familie der Beziehungsperson vorgetäuscht	-	-
+2684	keep	lame	Ein „Ich liebe dich“ nicht erwidert	-	-
+2685	merge	naughty	Heimlich die Zahnbürste der Beziehungsperson benutzt	611	-
+2686	merge	sixteen	In einer offenen Beziehung gelebt	1105	-
+2687	drop	-	Der Beziehungsperson bei einem Ziel geholfen	-	-
+2688	keep	lame	Angst vor dem Kennenlernen der Eltern gehabt	-	-
+2689	keep	lame	Den gemeinsamen Jahrestag vergessen	-	-
+2690	keep	sixteen	Trotz Beziehung eine Flirtnachricht an jemand anderen geschickt	-	-
+2691	drop	-	Früher jemanden geliebt	-	-
+2692	drop	-	Unspezifische Lüge in der Beziehung	-	-
+2693	merge	sixteen	Handy der Beziehungsperson durchsucht	2730	-
+2694	drop	-	Sich um die Beziehungsperson unterwegs gesorgt	-	-
+2695	keep	lame	Vor Freunden schlecht über die Beziehungsperson geredet	-	-
+2696	drop	-	Unklar, wem gegenüber welche Gefühle vorgetäuscht wurden	-	-
+2697	keep	lame	Die eigene Beziehungsperson nicht attraktiv gefunden	-	-
+2698	merge	lame	Beziehungsperson beim falschen Namen genannt	3047	-
+2699	merge	sixteen	Erotisches Rollenspiel	1063	-
+2700	keep	naughty	Vor der Beziehungsperson gefurzt	-	-
+2701	keep	lame	Die eigene Heirat bereut	-	-
+2702	edit	sixteen	Direkt nach dem Sex eingeschlafen	-	Ich bin noch nie direkt nach dem Sex eingeschlafen.
+2703	keep	lame	Für ein zweites Date keine Zeit vorgetäuscht	-	-
+2704	keep	lame	Nachricht für die Beziehungsperson an die falsche Person geschickt	-	-
+2705	keep	sixteen	Dreier mit der eigenen Beziehungsperson gehabt	-	-
+2706	merge	lame	Freude über ein Beziehungsgeschenk vorgetäuscht	2523	-
+2707	merge	sixteen	Beziehungsperson versehentlich beim Namen der Ex-Beziehung genannt	255	-
+2708	merge	sixteen	Heimlich von jemand anderem fantasiert	2436	-
+2709	merge	sixteen	Heimlich das Handy der Beziehungsperson durchsucht	2730	-
+2710	keep	lame	Familie oder Freunde der Beziehungsperson heimlich nicht gemocht	-	-
+2711	keep	lame	Eine schlechte Angewohnheit in der Beziehung verheimlicht	-	-
+2712	edit	lame	Eine romantische Überraschung kam nicht gut an	-	Ich hab noch nie eine romantische Geste meiner Partnerin oder meines Partners insgeheim blöd gefunden.
+2713	edit	lame	Die aktuelle mit einer früheren Beziehung verglichen	-	Ich hab noch nie meine aktuelle Beziehung mit einer früheren verglichen.
+2714	keep	lame	Sich heimlich mehr Freiraum in der Beziehung gewünscht	-	-
+2715	keep	lame	Sich für einen gemeinsamen Auftritt in der Öffentlichkeit geschämt	-	-
+2716	keep	lame	Über Gefühle gelogen, um die Beziehungsperson zu schonen	-	-
+2717	keep	sixteen	Trotz Beziehung ein Date mit jemand anderem gehabt	-	-
+2718	merge	lame	Auf frühere Beziehungen eifersüchtig gewesen	2658	-
+2719	drop	-	Beziehungsperson wegen ihres Aussehens verunsichert	-	-
+2720	keep	lame	Sich bei einem Gespräch mit der Beziehungsperson gelangweilt	-	-
+2721	keep	lame	Sich nicht getraut, Schluss zu machen	-	-
+2722	keep	lame	Sich das Leben ohne die Beziehung ausgemalt	-	-
+2723	drop	-	Sich über die Hobbys der Beziehungsperson lustig gemacht	-	-
+2724	edit	lame	Selbstgekochtes Essen der Beziehungsperson heimlich nicht gemocht	-	Ich hab noch nie beim Essen verschwiegen, dass mir nicht schmeckt, was meine Partnerin oder mein Partner gekocht hat.
+2725	keep	lame	Das Gefühl gehabt, dass die Beziehungsperson nicht zuhört	-	-
+2726	keep	lame	Sich in der Beziehung nicht als Priorität gefühlt	-	-
+2727	keep	naughty	Mit einer neuen Sexstellung komplett gescheitert	-	-
+2728	keep	sixteen	Für jemanden aus dem Freundeskreis der Beziehungsperson geschwärmt	-	-
+2729	merge	sixteen	Erotisches Rollenspiel mit der Beziehungsperson	1063	-
+2730	keep	sixteen	Heimlich das Handy der Beziehungsperson durchsucht	-	-
+2731	keep	sixteen	Für eine verheiratete Person geschwärmt	-	-
+2732	drop	-	Unspezifische Lüge gegenüber Freundin oder Freund	-	-
+2733	merge	sixteen	Die eigene Beziehungsperson betrogen	1774	-
+2734	keep	lame	Heimlich vom Teller der Beziehungsperson genascht	-	-
+2735	edit	lame	Einen Brief an die Zahnfee geschrieben	-	Ich hab noch nie einen Brief an die Zahnfee geschrieben.
+2736	keep	lame	Als älteres Kind Babynahrung probiert	-	-
+2737	keep	lame	Zur Schulleitung zitiert worden	-	-
+2738	keep	lame	Einen Ball an den Kopf bekommen	-	-
+2739	keep	lame	Dem Weihnachtsmann einen Brief geschrieben	-	-
+2740	drop	-	Bei jemandem übernachtet	-	-
+2741	keep	naughty	Katzenfutter probiert	-	-
+2742	merge	lame	Bei „Titanic“ geweint	581	-
+2743	merge	lame	Bei einem Pixar-Film geweint	581	-
+2744	keep	lame	Kuchenreste von einer Geburtstagskerze geleckt	-	-
+2745	keep	lame	Vor dem Spiegel mit sich selbst geredet	-	-
+2746	keep	lame	Spielsachen Namen gegeben	-	-
+2747	drop	-	Am Daumen gelutscht	-	-
+2748	drop	-	Etwas aus einem Schulbusfenster geworfen	-	-
+2749	drop	-	Als Kind ins Bett gepinkelt	-	-
+2750	keep	lame	Den Hund für fehlende Hausaufgaben verantwortlich gemacht	-	-
+2751	edit	naughty	Beim Popelessen erwischt worden	-	Ich bin noch nie dabei erwischt worden, wie ich meine Popel gegessen habe.
+2752	merge	lame	Eine Kissenburg gebaut	2341	-
+2753	keep	lame	Im Unterricht oder in einer Besprechung eingeschlafen	-	-
+2754	merge	lame	Unbemerkt Kleidung falsch herum getragen	3012	-
+2755	keep	lame	Eine verrückte Frisur ausprobiert	-	-
+2756	merge	lame	In einem Zoom-Meeting eingeschlafen	2753	-
+2757	keep	lame	Milch vor den Cornflakes in die Schüssel gegossen	-	-
+2758	keep	lame	Einen Schneeengel gemacht	-	-
+2759	merge	naughty	Eigene Popel gegessen	2751	-
+2760	keep	lame	Angst im Dunkeln gehabt	-	-
+2761	merge	lame	Im Lockdown eine Deckenhöhle gebaut	2341	-
+2762	keep	sixteen	Blumen aus dem Nachbargarten gepflückt	-	-
+2763	merge	lame	Eine Lehrkraft versehentlich „Mama“ genannt	1861	-
+2764	keep	naughty	Ein Hundeleckerli gegessen	-	-
+2765	drop	-	In einem Baumhaus gesessen	-	-
+2766	keep	lame	Ein Baumhaus gebaut	-	-
+2767	keep	lame	Bei einer Spritze geweint	-	-
+2768	keep	lame	Ohne Rückfrage bei Mama die Haare schneiden lassen	-	-
+2769	drop	-	Als Kind gemobbt worden	-	-
+2770	keep	lame	Versucht, mit der Zunge die Nase zu berühren	-	-
+2771	keep	lame	Bei Schultheater oder Talentshow mitgemacht	-	-
+2772	keep	lame	Bei einer Hochzeit Blumen gestreut oder Ringe getragen	-	-
+2773	merge	sixteen	Für die Beziehungsperson von jemandem aus dem Freundeskreis geschwärmt	2868	-
+2774	merge	sixteen	Für eine Lehrkraft oder einen Professor geschwärmt	2786	-
+2775	edit	sixteen	Für die eigene Führungskraft geschwärmt	-	Ich hab noch nie für meine Chefin oder meinen Chef geschwärmt.
+2776	keep	lame	Schwarm nur wegen des Aussehens	-	-
+2777	keep	lame	Schule oder Arbeit geschwänzt	-	-
+2778	keep	lame	Justin Bieber unter der Dusche gesungen	-	-
+2779	merge	lame	Für eine Zeichentrickfigur geschwärmt	2781	-
+2780	merge	sixteen	Für die Freundin eines Freundes geschwärmt	2868	-
+2781	keep	lame	Für eine fiktive Figur geschwärmt	-	-
+2782	merge	lame	In die beste Freundschaft verknallt	672	-
+2783	keep	sixteen	Profil des Schwarms durchforstet	-	-
+2784	drop	-	In der Schule als cool gegolten	-	-
+2785	keep	lame	Krankheit für die Schule vorgetäuscht	-	-
+2786	keep	sixteen	Für eine Lehrkraft geschwärmt	-	-
+2787	merge	sixteen	Neues Date der Ex-Person online ausgekundschaftet	426	-
+2788	merge	lame	Peinliche Begegnung mit dem Schwarm	2791	-
+2789	keep	lame	Fremde Person in Bus oder Bahn angehimmelt	-	-
+2790	keep	lame	An TikTok-Tanz gescheitert	-	-
+2791	keep	lame	Vor Schwarm cool wirken wollen und Unsinn gesagt	-	-
+2792	keep	lame	Im Traum nackt in Schule oder Büro aufgetaucht	-	-
+2793	merge	lame	Vor dem Spiegel den Star gespielt	179	-
+2794	edit	sixteen	Jemandem den Schwarm ausspannen wollen	-	Ich hab noch nie versucht, jemandem den Schwarm auszuspannen.
+2795	merge	lame	Interesse vorgetäuscht, um Schwarm zu beeindrucken	2379	-
+2796	drop	-	Vom eigenen Schwarm geträumt	-	-
+2797	merge	lame	Beim Cooltun vor Schwarm blamiert	2791	-
+2798	keep	lame	Nachricht an Schwarm geschrieben, aber nicht abgeschickt	-	-
+2799	keep	lame	Gespräch mit Schwarm vorher geprobt	-	-
+2800	keep	lame	Zufälliges Treffen mit Umweg eingefädelt	-	-
+2801	edit	sixteen	Über Freunde heimlich nach dem Schwarm gefragt	-	Ich hab noch nie bei Freunden unauffällig nach meinem Schwarm gefragt.
+2802	keep	lame	Playlist mit Erinnerungen an den Schwarm erstellt	-	-
+2803	keep	lame	Sternzeichen des Schwarms ausgeforscht	-	-
+2804	drop	-	Vom perfekten Date mit dem Schwarm geträumt	-	-
+2805	drop	-	Interesse nur angedeutet	-	-
+2806	drop	-	Wiederholt vom Schwarm geträumt	-	-
+2807	keep	lame	Für den Schwarm freiwillig an einen ungeliebten Ort gegangen	-	-
+2808	keep	lame	Toilettengang als Ausrede im Unterricht	-	-
+2809	keep	lame	Ärger fürs Texten im Unterricht	-	-
+2810	drop	-	Im Schulstück mitgespielt	-	-
+2811	edit	lame	Heimlich einen Film mit höherer Altersfreigabe gesehen	-	Ich hab meinen Eltern noch nie erzählt, ich würde einen harmlosen Film sehen, und bin stattdessen in einen Film ab 18 gegangen.
+2812	keep	lame	Ausrede für fehlende Hausaufgaben erfunden	-	-
+2813	merge	lame	T-Shirt unbemerkt auf links in der Schule getragen	3012	-
+2814	drop	-	Prügelei im Schulbus	-	-
+2815	keep	lame	Nacht für ein Schulprojekt durchgearbeitet	-	-
+2816	merge	lame	Nach dem ersten Treffen sofort verknallt	2823	-
+2817	drop	-	Nervös vor dem Date gewesen	-	-
+2818	keep	lame	Dem Schwarm die ganze Nacht geschrieben	-	-
+2819	merge	lame	Für eine befreundete Person geschwärmt	2836	-
+2820	edit	lame	Nervosität vor dem ersten Kuss	-	Ich bin noch nie vor meinem ersten Kuss nervös geworden.
+2821	drop	-	Flirt-Emoji verschickt	-	-
+2822	keep	lame	Beim Anstarren des Schwarms erwischt	-	-
+2823	keep	lame	Nach einem Treffen den ganzen Tag an jemanden gedacht	-	-
+2824	merge	lame	Nach dem ersten Treffen schon vom Date fantasiert	2823	-
+2825	drop	-	Absichtlich neben den Schwarm gesetzt	-	-
+2826	merge	lame	Umweg gemacht, um den Schwarm zu sehen	2800	-
+2827	keep	lame	Ex-Person überall entfolgt	-	-
+2828	keep	sixteen	Beim Profilstöbern ein altes Foto gelikt	-	-
+2829	edit	lame	Online-Streit mit einer fremden Person	-	Ich hab mich noch nie in den sozialen Medien mit einer fremden Person gestritten.
+2830	keep	lame	So getan, als hätte man ein Meme verstanden	-	-
+2831	keep	lame	Unerwiderte Liebe in einer Freundschaft	-	-
+2832	merge	sixteen	Beim Profilstöbern versehentlich einen alten Beitrag gelikt	2828	-
+2833	merge	lame	Schule für Zeit mit Freunden geschwänzt	73	-
+2834	keep	lame	Im Schlafanzug zur Schule gegangen	-	-
+2835	merge	lame	Krankheit zum Schulschwänzen vorgetäuscht	2785	-
+2836	keep	lame	In jemanden aus der Freundesgruppe verknallt	-	-
+2837	drop	-	Auszeichnung bei der Arbeit erhalten	-	-
+2838	drop	-	Neben dem Vollzeitjob ein Geschäft gegründet	-	-
+2839	drop	-	Kurz nach Stellenantritt befördert worden	-	-
+2840	keep	sixteen	Fremdes Essen aus dem Bürokühlschrank genommen	-	-
+2841	drop	-	Partnerperson zur Arbeitsveranstaltung mitgebracht	-	-
+2842	keep	sixteen	Beziehung mit jemandem aus dem Kollegium	-	-
+2843	merge	sixteen	Fremdes Mittagessen aus dem Bürokühlschrank gegessen	2840	-
+2844	keep	lame	Private Erledigungen während der Arbeitszeit	-	-
+2845	keep	lame	Hilfeanfrage aus dem Kollegium ignoriert	-	-
+2846	drop	-	Arbeitsgewohnheiten im Kollegium insgeheim nicht gemocht	-	-
+2847	keep	sixteen	Im Vorstellungsgespräch gelogen	-	-
+2848	drop	-	Blumenkranz getragen	-	-
+2849	merge	sixteen	Neue Beziehung der Ex-Person online ausgekundschaftet	426	-
+2850	drop	-	Von der Konkurrenz abgeworben worden	-	-
+2851	keep	sixteen	Betrunken ein Tattoo stechen lassen	-	-
+2852	merge	sixteen	Per Nachricht Schluss gemacht	1290	-
+2853	merge	sixteen	Freundschaft plus gehabt	2581	-
+2854	merge	sixteen	Fremdes Handy ohne Erlaubnis durchsucht	2730	-
+2855	keep	lame	Heimliche Verehrung entdeckt	-	-
+2856	merge	sixteen	Person mit deutlichem Altersunterschied gedatet	988	-
+2857	keep	lame	Jemanden desselben Geschlechts geküsst	-	-
+2858	keep	sixteen	One-Night-Stand auf Reisen	-	-
+2859	keep	sixteen	Gefälschten Ausweis gehabt	-	-
+2860	keep	sixteen	Nach einem Date nicht mehr geantwortet	-	-
+2861	edit	lame	Haarschnitt bereut	-	Ich hab noch nie einen Haarschnitt direkt danach bereut.
+2862	keep	lame	Von den Eltern beim Küssen erwischt worden	-	-
+2863	keep	sixteen	Über den Beziehungsstatus gelogen, um einer Lage zu entkommen	-	-
+2864	keep	sixteen	Schwarm mit deutlichem Altersunterschied	-	-
+2865	keep	sixteen	Einer neuen Bekanntschaft anzüglich geschrieben	-	-
+2866	merge	sixteen	One-Night-Stand mit kaum bekannter Person	1049	-
+2867	keep	sixteen	Geflirtet, um etwas zu bekommen	-	-
+2868	edit	sixteen	Für die Partnerperson im Freundeskreis geschwärmt	-	Ich hab noch nie heimlich für die Partnerperson von jemandem aus meinem Freundeskreis geschwärmt.
+2869	keep	sixteen	Jemanden geküsst, um eine dritte Person eifersüchtig zu machen	-	-
+2870	edit	sixteen	Auf einer öffentlichen Toilette rumgemacht	-	Ich hab noch nie mit jemandem auf einer öffentlichen Toilette rumgemacht.
+2871	keep	sixteen	Auf das erste Rummachen der Party gewettet	-	-
+2872	keep	sixteen	Im Urlaub rumgemacht	-	-
+2873	merge	sixteen	Strip-Poker gespielt	1563	-
+2874	keep	sixteen	Zwei Leute beim Sex überrascht	-	-
+2875	merge	sixteen	Für ein Elternteil einer befreundeten Person geschwärmt	2516	-
+2876	merge	sixteen	Für Gratisdrinks mit der Bedienung geflirtet	2497	-
+2877	merge	sixteen	Bei der Zahl der Sexpartner gelogen	864	-
+2878	keep	sixteen	Sex im Auto gehabt	-	-
+2879	keep	sixteen	Sexnachrichten außerhalb einer Beziehung geschrieben	-	-
+2880	keep	sixteen	Auf Dienstreise rumgemacht	-	-
+2881	keep	sixteen	Als Mutprobe jemanden geküsst	-	-
+2882	merge	sixteen	Mit anderen nackt gebadet	1472	-
+2883	keep	lame	Sich als jemand anderes ausgegeben, um Ärger zu vermeiden	-	-
+2884	keep	sixteen	Beim Einlass übers Alter gelogen	-	-
+2885	drop	-	Romantische Begegnung allgemein bereut	-	-
+2886	merge	sixteen	Für einen Vorteil geflirtet	2867	-
+2887	keep	sixteen	Sich beim Flirten als single ausgegeben	-	-
+2888	keep	sixteen	In einem Liebesdreieck gelandet	-	-
+2889	keep	sixteen	Anzügliches Foto von einer fremden Person bekommen	-	-
+2890	merge	sixteen	One-Night-Stand mit Online-Bekanntschaft	1100	-
+2891	keep	sixteen	Dating-App-Match innerhalb einer Stunde nähergekommen	-	-
+2892	drop	-	Beim Küssen in der Öffentlichkeit gesehen worden	-	-
+2893	drop	-	Jemanden bloß zum Spaß verführen wollen	-	-
+2894	merge	sixteen	Mit einer Clubbekanntschaft rumgemacht	2505	-
+2895	merge	lame	Gleichgeschlechtlichen Kuss ausprobiert	2857	-
+2896	keep	sixteen	Geflirtet, um die Ex-Person eifersüchtig zu machen	-	-
+2897	keep	sixteen	Mit erfundenem Beruf geprahlt	-	-
+2898	keep	lame	Beim Brettspiel geschummelt	-	-
+2899	drop	-	Beim Wichteln mitgemacht	-	-
+2900	merge	lame	Im Fernsehen aufgetreten	201	-
+2901	drop	-	Im Radio aufgetreten	-	-
+2902	keep	lame	Bei einer Talentshow aufgetreten	-	-
+2903	drop	-	Andere gemobbt	-	-
+2904	keep	naughty	Zwei Tage keine Zähne geputzt	-	-
+2905	merge	lame	Ein Geschenk weitergeschenkt	2526	-
+2906	drop	-	Schwarm ohne klaren Kontext gestalkt	-	-
+2907	merge	lame	Schmutzige Babywindel gewechselt	2958	-
+2908	keep	naughty	Eigenen Furz jemand anderem zugeschoben	-	-
+2909	keep	lame	Nach einem Missgeschick anderen die Schuld gegeben	-	-
+2910	keep	naughty	Popel an der Kleidung abgewischt	-	-
+2911	edit	lame	In der Schule nachgesessen	-	Ich hab noch nie in der Schule nachsitzen müssen.
+2912	keep	naughty	Nach einer Fahrgeschäftfahrt gekotzt	-	-
+2913	drop	-	Babys um ihr Leben beneidet	-	-
+2914	drop	-	Bedeutung von Serendipität gewusst	-	-
+2915	drop	-	Sich vor einer eingebildeten Krankheit gefürchtet	-	-
+2916	drop	-	Sich von Gleichaltrigen beeinflussen lassen	-	-
+2917	drop	-	Harmonie gemocht und schlechte Behandlung genossen	-	-
+2918	drop	-	Ein persönliches Treffen bevorzugt	-	-
+2919	drop	-	Therapie oder Beratung in Anspruch genommen	-	-
+2920	drop	-	Über kulturelle Unterschiede hinweg gedatet	-	-
+2921	drop	-	An eine höhere Macht geglaubt	-	-
+2922	drop	-	Sich ein Leben ohne Kinder gewünscht	-	-
+2923	drop	-	Ernsthaft über einen Umzug in eine andere Stadt nachgedacht	-	-
+2924	keep	lame	Für einen Schwarm ein neues Hobby angefangen	-	-
+2925	drop	-	Ein Kind adoptiert	-	-
+2926	drop	-	Angst vor einem Gespräch mit den Eltern gehabt	-	-
+2927	drop	-	Unerwiderte Liebe ohne konkreten Kontext	-	-
+2928	keep	lame	Auf die erste Nachricht der anderen Person gehofft	-	-
+2929	keep	lame	Eine Liedzeile als versteckte Botschaft geteilt	-	-
+2930	keep	lame	Gemeinsame Serie heimlich zu Ende geschaut	-	-
+2931	edit	lame	Einen exklusiven Insiderwitz gehabt	-	Ich hab noch nie einen albernen Insiderwitz mit jemandem gehabt, den sonst niemand verstanden hat.
+2932	keep	lame	Mit mehr als zehn Leuten Urlaub gemacht	-	-
+2933	drop	-	Einseitige Bindung an eine prominente Person aufgebaut	-	-
+2934	edit	lame	Stundenlang von Wikipedia-Artikel zu Wikipedia-Artikel geklickt	-	Ich hab noch nie stundenlang auf Wikipedia weitergeklickt und dabei vergessen, was ich eigentlich nachschlagen wollte.
+2935	keep	lame	Wegen Promi-Trennung oder Promi-Tod wie bei Bekannten geweint	-	-
+2936	keep	lame	Heftiger Streit mit der besten Freundschaft	-	-
+2937	edit	lame	Freundschaft nur aus Nostalgie aufrechterhalten	-	Ich bin noch nie nur wegen unserer gemeinsamen Vergangenheit mit jemandem befreundet geblieben.
+2938	drop	-	Mit der Partnerperson über Heirat gesprochen	-	-
+2939	keep	lame	Bungee- oder Fallschirmsprung gemacht	-	-
+2940	drop	-	Rund 193 km/h auf der Autobahn gefahren	-	-
+2941	keep	lame	Mit Freunden auf dem Roadtrip verfahren	-	-
+2942	keep	lame	Sechs Stunden fast ohne Pause gezockt	-	-
+2943	drop	-	Eine Nacht im Krankenhaus verbracht	-	-
+2944	drop	-	Im Gedränge den Anschluss an die Gruppe verloren	-	-
+2945	keep	lame	Essen mit dem Haustier geteilt	-	-
+2946	drop	-	Sex mit einem unwissenden Familienmitglied im selben Raum	-	-
+2947	merge	lame	Von den Eltern beim Rummachen überrascht	2862	-
+2948	merge	lame	Streit mit bester Freundin oder bestem Freund	2936	-
+2949	edit	lame	Familienfeier geschwänzt	-	Ich hab noch nie eine Familienfeier absichtlich sausen lassen.
+2950	merge	lame	Dem Familienfest an Weihnachten ferngeblieben	2949	-
+2951	keep	sixteen	Eltern über das eigene Ziel angelogen	-	-
+2952	merge	sixteen	Dem Geschwister heimlich etwas weggenommen und behalten	2963	-
+2953	keep	lame	Geburtstag einer nahestehenden Person vergessen	-	-
+2954	keep	lame	Bei schicker Veranstaltung Essen auf sich verschüttet	-	-
+2955	keep	lame	Im Laden verlaufen und Hilfe beim Wiederfinden der Gruppe gebraucht	-	-
+2956	merge	lame	Geburtstag eines Freundes vergessen	2953	-
+2957	merge	lame	Vorwand zum frühen Abgang von einer Einweihungsparty erfunden	1909	-
+2958	keep	lame	Einem Baby die Windel gewechselt	-	-
+2959	keep	sixteen	Krankheit in der Familie als Vorwand für Arbeitsausfall erfunden	-	-
+2960	merge	lame	Geburtstag einer nahestehenden Person vergessen	2953	-
+2961	keep	lame	Ganzen Homeoffice-Tag im Schlafanzug verbracht	-	-
+2962	keep	lame	Essen vom fremden Mittagstablett stibitzt	-	-
+2963	keep	sixteen	Einem Geschwister heimlich etwas weggenommen	-	-
+2964	keep	lame	Eigentum der Mutter kaputtgemacht und verschwiegen	-	-
+2965	keep	lame	Etwas von den Eltern genommen und verloren	-	-
+2966	keep	lame	Eine Nacht im Garten geschlafen	-	-
+2967	keep	lame	Nach einem Albtraum zu den Eltern ins Bett gekrochen	-	-
+2968	keep	sixteen	Tagebuch eines Geschwisters gelesen	-	-
+2969	edit	lame	Von der eigenen Überraschungsparty überrascht	-	Ich bin noch nie mit einer Party überrascht worden.
+2970	keep	lame	Als erwachsene Person einen Disneypark besucht	-	-
+2971	keep	lame	Vor Publikum ausgerutscht und hingefallen	-	-
+2972	keep	lame	Eltern haben einen vor Freunden blamiert	-	-
+2973	keep	lame	Serienbegeisterung für die Partnerperson vorgetäuscht	-	-
+2974	merge	lame	Frühstück ans Bett gebracht	2449	-
+2975	keep	lame	Partnerperson versehentlich öffentlich blamiert	-	-
+2976	keep	lame	Playlist für die Partnerperson erstellt	-	-
+2977	keep	lame	Kaugummi in den Haaren gehabt	-	-
+2978	merge	naughty	Sich in die Hose gemacht	2265	-
+2979	drop	-	Eigenes Singen als Video aufgenommen	-	-
+2980	drop	-	Einen Zaun überquert	-	-
+2981	drop	-	Im Bett gefrühstückt	-	-
+2982	merge	lame	Lautes Selbstgespräch geführt	2035	-
+2983	keep	naughty	In der Öffentlichkeit gepinkelt	-	-
+2984	drop	-	Ins Gesicht geschlagen worden	-	-
+2985	drop	-	Beim Lagerfeueraufbau geholfen	-	-
+2986	keep	lame	Ein vermeintliches UFO entdeckt	-	-
+2987	keep	lame	Im Aufzug stecken geblieben	-	-
+2988	keep	lame	Im Wald übernachtet	-	-
+2989	merge	lame	Den ganzen Tag im Schlafanzug verbracht	920	-
+2990	keep	lame	In einer Limousine mitgefahren	-	-
+2991	merge	lame	Eine Schlange gehalten	131	-
+2992	keep	lame	Ein rohes Ei gegessen	-	-
+2993	drop	-	Eine rohe Kartoffel gegessen	-	-
+2994	keep	lame	Essen heimlich statt in den Mund in den Müll befördert	-	-
+2995	drop	-	Draußen im Regen gespielt	-	-
+2996	keep	naughty	Toilettenspülung vergessen	-	-
+2997	edit	lame	Einrad gefahren	-	Ich bin noch nie Einrad gefahren.
+2998	drop	-	Motorrad gefahren	-	-
+2999	drop	-	Straßenbahn gefahren	-	-
+3000	drop	-	Jetski gefahren	-	-
+3001	keep	lame	Sich ausgesperrt	-	-
+3002	edit	lame	In einem YouTube-Video zu sehen gewesen	-	Ich bin noch nie in einem YouTube-Video zu sehen gewesen.
+3003	keep	lame	Öffentlich Tränen gelacht	-	-
+3004	edit	lame	Gegen eine übersehene Glastür gelaufen	-	Ich bin noch nie gegen eine Glastür gelaufen, weil ich sie nicht gesehen hab.
+3005	merge	lame	Lehrkraft als Mama oder Papa angesprochen	1861	-
+3006	merge	lame	Vor einer Menschenmenge gestolpert	2971	-
+3007	merge	lame	Im falschen Moment gelacht	1859	-
+3008	merge	lame	Mitten im Gespräch einen Namen vergessen	1977	-
+3009	merge	lame	Nachricht an die falsche Person geschickt	242	-
+3010	merge	lame	Krankheit zum Schwänzen vorgetäuscht	2785	-
+3011	merge	lame	Beim Selbstgespräch erwischt	2035	-
+3012	keep	lame	Den ganzen Tag unbemerkt Kleidung auf links getragen	-	-
+3013	keep	naughty	Beim Lachen kam etwas aus der Nase	-	-
+3014	merge	lame	Zurückgewinkt, obwohl jemand anderes gemeint war	1857	-
+3015	keep	lame	Sich an einem übersichtlichen Ort verlaufen	-	-
+3016	drop	-	Bei einem unbestimmten Fehltritt erwischt	-	-
+3017	merge	lame	Den ganzen Tag Essensreste zwischen den Zähnen gehabt	2033	-
+3018	merge	sixteen	Beim Profilstöbern ein altes Foto gelikt	2828	-
+3019	edit	lame	An einem peinlichen Ort eingeschlafen	-	Ich bin noch nie an einem peinlichen Ort eingeschlafen.
+3020	keep	lame	Eine fremde mit einer bekannten Person verwechselt	-	-
+3021	edit	lame	Beim Solosingen oder Solotanzen ertappt	-	Ich bin noch nie dabei ertappt worden, wie ich allein gesungen oder getanzt hab.
+3022	keep	lame	Vor anderen an einer Treppenstufe hängen geblieben	-	-
+3023	merge	lame	Über etwas Unangebrachtes gelacht	1859	-
+3024	merge	lame	Screenshot an die Person aus dem Screenshot geschickt	2032	-
+3025	keep	lame	Kleidungspanne in der Öffentlichkeit gehabt	-	-
+3026	edit	lame	Beim Betreten eines Raums den Anlass vergessen	-	Ich hab noch nie direkt nach dem Betreten eines Raums vergessen, was ich dort wollte.
+3027	keep	sixteen	Von der Person erwischt, über die man lästert	-	-
+3028	merge	lame	Im wichtigen Moment falschen Namen gesagt	3047	-
+3029	keep	lame	Aus Versehen auf „Allen antworten“ geklickt	-	-
+3030	drop	-	Sich Fuß oder Hand eingeklemmt	-	-
+3031	keep	lame	Jemandem gewinkt, der einen nicht erkannt hat	-	-
+3032	merge	lame	Eine peinliche Lage durch Lachen verschlimmert	1859	-
+3033	keep	lame	Nur durchs Schreiben Gefühle entwickelt	-	-
+3034	drop	-	Zwei Tage dieselben Klamotten getragen	-	-
+3035	merge	lame	Beim Selbstgespräch erwischt	2035	-
+3036	drop	-	Unspezifischer Diebstahl	-	-
+3037	merge	sixteen	Liebe ohne entsprechende Gefühle beteuert	262	-
+3038	edit	sixteen	Jemanden für den eigenen Vorteil hängen lassen	-	Ich hab noch nie jemanden hängen lassen, um selbst besser dazustehen.
+3039	merge	sixteen	Heimlich fremdes Handy durchsucht	2730	-
+3040	merge	lame	Lob für fremde Leistung kassiert	1534	-
+3041	drop	-	Unspezifische Aktion aus Eifersuchtsabsicht	-	-
+3042	merge	lame	In der Öffentlichkeit gestolpert	2971	-
+3043	merge	lame	Gegen eine übersehene Glastür gelaufen	3004	-
+3044	merge	naughty	Vor Lachen geweint oder in die Hose gemacht	3081	-
+3045	merge	lame	Essen vom Boden gegessen	1499	-
+3046	merge	naughty	Vor Lachen in die Hose gemacht oder geweint	3081	-
+3047	keep	lame	Jemanden mit falschem Namen angesprochen	-	-
+3048	merge	sixteen	Beim Profilstöbern ein altes Foto gelikt	2828	-
+3049	merge	lame	Im denkbar unpassendsten Moment gelacht	1859	-
+3050	merge	lame	Bekanntschaft mit fremder Person vorgetäuscht	2464	-
+3051	keep	sixteen	Für jemanden in der Runde geschwärmt	-	-
+3052	merge	lame	Für ein Geschwister aus dem Freundeskreis geschwärmt	2260	-
+3053	keep	sixteen	Gewagte Nachricht an den Schwarm geschickt	-	-
+3054	keep	lame	Auf die Beziehung anderer neidisch gewesen	-	-
+3055	merge	lame	Liebesbrief oder Liebesgedicht geschrieben	247	-
+3056	drop	-	Unspezifische verbotene Verliebtheit	-	-
+3057	merge	lame	Vor Publikum gestolpert und hingefallen	2971	-
+3058	merge	lame	Vor anderen gegen eine Glastür gelaufen	3004	-
+3059	merge	lame	Jemanden persönlich mit falschem Namen angesprochen	3047	-
+3060	merge	lame	Im völlig falschen Moment gelacht	1859	-
+3061	keep	lame	Gedanken aus Versehen laut ausgesprochen	-	-
+3062	merge	lame	Anvertrautes Geheimnis weitererzählt	2520	-
+3063	merge	lame	Tränen gelacht	3003	-
+3064	keep	lame	Aus Versehen in den falschen Raum gegangen	-	-
+3065	merge	lame	Kleidung unbemerkt auf links getragen	3012	-
+3066	merge	lame	In der Öffentlichkeit Selbstgespräch geführt	2035	-
+3067	merge	lame	In einer ernsten Lage gelacht	1859	-
+3068	merge	lame	Vor dem Spiegel gesungen	179	-
+3069	keep	lame	Beim Lachen durch die Nase geschnaubt	-	-
+3070	merge	lame	Zurückgewinkt, obwohl man nicht gemeint war	1857	-
+3071	merge	lame	Eine Lehrkraft aus Versehen Mama oder Papa genannt	1861	-
+3072	merge	lame	Auf etwas Peinlichem ausgerutscht	2971	-
+3073	keep	lame	Zwei unterschiedliche Schuhe getragen	-	-
+3074	merge	lame	An einem vertrauten Ort verlaufen	3015	-
+3075	keep	lame	Während eines Horrorfilms gelacht	-	-
+3076	drop	-	Nach Mitternacht wach geblieben	-	-
+3077	keep	lame	Eine ganze Pizza allein gegessen	-	-
+3078	merge	lame	Krankheit fürs Schulschwänzen vorgetäuscht	2785	-
+3079	edit	sixteen	Ein Social-Media-Profil heimlich durchforstet	-	Ich hab noch nie heimlich das Social-Media-Profil von jemandem bis zu den ältesten Beiträgen durchforstet.
+3080	keep	lame	Ohne Krankheit bei der Arbeit krankgemeldet	-	-
+3081	keep	naughty	Vor Lachen ein bisschen in die Hose gemacht	-	-
+3082	merge	lame	Öffentlich gestolpert und Unbeteiligtheit gespielt	2971	-
+3083	merge	lame	Einen fremden Gruß irrtümlich erwidert	1857	-
+3084	drop	-	In ein anderes Land gereist	-	-
+3085	drop	-	Ein Instrument gelernt	-	-
+3086	drop	-	Den Ozean gesehen	-	-

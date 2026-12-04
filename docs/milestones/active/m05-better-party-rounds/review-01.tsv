@@ -1,0 +1,770 @@
+1	keep	lame	42 Stunden wach	-	-
+2	keep	sixteen	Betrunken den Heimweg verloren	-	-
+3	edit	sixteen	Falscher Name beim Sex	-	Ich hab noch nie beim Sex den Namen einer anderen Person gesagt.
+4	keep	lame	Kopf kahl rasiert	-	-
+5	keep	sixteen	Hilfsmittel bei der Selbstbefriedigung	-	-
+6	keep	lame	Kuss danach bereut	-	-
+7	drop	-	In eine andere Stadt ziehen wollen	-	-
+8	keep	sixteen	Fremdes Passwort erraten wollen	-	-
+9	keep	sixteen	Erotisches Fotoshooting	-	-
+10	keep	lame	Strafzettel kassiert	-	-
+11	drop	-	Unspezifischer Diebstahl	-	-
+12	keep	sixteen	Im Lagerraum bei der Arbeit rumgemacht	-	-
+13	keep	sixteen	Badezimmertür vor dem Partner offen gelassen	-	-
+14	drop	-	Jemandem das Leben gerettet	-	-
+15	keep	sixteen	Gekifft	-	-
+16	drop	-	Harte Drogen konsumiert	-	-
+17	keep	lame	Flug verpasst	-	-
+18	keep	naughty	Vor Lachen gepinkelt	-	-
+19	edit	sixteen	Eltern fragen nach dem ersten Mal	-	Ich hab noch nie meinen Eltern sagen müssen, ob ich schon Sex hatte.
+20	keep	sixteen	Beim Sex an jemand anderen gedacht	-	-
+21	edit	sixteen	Name des Sexpartners vergessen	-	Ich hab noch nie mit jemandem geschlafen, an dessen Namen ich mich nicht erinnern konnte.
+22	keep	lame	Familiengeburtstag vergessen	-	-
+23	drop	-	Das erste Mal einer anderen Person	-	-
+24	drop	-	Fingernägel gekaut	-	-
+25	keep	naughty	In der Öffentlichkeit eingepinkelt	-	-
+26	edit	sixteen	Unerwartet jemanden nackt gesehen	-	Ich hab noch nie versehentlich jemanden nackt gesehen, den ich nicht nackt sehen wollte.
+27	merge	sixteen	Im Vollrausch die eigene Adresse vergessen	2	-
+28	keep	sixteen	Zwei Beziehungen gleichzeitig	-	-
+29	edit	sixteen	Mit zwei Leuten aus derselben Familie zusammen gewesen	-	Ich hab noch nie mit zwei Leuten aus derselben Familie zusammen gewesen.
+30	edit	sixteen	Filmriss nach dem Feiern	-	Ich hab noch nie nach dem Feiern einen Filmriss gehabt.
+31	edit	sixteen	Date als Vorwand, um eine andere Person kennenzulernen	-	Ich hab noch nie ein Date nur angenommen, um jemanden aus dem Freundeskreis der Person kennenzulernen.
+32	keep	sixteen	Eltern beim Sex erwischt	-	-
+33	keep	sixteen	Affäre mit verheirateter Person	-	-
+34	edit	sixteen	Erotische Fantasie über ungeliebte Person	-	Ich hab noch nie eine erotische Fantasie über jemanden gehabt, den ich eigentlich nicht mag.
+35	keep	sixteen	Mit mehr als 15 Leuten geschlafen	-	-
+36	keep	lame	Beim Horrorfilm laut geschrien	-	-
+37	keep	sixteen	Sex im Aufzug	-	-
+38	keep	naughty	In die Dusche gepinkelt	-	-
+39	keep	lame	Stinkefinger im Straßenverkehr	-	-
+40	keep	sixteen	Gefundenes Geld behalten	-	-
+41	edit	lame	Freundschaft nach der Trennung angeboten	-	Ich hab noch nie nach einer Trennung gesagt: „Lass uns Freunde bleiben.“
+42	keep	lame	Nummer erfragt und nie angerufen	-	-
+43	keep	sixteen	Jemandem die Füße geküsst	-	-
+44	keep	lame	Promi persönlich getroffen	-	-
+45	keep	sixteen	Absichtlich schwarzgefahren	-	-
+46	keep	lame	Zigarre geraucht	-	-
+47	keep	lame	Schlafgewandelt	-	-
+48	edit	sixteen	Am nächsten Mittag noch betrunken	-	Ich hab noch nie am nächsten Tag um 13 Uhr immer noch betrunken gewesen.
+49	keep	lame	Fallschirmsprung gemacht	-	-
+50	edit	sixteen	Schon vor dem frühen Nachmittag betrunken	-	Ich hab noch nie schon vor 13 Uhr sturzbetrunken gewesen.
+51	keep	sixteen	Sex im Bett der Eltern	-	-
+52	drop	-	Unberechtigt Auto gefahren	-	-
+53	edit	lame	Zur Trennung geraten	-	Ich hab noch nie jemandem aus meinem Freundeskreis zur Trennung geraten.
+54	edit	sixteen	In einer Beziehung fremdgegangen	-	Ich hab noch nie in einer Beziehung jemanden betrogen, auch wenn es nur ein Kuss war.
+55	drop	-	Notruf gewählt	-	-
+56	keep	lame	Ganze Chilischote gegessen	-	-
+57	edit	lame	Person aus dem Freundeskreis des Partners gehasst	-	Ich hab noch nie jemanden aus dem Freundeskreis meines Partners überhaupt nicht ausstehen können.
+58	keep	sixteen	Kondom mit Geschmack benutzt	-	-
+59	merge	naughty	Klopapier durch etwas anderes ersetzt	1757	-
+60	keep	sixteen	Beleidigungen bei der Trennung	-	-
+61	drop	-	Flucht vor der Polizei	-	-
+62	edit	sixteen	Draußen nackt gebadet	-	Ich hab noch nie außerhalb meines Zuhauses nackt gebadet.
+63	drop	-	Unspezifischer Wettbewerbssieg	-	-
+64	drop	-	Über eine Woche im Krankenhaus	-	-
+65	drop	-	Unspezifische Sexsuche im Internet	-	-
+66	keep	lame	Kängurufleisch probiert	-	-
+67	edit	sixteen	Getragenes Kleidungsstück zurückgegeben	-	Ich hab noch nie ein Kleidungsstück gekauft, getragen und am nächsten Tag zurückgegeben.
+68	drop	-	Zahnspange getragen	-	-
+69	drop	-	Nahestehenden Menschen verloren	-	-
+70	keep	lame	Im Kino eingeschlafen	-	-
+71	keep	lame	Chef angeschrien	-	-
+72	drop	-	Unspezifisch ein Herz gebrochen	-	-
+73	keep	lame	Schule geschwänzt	-	-
+74	edit	sixteen	Allein zu Hause betrunken	-	Ich hab noch nie mich allein zu Hause betrunken.
+75	keep	sixteen	Strippoker gespielt	-	-
+76	drop	-	Gleichgeschlechtliche Anziehung als Pointe	-	-
+77	edit	sixteen	In einer Beziehung Single gespielt	-	Ich hab noch nie behauptet, ich sei single, obwohl ich in einer Beziehung war.
+78	drop	-	Autounfall mit Sachschaden	-	-
+79	edit	sixteen	Kondom beim Überziehen gerissen	-	Ich hab noch nie beim Überziehen ein Kondom kaputt gemacht.
+80	edit	sixteen	Drei Abende nacheinander betrunken	-	Ich hab noch nie mich drei Abende hintereinander betrunken.
+81	drop	-	Unspezifisch Porno geschaut	-	-
+82	keep	sixteen	Heimlich Nachbarn beobachtet	-	-
+83	keep	sixteen	Eigenen Porno gedreht	-	-
+84	edit	sixteen	Über Alter gelogen, um jemanden kennenzulernen	-	Ich hab noch nie über mein Alter gelogen, um jemanden näher kennenzulernen.
+85	keep	sixteen	Wegen Kater Schule oder Arbeit geschwänzt	-	-
+86	edit	sixteen	Zwei Dates parallel, weil unentschlossen	-	Ich hab noch nie zwei Leute gleichzeitig gedatet, weil ich mich nicht entscheiden konnte.
+87	drop	-	Vor Partner geweint	-	-
+88	drop	-	Unfall mit fremdem Auto	-	-
+89	keep	sixteen	Sex mit einer fremden Person	-	-
+90	edit	sixteen	Für ein Elternteil eines Freundes geschwärmt	-	Ich hab noch nie für ein Elternteil von jemandem aus meinem Freundeskreis geschwärmt.
+91	drop	-	Unsichtbar sein wollen	-	-
+92	keep	sixteen	Sex, während andere im Raum waren	-	-
+93	edit	sixteen	Geschlafen, während andere im Raum Sex hatten	-	Ich hab noch nie in einem Raum geschlafen, in dem andere Leute Sex hatten.
+94	edit	sixteen	Eltern nach dem Zeugungsort gefragt	-	Ich hab noch nie meine Eltern gefragt, wo ich gezeugt wurde.
+95	edit	sixteen	Betrunken draußen im Gras geschlafen	-	Ich hab noch nie draußen im Gras geschlafen, weil ich betrunken war.
+96	edit	sixteen	Erotische Nachricht verschickt	-	Ich hab noch nie eine erotische Nachricht verschickt.
+97	edit	naughty	Auf eine andere Person gekotzt	-	Ich hab noch nie auf jemanden gekotzt.
+98	keep	lame	Fremdes Geheimnis ausgeplaudert	-	-
+99	drop	-	Wunsch nach einem anderen Geschlecht	-	-
+100	edit	lame	Korb beim Fragen nach einem Date	-	Ich hab noch nie einen Korb bekommen, als ich jemanden nach einem Date gefragt habe.
+101	drop	-	Schlägerei mit Türsteher	-	-
+102	edit	sixteen	Aus einem Club geworfen	-	Ich hab noch nie einen Clubverweis kassiert.
+103	edit	sixteen	Erwachsene um Alkoholkauf gebeten	-	Ich hab noch nie als Jugendliche oder Jugendlicher jemanden vor einem Laden gebeten, mir Alkohol zu kaufen.
+104	drop	-	Älter sein wollen	-	-
+105	edit	lame	Eifersucht auf die Beziehung eines Promi-Schwarms	-	Ich hab noch nie eifersüchtig reagiert, als ich erfahren habe, dass mein Promi-Schwarm vergeben ist.
+106	keep	sixteen	Sex mit jemandem von der Arbeit	-	-
+107	drop	-	Fahrrad gestohlen	-	-
+108	keep	lame	Nach dem Friseurbesuch geweint	-	-
+109	drop	-	Polizeidurchsuchung erlebt	-	-
+110	drop	-	Schadenfreude bei schwerem Unglück	-	-
+111	keep	sixteen	Im Wutanfall etwas kaputt gemacht	-	-
+112	drop	-	Sich in den Schlaf geweint	-	-
+113	keep	lame	Bei den Eltern des Partners unbeliebt	-	-
+114	keep	lame	Eltern des Partners nicht gemocht	-	-
+115	drop	-	Schusswaffe abgefeuert	-	-
+116	drop	-	Unfallflucht nach Fahrzeugschaden	-	-
+117	drop	-	Über ein Leben nach dem Tod nachgedacht	-	-
+118	keep	sixteen	Beim Sex die Schuhe angelassen	-	-
+119	keep	sixteen	Sex auf dem Küchentisch	-	-
+120	keep	sixteen	Beim Sex fast alles angelassen	-	-
+121	keep	sixteen	Ohne Unterwäsche aus dem Haus gegangen	-	-
+122	drop	-	Tötungsfantasie im Zorn	-	-
+123	drop	-	Unspezifisch ungewöhnlicher Sexort	-	-
+124	drop	-	Date abwertend als eigenartig bezeichnet	-	-
+125	drop	-	Homosexualität als Vorwand	-	-
+126	drop	-	Vor Angst am ganzen Körper gezittert	-	-
+127	keep	lame	Date mit Ausrede abgebrochen	-	-
+128	keep	lame	Über fünf Stunden telefoniert	-	-
+129	drop	-	Sich egoistisch gefühlt	-	-
+130	keep	lame	Allein in den Club gegangen	-	-
+131	keep	lame	Eine Schlange gehalten	-	-
+132	keep	lame	Betrunkenheit vorgetäuscht	-	-
+133	keep	sixteen	Im Stripclub gewesen	-	-
+134	keep	sixteen	Im Sexshop eingekauft	-	-
+135	edit	lame	Aus Scham online statt im Laden gekauft	-	Ich hab noch nie etwas online bestellt, weil ich mich nicht getraut habe, es im Laden zu kaufen.
+136	merge	sixteen	Partner betrogen	54	-
+137	edit	lame	Aus Scham im Laden unauffällig herumgeschlichen	-	Ich hab noch nie vor einem peinlichen Einkauf erst unauffällig durch die Regale geschlendert.
+138	edit	sixteen	Für jemanden gestrippt	-	Ich hab noch nie für jemanden gestrippt.
+139	keep	sixteen	Einen Striptease für sich bekommen	-	-
+140	keep	sixteen	Bei einem peinlichen Rollenspiel mitgemacht	-	-
+141	drop	-	Über ein Tattoo nachgedacht	-	-
+142	drop	-	Betrunken beim Sex eingeschlafen	-	-
+143	drop	-	Trinkspielfrage falsch beantwortet	-	-
+144	keep	lame	Fremdes Referat aus dem Internet vorgetragen	-	-
+145	keep	sixteen	Bei der Anzahl der Sexpartner gelogen	-	-
+146	keep	lame	Rechtschreibung eines Wortes gegoogelt	-	-
+147	keep	sixteen	Übles Gerücht in Umlauf gebracht	-	-
+148	keep	sixteen	Pornos zu Hause versteckt	-	-
+149	keep	lame	Bilder oder Videos auf dem Computer versteckt	-	-
+150	keep	sixteen	Pornoheft gekauft	-	-
+151	merge	sixteen	Pornoheft zu Hause versteckt	148	-
+152	merge	sixteen	Einen ganzen Tag ohne Unterwäsche	121	-
+153	keep	lame	Einen Tag im Pyjama geblieben	-	-
+154	keep	lame	Neujahrsvorsatz eingehalten	-	-
+155	keep	lame	Arbeitstag im Internet vertrödelt	-	-
+156	keep	lame	Einen ganzen Tag gezockt	-	-
+157	keep	lame	24 Stunden am Stück ferngesehen	-	-
+158	keep	lame	Einen Film öfter als 15-mal gesehen	-	-
+159	keep	lame	Gesicht auf den Kopierer gelegt	-	-
+160	keep	sixteen	Hintern auf den Kopierer gelegt	-	-
+161	keep	sixteen	Angebot für einen Dreier bekommen	-	-
+162	keep	sixteen	Bei einem Dreier mitgemacht	-	-
+163	merge	sixteen	Anzügliches Bild per Snapchat verschickt	96	-
+164	edit	lame	Verschicktes Bild später bereut	-	Ich hab noch nie ein Bild verschickt, für das ich mich hinterher geschämt habe.
+165	edit	sixteen	Betrunkene Nachrichten später bereut	-	Ich hab noch nie betrunken Nachrichten verschickt, die ich nüchtern bereut habe.
+166	keep	lame	Vor dem Flug gegen die Nervosität getrunken	-	-
+167	keep	sixteen	Geld der Eltern geklaut	-	-
+168	keep	lame	Fanbrief an einen Promi geschrieben	-	-
+169	edit	sixteen	Beim Sex einen Lachanfall bekommen	-	Ich hab noch nie beim Sex anfangen müssen zu lachen.
+170	keep	sixteen	Unterwäsche des Partners ausgeliehen	-	-
+171	edit	lame	Insgeheim die Erziehung eines Freundes kritisiert	-	Ich hab noch nie insgeheim gedacht, dass bei jemandem aus meinem Freundeskreis die Erziehung versagt hat.
+172	keep	sixteen	Beim Sex ein Möbelstück zerlegt	-	-
+173	keep	sixteen	In allen Räumen der Wohnung Sex gehabt	-	-
+174	edit	sixteen	Date mit dem Ex aus dem Freundeskreis	-	Ich hab noch nie ein Date mit jemandem gehabt, der vorher mit einer Person aus meinem Freundeskreis zusammen war.
+175	drop	-	Hinter dem Kühlschrank geputzt	-	-
+176	edit	lame	Erstes Date mit einer Bekanntschaft aus dem Internet	-	Ich hab noch nie ein Date mit jemandem gehabt, den ich online kennengelernt habe.
+177	keep	sixteen	Drei Nächte durchgefeiert	-	-
+178	keep	lame	Vor dem Spiegel getanzt	-	-
+179	keep	lame	Vor dem Spiegel gesungen	-	-
+180	edit	lame	Vor einem imaginären Millionenpublikum gesungen	-	Ich hab noch nie so getan, als würde ich vor einem Millionenpublikum singen.
+181	keep	naughty	Tierfutter probiert	-	-
+182	drop	-	Als Notfall im Krankenwagen gelegen	-	-
+183	edit	sixteen	Sex im Auto, Zug oder Bus	-	Ich hab noch nie Sex in einem Auto, Zug oder Bus gehabt.
+184	keep	sixteen	Einen Dildo in der Hand gehalten	-	-
+185	keep	sixteen	Sexspielzeug online recherchiert	-	-
+186	keep	lame	Party erst am nächsten Morgen verlassen	-	-
+187	edit	naughty	Es nicht rechtzeitig aufs Klo geschafft	-	Ich hab noch nie es nicht rechtzeitig aufs Klo geschafft.
+188	edit	lame	Einen Gegenstand vor Besuch versteckt	-	Ich hab noch nie etwas versteckt, sobald Freunde zu Besuch kamen.
+189	edit	lame	Extra-Mailadresse für Anonymität angelegt	-	Ich hab noch nie eine extra E-Mail-Adresse angelegt, um anonym zu bleiben.
+190	drop	-	Eltern oder Geschwister nackt gesehen	-	-
+191	drop	-	Ein Tier getötet	-	-
+192	keep	lame	Einen Bekannten auf der Straße absichtlich ignoriert	-	-
+193	keep	lame	Hotelminibar geleert	-	-
+194	merge	sixteen	Fremdes Passwort herausfinden wollen	8	-
+195	drop	-	Kneipenschlägerei	-	-
+196	drop	-	Herkunft des Sexpartners als Pointe	-	-
+197	merge	sixteen	Im Wutanfall etwas zerstört	111	-
+198	edit	lame	Sich über die eigene Partnerwahl gewundert	-	Ich hab noch nie mich nach der Trennung gefragt: „Wie konnte ich nur mit dieser Person zusammen sein?“
+199	keep	lame	Ladendiebstahl beobachtet	-	-
+200	edit	sixteen	Mit einer vergebenen Person geflirtet	-	Ich hab noch nie mit jemandem geflirtet, obwohl ich wusste, dass die Person vergeben ist.
+201	keep	lame	Im Fernsehen aufgetreten	-	-
+202	keep	sixteen	Für den Partner eines Familienmitglieds geschwärmt	-	-
+203	keep	sixteen	Im fremden Badezimmerschrank gestöbert	-	-
+204	drop	-	Arzttermin vergessen	-	-
+205	drop	-	Kondome gekauft	-	-
+206	keep	lame	Bis heute für einen Haarschnitt geschämt	-	-
+207	keep	naughty	Essensreste im Bett gefunden	-	-
+208	drop	-	Unspezifische Straftat	-	-
+209	edit	naughty	Dieselbe Unterwäsche über fünf Tage getragen	-	Ich hab noch nie dieselbe Unterwäsche länger als fünf Tage am Stück getragen.
+210	drop	-	Kündigung bekommen	-	-
+211	drop	-	Jemanden zugleich geliebt und gehasst	-	-
+212	merge	lame	Betrunken ein Geheimnis ausgeplaudert	98	-
+213	keep	lame	Hochzeitsrede gehalten	-	-
+214	keep	sixteen	Eltern oder Nachbarn beim Sex gehört	-	-
+215	merge	sixteen	Beim Sex an jemand anderen gedacht	20	-
+216	keep	sixteen	Beim Sex gegähnt	-	-
+217	edit	sixteen	Erregung im Alltag peinlich gefunden	-	Ich hab noch nie mich geschämt, weil ich mitten im Alltag plötzlich erregt war.
+218	edit	naughty	Mit Lebensmitteln beim Sex experimentiert	-	Ich hab noch nie beim Sex mit Lebensmitteln experimentiert.
+219	edit	sixteen	Haushaltsgegenstand als Sexspielzeug	-	Ich hab noch nie beim Sex mit einem Haushaltsgegenstand experimentiert.
+220	edit	sixteen	Wegen Trunkenheit von einer Party geflogen	-	Ich hab noch nie so viel getrunken, dass ich von einer Party geflogen bin.
+221	drop	-	Zwei Wochen keinen Alkohol getrunken	-	-
+222	keep	sixteen	Einen Sexpartner vor anderen verleugnen wollen	-	-
+223	edit	sixteen	Erotisches Geschenk gemacht	-	Ich hab noch nie jemandem ein erotisches Geschenk gemacht.
+224	edit	sixteen	Über sexuelle Fantasien gesprochen	-	Ich hab noch nie jemandem von meinen sexuellen Fantasien erzählt.
+225	drop	-	Ex heimlich gestalkt	-	-
+226	edit	lame	Die Eltern eines Freundes lieber als eigene gehabt	-	Ich hab noch nie mir gewünscht, die Eltern von jemandem aus meinem Freundeskreis wären meine Eltern.
+227	keep	sixteen	Wegen Alkohol den Folgetag im Bett verbracht	-	-
+228	merge	sixteen	Sex im Auto	183	-
+229	keep	lame	Über 100 Euro fürs Taxi bezahlt	-	-
+230	edit	lame	An einem freien Tag bei Arbeit oder Schule erschienen	-	Ich hab noch nie an einem freien Tag vor der Arbeit oder der Schule gestanden, weil ich den Kalender nicht im Kopf hatte.
+231	drop	-	Sexuell übertragbare Infektion gehabt	-	-
+232	edit	lame	Liegen geblieben, weil Tanken vergessen	-	Ich hab noch nie eine Panne gehabt, weil ich vergessen hatte zu tanken.
+233	merge	sixteen	Betrunken nur mit Hilfe nach Hause gekommen	2	-
+234	keep	sixteen	Stundenlang nackt gewesen	-	-
+235	keep	sixteen	Gruppensex gehabt	-	-
+236	keep	sixteen	Nackt geschlafen	-	-
+237	keep	sixteen	Etwas aus dem Hotelzimmer mitgenommen	-	-
+238	keep	naughty	An Unterwäsche gerochen, um Frische zu prüfen	-	-
+239	keep	sixteen	Peitsche beim Sex benutzt	-	-
+240	edit	sixteen	Sex mit deutlich älterer erwachsener Person	-	Ich hab noch nie mit einer deutlich älteren erwachsenen Person geschlafen.
+241	edit	sixteen	Sex mit deutlich jüngerer erwachsener Person	-	Ich hab noch nie mit einer deutlich jüngeren erwachsenen Person geschlafen.
+242	edit	lame	Vertrauliche Nachricht an falsche Person geschickt	-	Ich hab noch nie eine vertrauliche Nachricht an die falsche Person geschickt.
+243	drop	-	Bekanntschaft mit Gefängnisvergangenheit	-	-
+244	keep	lame	Eigenen Namen gegoogelt	-	-
+245	keep	lame	Heimlich fremdes Getränk ausgetrunken	-	-
+246	keep	lame	Auf der Hochzeit schon an die Trennung gedacht	-	-
+247	keep	lame	Liebesbrief geschrieben	-	-
+248	keep	lame	Liebesgedicht geschrieben	-	-
+249	keep	lame	Letzte Zeile eines Buchs zuerst gelesen	-	-
+250	keep	sixteen	Jemanden ohne Kenntnis des Namens geküsst	-	-
+251	keep	sixteen	Sexspielzeug gekauft	-	-
+252	edit	sixteen	Aus Rache mit jemandem geschlafen	-	Ich hab noch nie mit jemandem geschlafen, um mich an einer anderen Person zu rächen.
+253	merge	sixteen	Sex mit jemandem aus dem Büro	106	-
+254	edit	lame	Abgelaufenes Lebensmittel gegessen	-	Ich hab noch nie etwas gegessen, obwohl ich wusste, dass das Mindesthaltbarkeitsdatum abgelaufen war.
+255	edit	sixteen	Partner mit dem Namen des Ex angesprochen	-	Ich hab noch nie meinen Partner mit dem Namen einer Person angesprochen, mit der ich früher zusammen war.
+256	drop	-	Gleichgeschlechtliche Gefühle als Pointe	-	-
+257	drop	-	Mehr als drei Monate ohne Sex	-	-
+258	edit	sixteen	Mit ehemaligem Sexpartner des besten Freundes geschlafen	-	Ich hab noch nie mit jemandem geschlafen, der schon mit meiner besten Freundin oder meinem besten Freund geschlafen hatte.
+259	keep	lame	Über 200 Euro an einem Abend ausgegeben	-	-
+260	keep	naughty	In der Öffentlichkeit gekotzt	-	-
+261	keep	sixteen	Handschellen getragen	-	-
+262	keep	sixteen	Liebe vorgetäuscht	-	-
+263	drop	-	Unspezifisch etwas Ekliges geschluckt	-	-
+264	keep	sixteen	Ohrläppchen des Partners abgeleckt	-	-
+265	drop	-	Unspezifisch Massageöl benutzt	-	-
+266	keep	sixteen	Aus Rache auf ein Date gegangen	-	-
+267	keep	lame	Disneyland besucht	-	-
+268	keep	lame	Billigmarkenetikett aus Kleidung entfernt	-	-
+269	keep	sixteen	Etwas von der Arbeit geklaut	-	-
+270	keep	sixteen	Silikonbrüste berührt	-	-
+271	keep	lame	Beim Aufwachen den Ort nicht erkannt	-	-
+272	keep	naughty	Beim Sex gefurzt	-	-
+273	keep	lame	Vor Publikum Karaoke gesungen	-	-
+274	keep	lame	Erstes Date im Kino	-	-
+275	keep	lame	Streit in der Öffentlichkeit	-	-
+276	keep	lame	Bungee gesprungen	-	-
+277	edit	lame	Schlechte Verbindung vorgetäuscht, um aufzulegen	-	Ich hab noch nie eine schlechte Verbindung vorgetäuscht, nur um ein Telefonat zu beenden.
+278	edit	lame	Eine Nachricht absichtlich unbeantwortet gelassen	-	Ich hab noch nie so getan, als hätte ich eine Nachricht nicht gelesen, weil ich nicht antworten wollte.
+279	edit	sixteen	Regelmäßig Sex ohne Beziehung	-	Ich hab noch nie regelmäßig mit derselben Person geschlafen, ohne mit ihr zusammen zu sein.
+280	merge	sixteen	Sex mit einer erst vor einer Stunde kennengelernten Person	89	-
+281	keep	sixteen	Sexuelle Rollenspiele in Betracht gezogen	-	-
+282	edit	sixteen	Sex mit einer Onlinebekanntschaft	-	Ich hab noch nie mit jemandem geschlafen, den ich online kennengelernt habe.
+283	keep	lame	Etwas über 500 Euro kaputt gemacht oder verloren	-	-
+284	keep	lame	Sitzplatz wegen einer attraktiven Person gewechselt	-	-
+285	keep	sixteen	Sex an einem öffentlichen Ort	-	-
+286	keep	sixteen	Sex in der Badewanne	-	-
+287	merge	sixteen	Beim Date über Alter oder Herkunft gelogen	84	-
+288	drop	-	Jemandes Körper gelobt	-	-
+289	keep	sixteen	Kompliment für die Genitalien bekommen	-	-
+290	keep	sixteen	Krankheit vorgetäuscht, um keinen Sex zu haben	-	-
+291	drop	-	Sexangebot abgelehnt	-	-
+292	drop	-	Unspezifisch peinliche zweideutige Situation beobachtet	-	-
+293	merge	sixteen	Partner beim Namen des Ex genannt	255	-
+294	keep	sixteen	Orgasmus vorgetäuscht	-	-
+295	keep	sixteen	Biss- oder Kratzspuren nach dem Sex	-	-
+296	merge	sixteen	Mit Partner über sexuelle Wünsche gesprochen	224	-
+297	merge	sixteen	Ein Tier auf den Mund geküsst	1401	-
+298	drop	-	Jemanden ohne klaren Konsens beim Masturbieren beobachtet	-	-
+299	keep	sixteen	Beim Masturbieren zuschauen lassen	-	-
+300	keep	lame	Einen Freund trotz Unrecht verteidigt	-	-
+301	keep	lame	Für den besten Freund gelogen	-	-
+302	edit	lame	Doppeldate als Unterstützung für einen Freund	-	Ich hab noch nie bei einem Doppeldate mitgemacht, damit jemand aus meinem Freundeskreis mit seinem Schwarm ausgehen konnte.
+303	keep	lame	Speed-Dating ausprobiert	-	-
+304	keep	sixteen	Pornokanal im Hotel geschaut	-	-
+305	edit	sixteen	Angst gehabt, dass jemand das Stöhnen gehört hat	-	Ich hab noch nie beim Sex so laut gestöhnt, dass ich Angst hatte, jemand könnte es gehört haben.
+306	keep	sixteen	Jemanden mit starkem Mundgeruch geküsst	-	-
+307	drop	-	Jemanden ohne klaren Konsens beim Sex beobachtet	-	-
+308	keep	naughty	Etwas Ekliges in einen fremden Briefkasten gesteckt	-	-
+309	keep	lame	Eingeworfenen Brief zurückholen wollen	-	-
+310	keep	sixteen	Flaschendrehen mit anzüglichen Aufgaben gespielt	-	-
+311	keep	sixteen	Sex im Freien	-	-
+312	keep	sixteen	Im Swingerclub gewesen	-	-
+313	keep	lame	Bei lauter Musik im Auto mitgesungen	-	-
+314	keep	sixteen	Gemeinsam einen Porno geschaut	-	-
+315	keep	lame	Liebesbrief bekommen	-	-
+316	merge	sixteen	One-Night-Stand gehabt	1049	-
+317	drop	-	Unspezifische Blamage beim Sex	-	-
+318	drop	-	Sex ohne eigene Lust	-	-
+319	keep	sixteen	Sex während der Periode	-	-
+320	keep	sixteen	Auf einer Party rumgemacht	-	-
+321	keep	sixteen	Beim Sex Alltagsprobleme besprochen	-	-
+322	keep	sixteen	In Bus oder Bahn rumgeknutscht	-	-
+323	drop	-	Jugendamt alarmiert	-	-
+324	edit	lame	Krankheit vorgetäuscht	-	Ich hab noch nie so getan, als wäre ich krank, um zu Hause bleiben zu können.
+325	keep	lame	Hausaufgaben abgeschrieben	-	-
+326	keep	lame	Bei einer Klausur abgeschrieben	-	-
+327	edit	lame	Mit unter einer Stunde Vorbereitung zur Klausur	-	Ich hab noch nie eine Klausur geschrieben, für die ich weniger als eine Stunde gelernt hatte.
+328	keep	lame	Bei einem Casting mitgemacht	-	-
+329	drop	-	Unspezifisch jemanden heimlich beobachtet	-	-
+330	drop	-	Sex mit unter 16-jähriger Person	-	-
+331	drop	-	Verkehrsschild überfahren	-	-
+332	drop	-	Rote Ampel überfahren	-	-
+333	keep	sixteen	Strapse oder Lack und Leder getragen	-	-
+334	edit	sixteen	Mehr als zehn Sexstellungen ausprobiert	-	Ich hab noch nie mehr als zehn verschiedene Sexstellungen ausprobiert.
+335	edit	sixteen	Mehr als fünf Stellungen beim selben Sex	-	Ich hab noch nie beim Sex mehr als fünf Stellungen hintereinander ausprobiert.
+336	edit	sixteen	Mehrere Sexbeziehungen gleichzeitig geführt	-	Ich hab noch nie gleichzeitig mit mehreren Personen eine Sexbeziehung geführt.
+337	merge	sixteen	Beim Knutschen den Vornamen nicht gekannt	250	-
+338	drop	-	Partner als unter dem eigenen Niveau abgewertet	-	-
+339	keep	sixteen	Mit den Eltern über Verhütung gesprochen	-	-
+340	drop	-	Oralsex beim Autofahren	-	-
+341	drop	-	Zwei Wochen ohne Orgasmus	-	-
+342	keep	sixteen	Reizvolle Unterwäsche getragen	-	-
+343	drop	-	Mit Falschgeld bezahlen wollen	-	-
+344	keep	sixteen	Handy des Partners durchstöbert	-	-
+345	merge	sixteen	Nachrichten oder E-Mails des Partners durchsucht	344	-
+346	drop	-	Sex im Autoritäts- oder Abhängigkeitsverhältnis	-	-
+347	drop	-	Um Sex gebettelt	-	-
+348	keep	sixteen	Den G-Punkt gesucht	-	-
+349	drop	-	Dem Partner zuliebe etwas Unangenehmes beim Sex getan	-	-
+350	keep	lame	Kontaktanzeige aufgegeben oder beantwortet	-	-
+351	keep	sixteen	Erotischen Traum gehabt, der Fantasie bleiben soll	-	-
+352	keep	sixteen	Beim Aufwachen die Person daneben nicht erkannt	-	-
+353	keep	sixteen	Sex-Hotline angerufen	-	-
+354	keep	sixteen	Fremdes Sexspielzeug gefunden	-	-
+355	keep	lame	Einen Kauf vor dem Partner verschwiegen	-	-
+356	keep	lame	Geldmangel vorgetäuscht, um nichts auszugeben	-	-
+357	keep	sixteen	Sex mit einem Ex-Partner	-	-
+358	edit	sixteen	Dirty Talk benutzt	-	Ich hab noch nie Dirty Talk benutzt, um jemanden anzumachen.
+359	keep	lame	Die Schuld auf jemand anderen geschoben	-	-
+360	drop	-	Nach einem Sexunfall ins Krankenhaus gemusst	-	-
+361	drop	-	Unspezifisch außergewöhnliches Sexerlebnis	-	-
+362	edit	sixteen	Dem Partner beim Sex die dominante Rolle überlassen	-	Ich hab noch nie beim Sex meinem Partner die dominante Rolle überlassen.
+363	keep	sixteen	Erotische Bilder oder Kalender aufgehängt	-	-
+364	edit	naughty	Jemanden oral befriedigt	-	Ich hab noch nie jemanden oral befriedigt.
+365	merge	sixteen	Sex im Fahrstuhl	37	-
+366	keep	lame	Ein Geschenk vergessen	-	-
+367	drop	-	Bilder des Ex ohne klaren Einwilligungskontext veröffentlicht	-	-
+368	drop	-	Einer Sekte angehört	-	-
+369	keep	sixteen	Etwas zur sexuellen Stimulation eingenommen	-	-
+370	keep	sixteen	Sex ohne Verhütung	-	-
+371	edit	lame	Hunderte Kilometer für einen Besuch zurückgelegt	-	Ich hab noch nie hunderte Kilometer zurückgelegt, nur um einen bestimmten Menschen zu sehen.
+372	drop	-	Unspezifische Mutprobe	-	-
+373	keep	sixteen	Partner wollte deutlich öfter Sex	-	-
+374	drop	-	Früher öfter Sex gehabt	-	-
+375	keep	lame	Etwas weit über Wert verkauft	-	-
+376	drop	-	Unspezifisch etwas Anstößiges im Kino getan	-	-
+377	drop	-	Unspezifisch etwas Ekliges gegessen	-	-
+378	edit	sixteen	Über Sex mit jemand völlig Fremdem fantasiert	-	Ich hab noch nie von Sex mit einer völlig fremden Person geträumt.
+379	drop	-	Mit sexuellen Gefälligkeiten bezahlt	-	-
+380	keep	sixteen	Unverbindlichen Sex angeboten	-	-
+381	drop	-	Sich für einen Partner geschämt	-	-
+382	edit	sixteen	Gleitgel benutzt	-	Ich hab noch nie Gleitgel benutzt.
+383	keep	sixteen	Sex im Freibad oder am Strand	-	-
+384	edit	naughty	Penis mit dem Lineal vermessen	-	Ich hab noch nie meinen eigenen Penis oder den meines Partners mit einem Lineal ausgemessen.
+385	drop	-	Fremdem auf der Straße geholfen	-	-
+386	merge	sixteen	Einen ganzen Tag nackt verbracht	234	-
+387	keep	sixteen	Dem Partner einen versauten Kosenamen gegeben	-	-
+388	keep	sixteen	Mehrmals direkt hintereinander Sex gehabt	-	-
+389	keep	sixteen	Nach unbefriedigendem Sex masturbiert	-	-
+390	merge	sixteen	Sexfantasie gehabt, die lieber privat bleibt	351	-
+391	drop	-	Fantasie von Folter oder Fesseln	-	-
+392	edit	sixteen	Fesselspiele ausprobiert	-	Ich hab noch nie einvernehmliche Fesselspiele ausprobiert.
+393	edit	sixteen	Sexratgeber gelesen	-	Ich hab noch nie einen Sexratgeber gelesen.
+394	edit	lame	Bravo nur für Dr. Sommer aufgeschlagen	-	Ich hab noch nie die Bravo nur wegen Dr. Sommer aufgeschlagen.
+395	keep	sixteen	Dem Partner von Sex mit dem Ex erzählt	-	-
+396	drop	-	Unspezifisch Sex außerhalb des Betts	-	-
+397	drop	-	Unspezifisch Sex ohne feste Beziehung	-	-
+398	keep	sixteen	Sexgeräuschen an einer Wand gelauscht	-	-
+399	keep	sixteen	Jemanden an den Füßen sexuell stimuliert	-	-
+400	edit	sixteen	Eine Trennung hinausgezögert, bis jemand Neues da war	-	Ich hab noch nie mit der Trennung gewartet, weil ich noch niemand Neues hatte.
+401	keep	sixteen	Eigenen Intimbereich fotografiert	-	-
+402	edit	sixteen	Dem eigenen Intimbereich einen Kosenamen gegeben	-	Ich hab noch nie meinem Intimbereich einen Kosenamen gegeben oder geben lassen.
+403	merge	sixteen	Bei einem Partyspiel Kleidung ausgezogen	75	-
+404	keep	sixteen	Sex in einer Umkleidekabine	-	-
+405	edit	sixteen	Länger als eine Stunde Sex gehabt	-	Ich hab noch nie länger als eine Stunde Sex gehabt.
+406	edit	sixteen	Quickie ohne Vorspiel gehabt	-	Ich hab noch nie einen Quickie ohne Vorspiel gehabt.
+407	edit	naughty	Auf dem Klo telefoniert oder gechattet	-	Ich hab noch nie auf dem Klo telefoniert oder gechattet.
+408	edit	sixteen	Von Sex mit einem Dienstleister geträumt	-	Ich hab noch nie von Sex mit jemandem geträumt, der für eine Dienstleistung zu mir nach Hause kam.
+409	drop	-	Unspezifisch einen Mehrspielermodus ausprobiert	-	-
+410	keep	sixteen	An einem FKK-Strand gebadet	-	-
+411	keep	lame	Facebook-Anfrage vom Chef ignoriert	-	-
+412	keep	lame	Per SMS Schluss gemacht	-	-
+413	drop	-	Aus Rache etwas zerstört	-	-
+414	keep	sixteen	Erotische Massage gegeben oder bekommen	-	-
+415	edit	sixteen	Außer Haus masturbiert	-	Ich hab noch nie außerhalb meiner eigenen Wohnung masturbiert.
+416	drop	-	Rosen geschenkt bekommen	-	-
+417	keep	lame	Sich im Spiegel selbst sexy gefunden	-	-
+418	edit	lame	Eine Spam-Mail für echt gehalten	-	Ich hab noch nie auf eine Spam-Mail geklickt, weil ich sie für echt hielt.
+419	keep	lame	Eine Fernbeziehung geführt	-	-
+420	edit	lame	Beziehung mit einer Onlinebekanntschaft gehabt	-	Ich hab noch nie eine Beziehung mit jemandem geführt, den ich online kennengelernt habe.
+421	drop	-	Datingprofil erstellt	-	-
+422	edit	sixteen	Bekannten unter falschem Namen angeschrieben	-	Ich hab noch nie versucht, jemanden aus meinem Bekanntenkreis mit einem falschen Profil anzuschreiben.
+423	keep	sixteen	Hinter dem Rücken des Partners schlecht über ihn gesprochen	-	-
+424	keep	lame	Unter dem Tisch heimlich Händchen gehalten	-	-
+425	drop	-	Wieder ein Kind sein wollen	-	-
+426	edit	sixteen	Über eine halbe Stunde jemanden online recherchiert	-	Ich hab noch nie mehr als eine halbe Stunde online nach Informationen über jemanden gesucht.
+427	keep	lame	Erst im Zug das fehlende Ticket bemerkt	-	-
+428	drop	-	Schwangerschaftstest gekauft	-	-
+429	keep	lame	Ohne krank zu sein den ganzen Tag im Bett geblieben	-	-
+430	keep	lame	Nachts im Gras Sternschnuppen beobachtet	-	-
+431	keep	sixteen	Kamasutra gelesen	-	-
+432	keep	sixteen	Sex im Hotel	-	-
+433	keep	sixteen	Online eine falsche Identität benutzt	-	-
+434	drop	-	Über ein anderes eigenes Geschlecht nachgedacht	-	-
+435	keep	lame	Dem Partner ein romantisches Gedicht vorgetragen	-	-
+436	drop	-	In der Sauna andere Leute beobachtet	-	-
+437	edit	sixteen	Sich selbst gestreichelt und jemand anderen vorgestellt	-	Ich hab noch nie mich selbst gestreichelt und mir dabei vorgestellt, es wäre jemand anderes.
+438	keep	sixteen	Über einen Bordellbesuch nachgedacht	-	-
+439	edit	lame	Beziehung ohne Heiratsabsicht geführt	-	Ich hab noch nie eine Beziehung geführt und dabei gewusst, dass ich die Person nie heiraten würde.
+440	drop	-	Irgendetwas besser als der Freundeskreis gekonnt	-	-
+441	merge	sixteen	Erotische Unterwäsche getragen	342	-
+442	keep	sixteen	Nackt Auto gefahren	-	-
+443	drop	-	Für eine deutlich jüngere Person ohne Alterskontext geschwärmt	-	-
+444	keep	lame	Für eine deutlich ältere Person geschwärmt	-	-
+445	edit	sixteen	Lehrkraft oder Chef nackt vorgestellt	-	Ich hab noch nie mir eine Lehrkraft oder eine vorgesetzte Person nackt vorgestellt.
+446	keep	sixteen	Nackt vor dem Computer gesessen	-	-
+447	drop	-	Völlige Trunkenheit anderer ausgenutzt	-	-
+448	drop	-	Nach Nacktfotos eines Promis gesucht	-	-
+449	keep	sixteen	Eine Stellung aus dem Kamasutra ausprobiert	-	-
+450	edit	sixteen	Sex mit einer Person gehabt, die man nicht attraktiv fand	-	Ich hab noch nie mit jemandem geschlafen, den ich eigentlich nicht attraktiv fand.
+451	keep	sixteen	Unterwäsche verloren oder irgendwo vergessen	-	-
+452	keep	sixteen	Telefonsex gehabt	-	-
+453	drop	-	Unspezifisch online gespielt	-	-
+454	keep	lame	Einen Knutschfleck gehabt	-	-
+455	edit	sixteen	Intime Details des eigenen Sexlebens außerhalb der Beziehung erzählt	-	Ich hab noch nie jemandem außerhalb meiner Beziehung intime Details aus meinem Sexleben erzählt.
+456	edit	sixteen	Mit dem Sex in einer Beziehung unzufrieden gewesen	-	Ich hab noch nie in einer Beziehung mit unserem Sexleben unzufrieden gewesen.
+457	keep	sixteen	Mit jemandem geduscht oder gebadet	-	-
+458	edit	sixteen	Sexuelle Wünsche vor Partner verschwiegen	-	Ich hab noch nie sexuelle Wünsche gehabt, die ich mich nicht getraut habe, mit meinem Partner zu besprechen.
+459	merge	sixteen	Beziehung bestand vor allem aus Sex	279	-
+460	drop	-	Stark betrunken Sex gehabt	-	-
+461	keep	sixteen	Sex hinterher bereut	-	-
+462	merge	sixteen	Nach dem Sex unbefriedigt geblieben	389	-
+463	keep	naughty	Partner mit der Hand stimuliert	-	-
+464	merge	sixteen	Sexspielzeug besessen	251	-
+465	keep	lame	Selbstgespräche geführt	-	-
+466	merge	lame	Unter der Dusche gesungen	1235	-
+467	merge	sixteen	In einem See oder im Meer nackt gebadet	62	-
+468	keep	lame	Mit einem Kuscheltier geredet	-	-
+469	edit	naughty	Über drei Tage nicht geduscht	-	Ich hab noch nie länger als drei Tage nicht geduscht.
+470	drop	-	Unspezifisch im Stehen gepinkelt	-	-
+471	keep	lame	Namen eines Ex vergessen	-	-
+472	edit	sixteen	Eine frühere Beziehung geleugnet	-	Ich hab noch nie geleugnet, dass ich mit jemandem mal zusammen war.
+473	keep	lame	Fremde attraktive Person auf der Straße angesprochen	-	-
+474	keep	naughty	Essbare Unterwäsche benutzt	-	-
+475	drop	-	Gegen eigene Grenzen Dinge für einen Partner ausprobiert	-	-
+476	edit	sixteen	Besuch eines Bondagestudios erwogen	-	Ich hab noch nie überlegt, ein Bondagestudio zu besuchen.
+477	edit	sixteen	Beim ersten Date Sex gehabt	-	Ich hab noch nie schon beim ersten Date mit jemandem geschlafen.
+478	merge	sixteen	Unverhüteter Sex	370	-
+479	keep	naughty	Beim Oralsex verhütet	-	-
+480	merge	sixteen	Sich jemanden aus Schule, Uni oder Arbeit nackt vorgestellt	445	-
+481	merge	sixteen	Freunde oder Bekannte beim Sex vorgestellt	501	-
+482	keep	sixteen	Neid auf ein spannenderes Liebesleben verspürt	-	-
+483	drop	-	Über eine Genitalvergrößerung nachgedacht	-	-
+484	keep	sixteen	Partner war beim Thema Sex weniger offen	-	-
+485	keep	sixteen	Partner war beim Thema Sex offener	-	-
+486	keep	sixteen	Über Partnertausch nachgedacht	-	-
+487	merge	sixteen	Beim Sex die dominante Rolle übernommen	362	-
+488	keep	sixteen	Jemandem ein Kompliment über die Genitalien gemacht	-	-
+489	edit	sixteen	Einvernehmlich Sex aufgenommen	-	Ich hab noch nie beim Sex mit Zustimmung aller Beteiligten Fotos oder Videos gemacht.
+490	keep	sixteen	Gesagt bekommen, man sei gut im Bett	-	-
+491	keep	sixteen	Im Schwimmbad unter Wasser gefummelt	-	-
+492	keep	sixteen	Sexstellung im Stehen ausprobiert	-	-
+493	keep	sixteen	Sexspielzeug beim Sex benutzt	-	-
+494	edit	sixteen	Nackt oder halbnackt vor der Webcam gesessen	-	Ich hab noch nie nackt oder halbnackt vor einer Webcam gesessen.
+495	edit	sixteen	Für Pornos oder erotische Livecams bezahlt	-	Ich hab noch nie für Pornos oder erotische Livecams bezahlt.
+496	drop	-	Für erotische Dienstleistungen bezahlt	-	-
+497	drop	-	Nach Nacktfotos einer bestimmten Person gesucht	-	-
+498	keep	sixteen	Von Sex an einem ungewöhnlichen Ort geträumt	-	-
+499	merge	sixteen	Erotisches Geschenk bekommen	223	-
+500	keep	sixteen	Nach anstößigen Geheimnissen eines Freundes gesucht	-	-
+501	edit	sixteen	Sich andere Leute beim Sex vorgestellt	-	Ich hab noch nie mir vorgestellt, wie bestimmte Leute beim Sex aussehen.
+502	drop	-	Beim Sex oder Masturbieren gestöhnt	-	-
+503	keep	sixteen	Davon geträumt, dominiert zu werden	-	-
+504	edit	sixteen	Auf die Einladung zum Kaffee gehofft	-	Ich hab noch nie gedacht: „Wenn diese Person mich jetzt anspricht, komme ich noch auf einen Kaffee mit rein.“
+505	keep	lame	Auf den ersten Schritt der anderen Person gewartet	-	-
+506	drop	-	Eine Beziehung im Nachhinein bereut	-	-
+507	drop	-	Gleichgeschlechtlichen Kuss als Pointe	-	-
+508	edit	lame	Angst vor Vorstellung des Partners bei den Eltern gehabt	-	Ich hab noch nie Angst gehabt, meinen Partner meinen Eltern vorzustellen.
+509	edit	sixteen	Vorsichtshalber Verhütungsmittel eingesteckt	-	Ich hab noch nie vorsichtshalber Verhütungsmittel mitgenommen.
+510	edit	sixteen	Ohne Verhütungsmittel auf Sex verzichtet	-	Ich hab noch nie auf Sex verzichtet, weil keine Verhütungsmittel da waren.
+511	keep	lame	Romantischen Abend mit Kerzen und Rosen verbracht	-	-
+512	edit	lame	Extra Badezusatz fürs Bad zu zweit benutzt	-	Ich hab noch nie für ein romantisches Bad zu zweit einen besonderen Badezusatz benutzt.
+513	merge	sixteen	Nach dem Aufwachen Erinnerungslücken bemerkt	30	-
+514	edit	sixteen	Mehrere Orgasmen kurz hintereinander gehabt	-	Ich hab noch nie mehrere Orgasmen kurz hintereinander gehabt.
+515	merge	lame	Frühstück ans Bett gebracht	2449	-
+516	edit	sixteen	Beim Lesen eines Buches erregt worden	-	Ich hab noch nie ein Buch gelesen, das mich erregt hat.
+517	edit	sixteen	Auf einer Party gezielt jemanden zum Mitnehmen gesucht	-	Ich hab noch nie auf einer Party fest vorgehabt, nicht allein nach Hause zu gehen.
+518	drop	-	Mit dem eigenen Körper zufrieden gewesen	-	-
+519	drop	-	Mit einem Mitspieler schlafen wollen	-	-
+520	keep	sixteen	Sex auf einer Party	-	-
+521	drop	-	Einen ganzen Tag geweint	-	-
+522	drop	-	Sich selbst berührt	-	-
+523	drop	-	Unspezifisch einen Orgasmus gehabt	-	-
+524	keep	lame	Fremde Klamotten versteckt	-	-
+525	merge	sixteen	Intime Details mit engem Freund besprochen	455	-
+526	edit	naughty	Urin bei einvernehmlichen Sexspielchen benutzt	-	Ich hab noch nie bei einvernehmlichen Sexspielchen Urin benutzt.
+527	merge	sixteen	Mit Partner geduscht oder gebadet	457	-
+528	drop	-	Für Sex bezahlt	-	-
+529	edit	sixteen	Eigene Genitalien mit einem Spiegel angesehen	-	Ich hab noch nie mit einem Spiegel meinen Intimbereich genauer angeschaut.
+530	edit	sixteen	Sich beim Sex im Spiegel gesehen	-	Ich hab noch nie mich beim Sex in einem Spiegel beobachtet.
+531	keep	sixteen	Beim Sex nicht zum Orgasmus gekommen	-	-
+532	merge	sixteen	Mit Partner erotisches Material angeschaut	314	-
+533	merge	sixteen	Eigene Nacktbilder verschickt	96	-
+534	drop	-	Eigenes Geschlecht als biologischen Nachteil empfunden	-	-
+535	keep	sixteen	Intime Details über einen Ex ausgeplaudert	-	-
+536	drop	-	Jemandem ungefragt auf den Hintern gehauen	-	-
+537	merge	lame	Jemanden über eine Datingseite kennengelernt	176	-
+538	keep	sixteen	Cybersex ausprobiert	-	-
+539	keep	sixteen	Muskelkater vom Sex bekommen	-	-
+540	edit	sixteen	Jemanden beim Pornoschauen erwischt	-	Ich hab noch nie jemanden beim Pornoschauen erwischt.
+541	merge	sixteen	Beim Pornoschauen erwischt worden	540	-
+542	keep	sixteen	Mit zwei Leuten am selben Tag geschlafen	-	-
+543	merge	sixteen	Über drei Stunden Sex gehabt	405	-
+544	drop	-	Sich einem Partner voll hingeben wollen	-	-
+545	edit	sixteen	Trotz Zeitdruck spontan Sex gehabt	-	Ich hab noch nie spontan Sex gehabt, obwohl ich schon spät dran war.
+546	edit	sixteen	Geflirtet und nur an Sex interessiert gewesen	-	Ich hab noch nie mit jemandem geflirtet, obwohl ich nur Sex und keine Beziehung wollte.
+547	keep	sixteen	Mehr als drei Orgasmen an einem Tag	-	-
+548	edit	sixteen	Überlegt, ob ein Freund Sex mit einem will	-	Ich hab noch nie mich gefragt, ob jemand aus meinem Freundeskreis mit mir schlafen würde.
+549	keep	sixteen	Halbnackt die Tür geöffnet	-	-
+550	keep	sixteen	In privaten Dateien auf einem fremden Computer gestöbert	-	-
+551	merge	naughty	Einer Person einen geblasen	364	-
+552	keep	lame	Wein aus einem Teller getrunken	-	-
+553	keep	sixteen	Sex auf einem Baum	-	-
+554	edit	lame	Im Unterricht oder in einer Vorlesung eingeschlafen	-	Ich hab noch nie im Unterricht oder in einer Vorlesung geschlafen.
+555	drop	-	Unspezifisch einen Penis in der Hand gehalten	-	-
+556	merge	naughty	Auf jemanden uriniert	526	-
+557	drop	-	Unspezifisch ein Mädchen geküsst	-	-
+558	edit	sixteen	Mit einer vergebenen Person etwas angefangen	-	Ich hab noch nie etwas mit jemandem angefangen, der zu der Zeit in einer Beziehung war.
+559	edit	naughty	Nach zu viel Alkohol gekotzt	-	Ich hab noch nie so viel getrunken, dass ich kotzen musste.
+560	keep	sixteen	Eine Eifersuchtsszene gemacht	-	-
+561	merge	naughty	Eine Frau oral befriedigt	364	-
+562	edit	sixteen	Peinliche Pflicht bei Wahrheit oder Pflicht erfüllt	-	Ich hab noch nie bei „Wahrheit oder Pflicht“ eine peinliche Aufgabe machen müssen.
+563	drop	-	Eine Sucht entwickelt	-	-
+564	drop	-	Unspezifisch peinliche Rechtschreibfehler gemacht	-	-
+565	drop	-	Gewicht verloren	-	-
+566	drop	-	Vor Wut jemanden angeschrien	-	-
+567	edit	naughty	Mit elektrischer Zahnbürste masturbiert	-	Ich hab noch nie mit einer elektrischen Zahnbürste masturbiert.
+568	edit	sixteen	Betrunken etwas verloren	-	Ich hab noch nie etwas verloren, weil ich betrunken war.
+569	drop	-	Einen Knochenbruch gehabt	-	-
+570	merge	sixteen	Nach zu viel Alkohol Erinnerungslücken gehabt	30	-
+571	edit	lame	Vor Lachen geweint	-	Ich hab noch nie vor Lachen geweint.
+572	drop	-	Liebeskummer gehabt	-	-
+573	edit	lame	Etwas aus Höflichkeit gegessen, das nicht schmeckte	-	Ich hab noch nie etwas nur aus Höflichkeit gegessen, obwohl es mir nicht geschmeckt hat.
+574	drop	-	Beim Spiel überraschend Neues erfahren	-	-
+575	edit	sixteen	Etwas mit dem besten Freund eines Ex gehabt	-	Ich hab noch nie etwas mit der besten Freundin oder dem besten Freund meiner früheren Beziehungsperson gehabt.
+576	drop	-	Konzert besucht	-	-
+577	keep	lame	Wichtigen Termin verschlafen	-	-
+578	drop	-	Pflichtlektüre vollständig gelesen	-	-
+579	drop	-	Über eine Trennung nachgedacht	-	-
+580	drop	-	Möbelstück selbst aufgebaut	-	-
+581	keep	lame	Bei einem Film geweint	-	-
+582	edit	lame	Mit einer Urlaubsbekanntschaft Kontakt gehalten	-	Ich hab noch nie jemanden im Urlaub kennengelernt und danach Kontakt gehalten.
+583	keep	sixteen	Versucht, jemandem den Partner auszuspannen	-	-
+584	keep	lame	Handy ins Klo fallen lassen	-	-
+585	keep	lame	Führerscheinprüfung wiederholt	-	-
+586	edit	sixteen	Zur medizinisch-psychologischen Untersuchung gemusst	-	Ich hab noch nie zur medizinisch-psychologischen Untersuchung für den Führerschein gemusst.
+587	merge	lame	Etwas Wertvolles kaputt gemacht	283	-
+588	edit	sixteen	Vergessen, die Pille zu nehmen	-	Ich hab noch nie vergessen, meine Antibabypille zu nehmen.
+589	drop	-	Mit einem Haustier gekuschelt	-	-
+590	drop	-	Unspezifische bis heute peinliche Blamage	-	-
+591	drop	-	Unspezifisch eine Entscheidung sofort bereut	-	-
+592	drop	-	Im Spiel nicht allein trinken wollen	-	-
+593	drop	-	Sich selbst belohnt	-	-
+594	drop	-	Brille getragen	-	-
+595	drop	-	Beim Körpergewicht gelogen	-	-
+596	drop	-	Unspezifisch die Eltern belogen	-	-
+597	drop	-	Unspezifisch ein Versprechen gebrochen	-	-
+598	keep	lame	Eine wichtige Prüfung nicht bestanden	-	-
+599	drop	-	Ein Haustier gehabt	-	-
+600	drop	-	Partner ausgezogen	-	-
+601	merge	sixteen	Gemeinsam geduscht	457	-
+602	drop	-	Als einzige Person im Spiel nicht getrunken	-	-
+603	drop	-	Als einzige Person im Spiel getrunken	-	-
+604	drop	-	Trinkspiel gegen das andere Geschlecht gewonnen	-	-
+605	keep	naughty	Sperma geschluckt	-	-
+606	keep	naughty	Analsex gehabt	-	-
+607	edit	naughty	Im Wald Oralsex bekommen	-	Ich hab noch nie im Wald Oralsex bekommen.
+608	edit	sixteen	Sex in Schule oder Uni gehabt	-	Ich hab noch nie Sex in der Schule oder Uni gehabt.
+609	merge	naughty	Beim Sex Lebensmittel benutzt	218	-
+610	keep	naughty	Popel gegessen	-	-
+611	edit	naughty	Mit fremder Zahnbürste Zähne geputzt	-	Ich hab noch nie mit einer fremden Zahnbürste meine Zähne geputzt.
+612	edit	lame	Im Kino versehentlich fremdes Popcorn gegessen oder aus dem falschen Glas getrunken	-	Ich hab noch nie im Kino versehentlich aus einem fremden Glas getrunken oder fremdes Popcorn gegessen.
+613	drop	-	Dem Ex durch die Stadt gefolgt	-	-
+614	merge	sixteen	Einen Erotikroman gelesen	516	-
+615	keep	lame	Im Schlaf gesabbert	-	-
+616	keep	lame	Im Schlaf geredet	-	-
+617	keep	sixteen	Beim Sex draußen erwischt worden	-	-
+618	merge	sixteen	Stringtanga getragen	342	-
+619	keep	lame	Jemanden aus der aktuellen Runde geküsst	-	-
+620	edit	sixteen	Schlaf vorgetäuscht, um keinen Sex zu haben	-	Ich hab noch nie so getan, als würde ich schlafen, um keinen Sex zu haben.
+621	merge	sixteen	Vergessene Pille als Ausrede gegen Sex benutzt	620	-
+622	merge	sixteen	Sich allein betrunken	74	-
+623	keep	sixteen	Auf der Arbeit Alkohol getrunken	-	-
+624	drop	-	Einen Mitspieler nackt vorgestellt	-	-
+625	keep	sixteen	Beim Sex von einem Freund überrascht worden	-	-
+626	edit	sixteen	Etwas mit einem Austauschschüler gehabt	-	Ich hab noch nie etwas mit jemandem aus einem Schüleraustausch gehabt.
+627	keep	sixteen	Sex mit einer Urlaubsbekanntschaft	-	-
+628	keep	lame	Vegan gelebt	-	-
+629	keep	sixteen	Vom Freund des Partners angemacht worden	-	-
+630	keep	naughty	Ins Bett gekotzt	-	-
+631	keep	lame	Auf einer Party geweint	-	-
+632	keep	sixteen	Tagsüber im Meer Sex gehabt	-	-
+633	merge	sixteen	Sex auf einer Strandliege	383	-
+634	drop	-	Im Spiel wegen des anwesenden Partners gelogen	-	-
+635	edit	naughty	Wegen eines Katers auf der Arbeit gekotzt	-	Ich hab noch nie wegen eines Katers auf der Arbeit gekotzt.
+636	drop	-	Intimbereich rasiert	-	-
+637	edit	sixteen	Sich für eine Intimfrisur geschämt	-	Ich hab noch nie eine Intimfrisur gehabt, für die ich mich geschämt habe.
+638	keep	sixteen	Den Kauf von Sexspielzeug überlegt	-	-
+639	edit	sixteen	Liebeskugeln benutzt	-	Ich hab noch nie Liebeskugeln benutzt.
+640	edit	sixteen	Während eines Telefonats masturbiert	-	Ich hab noch nie beim Telefonieren masturbiert.
+641	keep	sixteen	Beim Sex vom Haustier beobachtet worden	-	-
+642	merge	lame	Darauf gewartet, dass jemand anderes den ersten Schritt macht	505	-
+643	edit	sixteen	Auf den Vorschlag gehofft, nackt weiterzuspielen	-	Ich hab noch nie darauf gewartet, dass endlich jemand vorschlägt, nackt weiterzuspielen.
+644	drop	-	Unspezifisch Wahrheit oder Pflicht gespielt	-	-
+645	edit	sixteen	Öfter als fünfmal am Tag masturbiert	-	Ich hab noch nie mehr als fünfmal an einem Tag masturbiert.
+646	edit	sixteen	Mehr als dreimal an einem Tag Sex gehabt	-	Ich hab noch nie mehr als dreimal an einem Tag Sex gehabt.
+647	keep	sixteen	Eine Woche lang jeden Tag Sex gehabt	-	-
+648	merge	sixteen	Sich mehr sexuelle Offenheit vom Partner gewünscht	484	-
+649	keep	sixteen	Beziehung wegen schlechtem Sex beendet	-	-
+650	keep	sixteen	Trotz eigener Beziehung mit jemand anderem geflirtet	-	-
+651	keep	sixteen	Sex bei laufendem Fernseher	-	-
+652	merge	sixteen	Mit dem Partner Sexspielzeug benutzt	493	-
+653	merge	sixteen	Dem Partner absichtlich erotische Texte geschickt	96	-
+654	keep	sixteen	Mit dem Partner offen über Masturbation geredet	-	-
+655	keep	naughty	Einen Tampon in der Nase gehabt	-	-
+656	merge	sixteen	Sex in der Küche	119	-
+657	keep	sixteen	Sex auf dem Schreibtisch	-	-
+658	edit	sixteen	Sich vor einer größeren Gruppe entblößt	-	Ich hab noch nie mich vor einer größeren Gruppe ausgezogen.
+659	drop	-	Gleichgeschlechtliche intime Berührung als Pointe	-	-
+660	keep	sixteen	Sex vor dem Frühstück	-	-
+661	keep	sixteen	Gesagt bekommen, zu früh gekommen zu sein	-	-
+662	drop	-	Unspezifisch für jemanden gekocht	-	-
+663	keep	sixteen	Sex in einem Schlafsack	-	-
+664	merge	sixteen	Zugeben müssen, noch keinen Sex gehabt zu haben	19	-
+665	edit	sixteen	Eine versaute App auf dem Handy gehabt	-	Ich hab noch nie eine versaute App auf meinem Handy gehabt.
+666	drop	-	Geld oder Geschenke für sexuelle Dienste erhalten	-	-
+667	keep	lame	Bodypainting gemacht	-	-
+668	drop	-	Ein Tier schikaniert	-	-
+669	merge	naughty	Gepopelt und Popel gegessen	610	-
+670	keep	naughty	Nach dem Niesen die Hand an jemand anderem abgewischt	-	-
+671	drop	-	Unspezifisch einen Porno geguckt	-	-
+672	edit	lame	Für den besten Freund oder die beste Freundin geschwärmt	-	Ich hab noch nie für meine beste Freundin oder meinen besten Freund geschwärmt.
+673	drop	-	Unspezifischer Autounfall	-	-
+674	merge	sixteen	Gruppensex gehabt	235	-
+675	drop	-	Nur dem Partner zuliebe Sex gehabt	-	-
+676	keep	sixteen	Beim Knutschen mit dem Partner an jemand anderen gedacht	-	-
+677	merge	sixteen	Sex im Schwimmbad	383	-
+678	merge	sixteen	Unverhüteter Sex mit fremder Person	370	-
+679	merge	sixteen	Unverhüteter Sex mit Partner	370	-
+680	drop	-	Schwangerschaftstest gemacht	-	-
+681	keep	sixteen	Etwas aus dem Supermarkt gestohlen	-	-
+682	keep	sixteen	Im Club rumgemacht	-	-
+683	edit	naughty	Oralsex im Club gehabt	-	Ich hab noch nie in einem Club Oralsex gehabt.
+684	keep	lame	Auf einer Hausparty etwas kaputt gemacht	-	-
+685	keep	sixteen	Sex am Arbeitsplatz	-	-
+686	edit	sixteen	Betrunken mit fremder Person rumgemacht	-	Ich hab noch nie betrunken mit jemandem rumgemacht, den ich nicht kannte.
+687	drop	-	Noch nie Alkohol getrunken	-	-
+688	merge	sixteen	Sex an einem öffentlichen Ort	285	-
+689	drop	-	Unspezifisch Sex gehabt	-	-
+690	edit	sixteen	Partner der besten Freundin oder des besten Freundes geküsst	-	Ich hab noch nie die Person geküsst, mit der meine beste Freundin oder mein bester Freund zusammen war.
+691	keep	naughty	In eine Flasche gepinkelt	-	-
+692	edit	naughty	Beim Sex den Partner angekotzt	-	Ich hab noch nie beim Sex meinen Partner angekotzt.
+693	keep	naughty	Ananassaft für den Geschmack von Sperma getrunken	-	-
+694	merge	lame	Sich in beste Freundin oder besten Freund verliebt	672	-
+695	merge	sixteen	Im Club mit mehreren Leuten rumgemacht	732	-
+696	keep	lame	Nach einem Horrorfilm das Haus abgesucht	-	-
+697	drop	-	Auswandern erwogen	-	-
+698	drop	-	Jemanden wegen des Aussehens ausgelacht	-	-
+699	edit	lame	Unterwäsche aus einem anderen Abteilungsregal getragen	-	Ich hab noch nie Unterwäsche getragen, die für ein anderes Geschlecht vermarktet wurde.
+700	edit	sixteen	Betrunken auf einen Baum klettern wollen	-	Ich hab noch nie betrunken versucht, auf einen Baum zu klettern.
+701	drop	-	Fingernägel gekaut	-	-
+702	drop	-	Unspezifisch verschlafen	-	-
+703	keep	lame	Socken zweimal hintereinander angezogen	-	-
+704	keep	naughty	Erbrochenes weggeputzt	-	-
+705	drop	-	Pickel ausgedrückt	-	-
+706	drop	-	Länger als zehn Minuten auf dem Klo gewesen	-	-
+707	keep	lame	Ausweis verloren	-	-
+708	drop	-	Unspezifisch einen Penis gesehen	-	-
+709	drop	-	Partner beim Sex verletzt	-	-
+710	keep	sixteen	Sex im Club	-	-
+711	keep	sixteen	Mit mehreren nackten Leuten im Bett gelegen	-	-
+712	keep	lame	Besten Freund geküsst	-	-
+713	keep	lame	Versucht, den eigenen Ellbogen zu lecken	-	-
+714	drop	-	Unspezifisch in diesem Spiel gelogen	-	-
+715	keep	lame	Handy verloren	-	-
+716	drop	-	Hormonelles Verhütungsmittel genommen	-	-
+717	drop	-	Einer Person die Liebe gestanden	-	-
+718	drop	-	Jemanden zum Sex gezwungen	-	-
+719	keep	lame	Davon geträumt, eine Buch- oder Filmfigur zu sein	-	-
+720	keep	sixteen	Heimlich Alkohol der Eltern getrunken	-	-
+721	drop	-	Unspezifisch eine Erektion gesehen	-	-
+722	drop	-	Kondom in der Hand gehalten	-	-
+723	merge	sixteen	Nackt im Meer oder See gebadet	62	-
+724	keep	lame	Nach dem Sport nicht geduscht	-	-
+725	merge	sixteen	Mehrere Stellungen beim selben Sex ausprobiert	335	-
+726	edit	sixteen	Sex im Flugzeug gehabt	-	Ich hab noch nie Sex in einem Flugzeug gehabt.
+727	edit	sixteen	Sex auf einem Trampolin	-	Ich hab noch nie Sex auf einem Trampolin gehabt.
+728	keep	sixteen	Versucht, einen Porno nachzuspielen	-	-
+729	edit	sixteen	Sexuelle Aktivitäten im Parkhaus	-	Ich hab noch nie im Parkhaus mit jemandem rumgemacht oder Sex gehabt.
+730	merge	sixteen	Eltern aus dem Freundeskreis beim Sex gehört	214	-
+731	merge	sixteen	Sex während einer Party gehabt	520	-
+732	edit	sixteen	An einem Abend mit mehreren Leuten rumgeknutscht	-	Ich hab noch nie an einem Abend mit mehreren Leuten rumgeknutscht.
+733	merge	sixteen	Mit jemandem in einer Beziehung rumgemacht	558	-
+734	merge	naughty	Obst oder Gemüse als Sexspielzeug verwendet	218	-
+735	keep	lame	Kleidung des Partners getragen	-	-
+736	edit	sixteen	Befreundetem Paar einen Vierer vorgeschlagen	-	Ich hab noch nie ein befreundetes Paar gefragt, ob es Lust auf einen Vierer hat.
+737	drop	-	Polizei um Hilfe gebeten	-	-
+738	merge	sixteen	Freundschaft plus geführt	279	-
+739	keep	sixteen	Dem Partner beim Sex Anweisungen gegeben	-	-
+740	merge	sixteen	Im Wald masturbiert	415	-
+741	keep	sixteen	Sex auf einer Waschmaschine	-	-
+742	merge	naughty	Auf der Toilette telefoniert	407	-
+743	drop	-	Unspezifisch geraucht	-	-
+744	drop	-	Unspezifisch Sex außerhalb des Betts	-	-
+745	keep	lame	Schlechte Schulnote vor den Eltern versteckt	-	-
+746	keep	sixteen	Mit den Eltern über die eigene Sexualität gesprochen	-	-
+747	drop	-	Pille danach genommen	-	-
+748	keep	lame	Zimmerpflanze vertrocknen lassen	-	-
+749	drop	-	Unspezifisch ein Selfie gemacht	-	-
+750	edit	sixteen	Jemanden aus der aktuellen Runde nackt gesehen	-	Ich hab noch nie jemanden aus dieser Runde nackt gesehen.
+751	merge	sixteen	Mit einer nicht attraktiven Person nur für Sex geschlafen	450	-
+752	drop	-	Schlafende Person ausgezogen	-	-
+753	drop	-	Unspezifisch Schluss gemacht	-	-
+754	keep	lame	Für jemanden aus der Klasse geschwärmt	-	-
+755	drop	-	Versucht, vor der Polizei wegzulaufen	-	-
+756	merge	lame	In der Dusche gesungen	1235	-
+757	merge	sixteen	Nachts nackt gebadet	62	-
+758	keep	lame	Nachts in einem Fluss gebadet	-	-
+759	drop	-	Länger als drei Tage im Krankenhaus	-	-
+760	edit	sixteen	In den Partner einer Freundin verliebt	-	Ich hab noch nie mich in den Partner einer Freundin verliebt.
+761	keep	lame	Im Bikini Autos gewaschen	-	-
+762	merge	sixteen	Sexbeziehung geführt	279	-
+763	drop	-	Unspezifisch einen Sextraum gehabt	-	-
+764	merge	sixteen	Eine Bong geraucht	15	-
+765	merge	naughty	Jemanden mit der Hand befriedigt	463	-
+766	edit	sixteen	Dem Partner beim selben Sex mehr als vier Orgasmen bereitet	-	Ich hab noch nie meinem Partner beim selben Sex mehr als vier Orgasmen bereitet.
+767	merge	sixteen	Vor anderen Menschen Sex gehabt	92	-
+768	drop	-	Einen Mitspieler nackt vorgestellt	-	-
+769	edit	sixteen	Sex gehabt, um jemand anderem näherzukommen	-	Ich hab noch nie mit jemandem geschlafen, nur um einer anderen Person näherzukommen.
+770	merge	sixteen	Einen Tanga getragen	342	-

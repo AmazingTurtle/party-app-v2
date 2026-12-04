@@ -32,5 +32,8 @@ describe('home page', () => {
     expect(
       screen.getByRole('link', { name: /5 Sekunden Regel/i }),
     ).toHaveAttribute('href', '/games/five-seconds');
+    expect(
+      screen.getByRole('link', { name: /Wer würde eher\?/i }),
+    ).toHaveAttribute('href', '/games/wer-wuerde-eher');
   });
 });

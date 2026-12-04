@@ -18,7 +18,7 @@ move the directory to `completed`, and update this registry.
 
 ## Active
 
-No active milestone.
+- [M05 Better Party Rounds](active/m05-better-party-rounds/milestone.md)
 
 ## Completed
 

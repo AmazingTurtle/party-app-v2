@@ -191,6 +191,11 @@
   --game-control: #be123c;
 }
 
+[data-game='wer-wuerde-eher'] {
+  --game-accent: #1d4ed8;
+  --game-control: #1d4ed8;
+}
+
 [data-game='gigalo'] {
   --game-accent: #b42318;
   --game-control: #b42318;
@@ -219,6 +224,11 @@
 .dark [data-game='five-seconds'] {
   --game-accent: #fb7185;
   --game-control: #a91d43;
+}
+
+.dark [data-game='wer-wuerde-eher'] {
+  --game-accent: #93c5fd;
+  --game-control: #1d4ed8;
 }
 
 .dark [data-game='gigalo'] {

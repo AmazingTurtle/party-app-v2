@@ -151,10 +151,6 @@
   .launcher__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .launcher__grid .game-link:last-child {
-    grid-column: span 2;
-  }
 }
 
 @media (min-width: 64rem) {
@@ -163,14 +159,6 @@
   }
 
   .launcher__grid {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-  }
-
-  .launcher__grid .game-link {
-    grid-column: span 2;
-  }
-
-  .launcher__grid .game-link:nth-child(n + 4) {
-    grid-column: span 3;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

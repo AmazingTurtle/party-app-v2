@@ -1,7 +1,7 @@
+import type { ReactNode } from 'react';
 import { act, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { animate } from 'framer-motion';
-import type { ReactNode } from 'react';
 import type * as FramerMotion from 'framer-motion';
 import { describe, expect, it, vi } from 'vitest';
 import { getCaseInsensitiveContentKey } from '@/games/random-pool/random-pool';
@@ -22,11 +22,7 @@ vi.mock('framer-motion', async (importOriginal) => {
   const actual = await importOriginal<typeof FramerMotion>();
   const { createElement, Fragment } = await import('react');
 
-  function MockAnimatePresence({
-    children,
-  }: {
-    children?: ReactNode;
-  }) {
+  function MockAnimatePresence({ children }: { children?: ReactNode }) {
     return createElement(Fragment, null, children);
   }
 
@@ -67,10 +63,14 @@ vi.mock('framer-motion', async (importOriginal) => {
 });
 
 describe('5 Sekunden Regel', () => {
-  it('has no case-insensitive exact prompt duplicates', () => {
+  it('has 120 distinct prompts that each ask for three answers', () => {
     const promptKeys = contentJson.questions.map(getCaseInsensitiveContentKey);
 
+    expect(contentJson.questions).toHaveLength(120);
     expect(new Set(promptKeys).size).toBe(promptKeys.length);
+    for (const prompt of contentJson.questions) {
+      expect(prompt).toMatch(/^Nenne drei .+\.$/);
+    }
   });
 
   it('starts each timer after the new prompt is visible', async () => {

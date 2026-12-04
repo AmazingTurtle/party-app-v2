@@ -5,6 +5,7 @@ import {
   MessagesSquare,
   Shuffle,
   Timer,
+  Vote,
   type LucideIcon,
 } from 'lucide-react';
 
@@ -13,7 +14,8 @@ export type PublishedGameId =
   | 'truth-or-dare'
   | 'big-kings-cup'
   | 'bus-driver'
-  | 'five-seconds';
+  | 'five-seconds'
+  | 'wer-wuerde-eher';
 
 export type GameId = PublishedGameId | 'gigalo';
 
@@ -33,6 +35,7 @@ export const publishedGameIds: readonly PublishedGameId[] = [
   'big-kings-cup',
   'bus-driver',
   'five-seconds',
+  'wer-wuerde-eher',
 ];
 
 export const publishedGames: Readonly<
@@ -70,6 +73,12 @@ export const publishedGames: Readonly<
     title: '5 Sekunden Regel',
     description:
       'Beantworte die Fragen in 5 Sekunden. Klingt einfach? Ist es nicht.',
+  },
+  'wer-wuerde-eher': {
+    href: '/games/wer-wuerde-eher',
+    icon: Vote,
+    title: 'Wer würde eher?',
+    description: 'Lest die Frage und zeigt gleichzeitig auf eure Wahl.',
   },
 };
 

@@ -16,6 +16,7 @@ party and drinking games. It is designed for quick use on a shared phone.
 - `/games/gigalo`
 - `/games/bus-driver`
 - `/games/five-seconds`
+- `/games/wer-wuerde-eher`
 - `/games` redirects to `/`.
 - Unknown `/games/<name>` routes show a stable unavailable-game message.
 
@@ -30,7 +31,7 @@ choice persists in local browser storage.
 
 The shell uses a neutral canvas and surface hierarchy in both themes. Each game
 has one accent identity used by its launcher icon, controls, progress, borders,
-and a restrained route tint. The launcher presents the five available games in
+and a restrained route tint. The launcher presents the six available games in
 a deliberate responsive grid. Shared navigation, legal links, and appearance
 controls remain available on every route without covering game controls.
 
@@ -42,12 +43,26 @@ Prompt collections must not contain case-insensitive exact duplicates; the
 first occurrence owns the retained wording. Other technical work must not
 silently rewrite, deduplicate, normalize, or moderate published content.
 
+## Quick Play
+
+Ich hab noch nie opens with the Lame deck. Mix anpassen offers presets and
+relative sliders for Lame, 16+, and Fucking naughty · 18+. A weight of zero
+excludes a category. The adult category requires group opt-in on each visit;
+settings and consent are not persisted. A category that runs out waits until
+the other enabled categories also run out.
+
+5 Sekunden uses short prompts that call for three answers. In Wer würde eher?,
+one person reads a card aloud, then everyone points at their choice after a
+silent countdown. The game needs no names, scores, or alcohol.
+
 ## Random Content
 
 Every playable prompt pool and card deck returns each item once before
 reshuffling. Draw history survives navigation and reloads within the current
 browser-tab session. Each game and each Wahrheit/Pflicht category has an
-independent cycle. Visible prompts, card rounds, timers, and animations do not
+independent cycle. The categorized Ich hab noch nie cycle draws only from
+unseen cards in enabled categories and resets only those categories when
+exhausted. Visible prompts, card rounds, timers, and animations do not
 resume after reload.
 
 ## PWA Behavior

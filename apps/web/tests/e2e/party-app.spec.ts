@@ -37,6 +37,53 @@ test('keeps prompt history across reloads and route navigation', async ({
   expect(thirdPrompt).not.toBe(secondPrompt);
 });
 
+test('supports the mix with keyboard controls on a narrow phone', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 640 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/games/never-have-i-ever');
+  await expect(page.getByRole('status')).toContainText('Lame');
+
+  const mix = page.getByText('Mix anpassen', { exact: true });
+  await mix.focus();
+  await page.keyboard.press('Enter');
+  const lame = page.getByRole('slider', { name: 'Lame' });
+  await lame.focus();
+  await page.keyboard.press('Home');
+  await expect(
+    page.getByRole('button', { name: 'Mix anwenden' }),
+  ).toBeDisabled();
+  await expect(
+    page.getByText('Wähle mindestens eine Kategorie.'),
+  ).toBeVisible();
+  await page.getByRole('button', { name: 'Fucking naughty · 18+' }).click();
+  await expect(
+    page.getByRole('button', { name: '18+ bestätigen und anwenden' }),
+  ).toBeVisible();
+  await page.getByRole('button', { name: 'Abbrechen' }).click();
+  await expect(lame).toHaveValue('100');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(
+    320,
+  );
+});
+
+test('starts, skips and votes on a group question', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  await page.getByRole('link', { name: /Wer würde eher/i }).click();
+  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  const card = page.getByRole('heading', { level: 2 });
+  const first = await card.textContent();
+  await page.getByRole('button', { name: 'Überspringen' }).click();
+  expect(await card.textContent()).not.toBe(first);
+
+  await page.getByRole('button', { name: 'Abstimmen' }).click();
+  await expect(page.getByRole('status')).toHaveText('Jetzt zeigen!');
+  await page.getByRole('button', { name: 'Nächste Karte' }).click();
+  await expect(page.getByRole('button', { name: 'Abstimmen' })).toBeEnabled();
+});
+
 test('persists explicit themes and follows System color changes', async ({
   page,
 }) => {
@@ -265,11 +312,21 @@ test('exposes install metadata and serves visited content offline', async ({
   await page.goto('/games/never-have-i-ever');
   await expect(page.getByRole('button', { name: 'Weiter' })).toBeVisible();
 
+  await page.goto('/games/wer-wuerde-eher');
+  await expect(
+    page.getByRole('button', { name: 'Start', exact: true }),
+  ).toBeEnabled();
+
   await context.setOffline(true);
 
   try {
     await page.reload();
-    await expect(page.getByRole('button', { name: 'Weiter' })).toBeVisible();
+    await page.getByRole('button', { name: 'Start', exact: true }).click();
+    await expect(page.getByRole('button', { name: 'Abstimmen' })).toBeEnabled();
+
+    await page.goto('/games/never-have-i-ever');
+    await expect(page.getByRole('status')).toContainText('Lame');
+    await expect(page.getByRole('button', { name: 'Weiter' })).toBeEnabled();
 
     await page.goto('/not-previously-visited');
     await expect(
