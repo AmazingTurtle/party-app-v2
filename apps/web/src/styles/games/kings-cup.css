@@ -1,0 +1,307 @@
+/*
+ * Big Kings Cup: a neon card table. The deck (.kings-game__deck) carries a
+ * pulsing violet halo; the card button (.kings-card) never transforms itself,
+ * so its box stays put between draws (the mobile e2e compares its top edge).
+ * Hover lift and press scale live on .kings-card__lift, the inner wrapper that
+ * also gives the framer-motion flip its perspective. Pseudo-elements on the
+ * button draw the gold floor glow (::before) and the face-down deck under the
+ * drawn card (::after). The rule panel lives in kings-cup-rule.css.
+ * Owned by the big-kings-cup route.
+ */
+
+.game-stage[data-game='big-kings-cup'] {
+  --kings-gold: var(--game-accent-2);
+  --kings-halo-opacity: 0.6;
+  --kings-card-rim: #ffffff;
+}
+
+.dark .game-stage[data-game='big-kings-cup'] {
+  --kings-halo-opacity: 0.95;
+}
+
+.game-stage[data-game='big-kings-cup'] .game-stage__body {
+  align-items: stretch;
+  padding: 1rem;
+}
+
+.kings-game {
+  display: grid;
+  min-height: 0;
+  width: 100%;
+  grid-template-rows: minmax(15rem, 1fr) 14rem;
+  gap: 1rem;
+}
+
+/* Above the rule panel, so a discarded card flies over it, not under it. */
+.kings-game__deck {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  isolation: isolate;
+}
+
+/* Halo centred on the card area (the hint row takes the bottom 2.75rem). */
+.kings-game__deck::before {
+  position: absolute;
+  z-index: -1;
+  inset: -0.5rem -1rem 2.75rem;
+  background:
+    radial-gradient(
+      ellipse 34% 44% at 50% 50%,
+      color-mix(in srgb, var(--game-accent) 42%, transparent),
+      color-mix(in srgb, var(--game-accent) 14%, transparent) 55%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 52% 36% at 50% 58%,
+      color-mix(in srgb, var(--kings-gold) 16%, transparent),
+      transparent 100%
+    );
+  content: '';
+  opacity: var(--kings-halo-opacity);
+  pointer-events: none;
+  animation: kings-halo 4.2s var(--curve-in-out) infinite alternate;
+}
+
+.kings-card {
+  position: relative;
+  height: min(18.5rem, calc(100% - 2.75rem));
+  max-width: min(13.25rem, 52vw);
+  cursor: pointer;
+  aspect-ratio: 225 / 314;
+  border-radius: 0.875rem;
+  color: #111827;
+  isolation: isolate;
+}
+
+.kings-card:disabled {
+  cursor: progress;
+}
+
+/* Gold light pooling on the table under the card. */
+.kings-card::before {
+  position: absolute;
+  z-index: -1;
+  inset: auto -22% -9%;
+  height: 22%;
+  border-radius: 50%;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--kings-gold) 55%, transparent),
+    color-mix(in srgb, var(--game-accent) 22%, transparent) 60%,
+    transparent
+  );
+  content: '';
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+/*
+ * The face-down deck: a violet card back with a gold lattice and frame,
+ * slightly rotated, with two offset shadows that read as more cards below.
+ * Fixed colours on purpose: it is a printed object, identical in both themes.
+ */
+.kings-card::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border: 0.3125rem solid var(--kings-card-rim);
+  border-radius: inherit;
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      rgb(255 204 77 / 0.55) 0 7%,
+      rgb(255 204 77 / 0.14) 7.5% 15%,
+      transparent 15.5%
+    ),
+    repeating-linear-gradient(
+      45deg,
+      rgb(255 204 77 / 0.2) 0 1px,
+      transparent 1px 0.625rem
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgb(255 204 77 / 0.2) 0 1px,
+      transparent 1px 0.625rem
+    ),
+    linear-gradient(160deg, #4a1f96, #1c0a3d);
+  box-shadow:
+    inset 0 0 0 0.375rem #24104a,
+    inset 0 0 0 calc(0.375rem + 1px) rgb(255 204 77 / 0.6),
+    -3px 4px 0 -1px #d9ccf2,
+    -6px 8px 0 -2px #b9a8de,
+    0 14px 30px -10px rgb(20 6 40 / 0.55);
+  content: '';
+  pointer-events: none;
+  transform: rotate(-5deg) translate(-3%, 1.5%);
+}
+
+.kings-card__lift {
+  position: absolute;
+  inset: 0;
+  display: block;
+  border-radius: inherit;
+  perspective: 60rem;
+  transition: transform var(--duration-base) var(--curve-spring);
+}
+
+@media (hover: hover) {
+  .kings-card:hover .kings-card__lift {
+    transform: translateY(-4px) rotate(-0.75deg);
+  }
+}
+
+.kings-card:active .kings-card__lift {
+  transform: scale(0.97);
+  transition-duration: var(--duration-fast);
+}
+
+.kings-card:disabled .kings-card__lift {
+  transform: none;
+}
+
+.kings-card__face {
+  position: absolute;
+  inset: 0;
+  display: block;
+  overflow: hidden;
+  border: 0.375rem solid var(--kings-card-rim);
+  border-radius: 0.875rem;
+  background: var(--kings-card-rim);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--game-accent) 45%, transparent),
+    0 18px 36px -14px rgb(30 10 60 / 0.5),
+    0 0 26px -6px var(--game-glow);
+  transition: box-shadow var(--duration-base) var(--curve-out);
+}
+
+.dark .kings-card__face {
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--game-accent) 70%, transparent),
+    0 0 0 4px color-mix(in srgb, var(--game-accent) 16%, transparent),
+    0 22px 44px -14px rgb(0 0 0 / 0.8),
+    0 0 34px -4px var(--game-glow),
+    0 0 72px -12px color-mix(in srgb, var(--kings-gold) 40%, transparent);
+}
+
+.kings-card:hover .kings-card__face,
+.kings-card:focus-visible .kings-card__face {
+  box-shadow:
+    0 0 0 2px var(--game-accent),
+    0 22px 44px -14px rgb(30 10 60 / 0.55),
+    0 0 40px -4px var(--game-glow);
+}
+
+.dark .kings-card:hover .kings-card__face,
+.dark .kings-card:focus-visible .kings-card__face {
+  box-shadow:
+    0 0 0 2px var(--game-accent),
+    0 0 0 6px color-mix(in srgb, var(--game-accent) 22%, transparent),
+    0 24px 48px -14px rgb(0 0 0 / 0.8),
+    0 0 48px 0 var(--game-glow),
+    0 0 90px -8px color-mix(in srgb, var(--kings-gold) 50%, transparent);
+}
+
+.kings-card:focus-visible {
+  outline-offset: 6px;
+}
+
+.kings-game__hint {
+  display: inline-flex;
+  min-height: 2rem;
+  padding: 0.25rem 0.875rem 0.25rem 0.625rem;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid color-mix(in srgb, var(--game-accent) 38%, var(--border));
+  border-radius: var(--corner-pill);
+  background: var(--surface-muted);
+  box-shadow: var(--highlight);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+
+.kings-game__hint svg {
+  width: 0.9375rem;
+  height: 0.9375rem;
+  flex: none;
+  color: var(--game-accent);
+  animation: kings-tap 2.4s var(--curve-in-out) infinite;
+}
+
+.dark .kings-game__hint svg {
+  filter: drop-shadow(0 0 5px var(--game-glow));
+}
+
+@keyframes kings-halo {
+  from {
+    opacity: calc(var(--kings-halo-opacity) * 0.65);
+    transform: scale(0.96);
+  }
+
+  to {
+    opacity: var(--kings-halo-opacity);
+    transform: scale(1.04);
+  }
+}
+
+/* A quick press every few seconds; idle the rest of the cycle. */
+@keyframes kings-tap {
+  70% {
+    transform: translate(1px, 2px) scale(0.88);
+  }
+
+  60%,
+  80% {
+    transform: none;
+  }
+}
+
+@media (min-width: 48rem) {
+  .game-stage[data-game='big-kings-cup'] .game-stage__body {
+    padding: clamp(1.5rem, 4vw, 3rem);
+  }
+
+  .kings-game {
+    max-width: 50rem;
+    grid-template-columns: 15rem minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    align-items: center;
+    gap: 3.5rem;
+  }
+
+  .kings-card {
+    width: 15rem;
+    max-width: none;
+    height: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kings-game__deck::before,
+  .kings-game__hint svg {
+    animation: none !important;
+  }
+
+  .kings-card:hover .kings-card__lift {
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .kings-game__deck::before,
+  .kings-card::before,
+  .kings-card::after {
+    display: none;
+  }
+
+  .kings-card__face {
+    border-color: CanvasText;
+  }
+}

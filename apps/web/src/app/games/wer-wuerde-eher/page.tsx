@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { ArrowRight, Pointer, Users } from 'lucide-react';
 import { GameStage } from '@/_components/game-stage/game-stage';
 import { RouteTint } from '@/_components/route-tint/route-tint';
 import { getCaseInsensitiveContentKey } from '@/games/random-pool/random-pool';
@@ -61,37 +62,52 @@ export default function WerWuerdeEherPage() {
 
   return (
     <>
-      <RouteTint darkColor="#263d66" lightColor="#dbeafe" />
+      <RouteTint darkColor="#0b93c4" lightColor="#b3ecff" />
       <GameStage gameId="wer-wuerde-eher">
-        <div className="flex w-full max-w-2xl flex-col items-center gap-6 text-center">
-          <p className="text-sm">
+        <div className="wwe stagger" data-phase={round.phase}>
+          <p className="wwe__hint">
+            <Users aria-hidden="true" />
             Ab 3 Personen. Lest die Frage laut vor. Sobald „Jetzt zeigen!“
             erscheint, zeigt gleichzeitig auf die Person, die am besten passt.
           </p>
-          {round.phase !== 'idle' && (
-            <h2 className="text-xl font-bold sm:text-3xl" aria-live="polite">
-              {round.prompt}
-            </h2>
-          )}
-          <p
-            className="min-h-10 text-2xl font-bold tabular-nums"
-            role="status"
-            aria-atomic="true"
-          >
-            {round.phase === 'counting'
-              ? round.seconds
-              : round.phase === 'voting'
-                ? 'Jetzt zeigen!'
-                : ''}
+          <div className="prompt-card wwe-card">
+            {round.phase === 'idle' ? (
+              <span className="wwe-card__idle" aria-hidden="true">
+                <Pointer />
+              </span>
+            ) : (
+              <h2
+                className="prompt-card__text wwe-card__text"
+                aria-live="polite"
+              >
+                <span key={round.prompt} className="wwe-card__prompt">
+                  {round.prompt}
+                </span>
+              </h2>
+            )}
+          </div>
+          <p className="wwe-count" role="status" aria-atomic="true">
+            {round.phase === 'counting' ? (
+              <span key={round.seconds} className="neon-text wwe-count__number">
+                {round.seconds}
+              </span>
+            ) : round.phase === 'voting' ? (
+              <span className="gradient-text wwe-count__reveal">
+                Jetzt zeigen!
+              </span>
+            ) : (
+              ''
+            )}
           </p>
-          <div className="flex flex-wrap justify-center gap-3">
+          <div className="wwe__actions">
             {(round.phase === 'reading' || round.phase === 'counting') && (
               <button
-                className="button"
+                className="button button--lg"
                 type="button"
                 onClick={handleCountdown}
                 disabled={round.phase === 'counting'}
               >
+                <Pointer aria-hidden="true" />
                 Abstimmen
               </button>
             )}
@@ -99,8 +115,8 @@ export default function WerWuerdeEherPage() {
               <button
                 className={
                   round.phase === 'reading'
-                    ? 'button button--secondary'
-                    : 'button'
+                    ? 'button button--lg button--secondary'
+                    : 'button button--lg'
                 }
                 type="button"
                 onClick={handleNext}
@@ -111,6 +127,7 @@ export default function WerWuerdeEherPage() {
                   : round.phase === 'voting'
                     ? 'Nächste Karte'
                     : 'Überspringen'}
+                <ArrowRight aria-hidden="true" />
               </button>
             )}
           </div>

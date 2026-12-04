@@ -1,0 +1,282 @@
+/*
+ * Wahrheit oder Pflicht: game-specific styles. Owned by the truth-or-dare route.
+ *
+ *   .tod                       column: prompt card above the two choice tiles
+ *   .tod-card[data-choice]     prompt-card that recolors to the chosen side
+ *     .tod-card__label         slot for the category chip (enter/exit overlap)
+ *     .tod-card__stack         slot for the prompt (enter/exit overlap)
+ *     .tod-card__text[data-length=short|medium|long]
+ *     .tod-card__idle          opening question, display font gradient
+ *   .tod-choices               truth tile, "oder" disc, dare tile
+ *
+ * The card overrides the identity tokens through registered --tod-* colors, so
+ * the wash, gradient edge, glow and chip cross-fade between blue and pink
+ * instead of snapping. Truth/dare stops are the shared --truth-* and
+ * --dare-* tokens from game-identity.css, also used by .button--truth/--dare.
+ */
+
+@property --tod-accent {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: transparent;
+}
+
+@property --tod-accent-2 {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: transparent;
+}
+
+@property --tod-glow {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: transparent;
+}
+
+.tod {
+  /* Neutral state: the stage identity (blue into pink). */
+  --tod-accent: var(--game-accent);
+  --tod-accent-2: var(--game-accent-2);
+  --tod-glow: var(--game-glow);
+
+  display: flex;
+  width: 100%;
+  max-width: 44rem;
+  flex-direction: column;
+  gap: clamp(1.25rem, 4vw, 2rem);
+}
+
+.tod-card {
+  --game-accent: var(--tod-accent);
+  --game-accent-2: var(--tod-accent-2);
+  --game-glow: var(--tod-glow);
+
+  min-height: clamp(15rem, 40dvh, 22rem);
+  overflow: hidden;
+  gap: 1.25rem;
+  transition:
+    --tod-accent var(--duration-slow) var(--curve-out),
+    --tod-accent-2 var(--duration-slow) var(--curve-out),
+    --tod-glow var(--duration-slow) var(--curve-out);
+}
+
+/* Split light: a blue pool bottom-left and a pink pool bottom-right. */
+.tod-card::after {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  border-radius: inherit;
+  background:
+    radial-gradient(
+      circle at 0% 100%,
+      color-mix(in srgb, var(--tod-accent) 20%, transparent),
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at 100% 100%,
+      color-mix(in srgb, var(--tod-accent-2) 20%, transparent),
+      transparent 55%
+    );
+  content: '';
+  pointer-events: none;
+}
+
+.tod-card[data-choice='truth'] {
+  --tod-accent: var(--truth-accent);
+  --tod-accent-2: var(--truth-accent-2);
+  --tod-glow: var(--truth-glow);
+  --game-on-accent: var(--truth-on-accent);
+}
+
+.tod-card[data-choice='dare'] {
+  --tod-accent: var(--dare-accent);
+  --tod-accent-2: var(--dare-accent-2);
+  --tod-glow: var(--dare-glow);
+  --game-on-accent: var(--dare-on-accent);
+}
+
+/* Both slots stack entering and exiting children in one grid cell. */
+.tod-card__label,
+.tod-card__stack {
+  display: grid;
+  width: 100%;
+  place-items: center;
+}
+
+.tod-card__label > *,
+.tod-card__stack > * {
+  grid-area: 1 / 1;
+}
+
+.tod-card__label {
+  min-height: 2.75rem;
+}
+
+.tod-card__chip {
+  min-height: 2.5rem;
+  padding-inline: 1.25rem;
+  font-family: var(--font-display);
+  font-size: 0.8125rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.tod-card__text[data-length='medium'] {
+  max-width: 36ch;
+  font-size: clamp(1.1875rem, 4vw, 1.75rem);
+  line-height: 1.28;
+}
+
+.tod-card__text[data-length='long'] {
+  max-width: 44ch;
+  font-size: clamp(1rem, 3.4vw, 1.375rem);
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+
+.tod-card__idle {
+  max-width: 14ch;
+  padding-block: 0.1em;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 7vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.tod-choices {
+  display: grid;
+  align-items: center;
+  gap: clamp(0.5rem, 2.5vw, 1.25rem);
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+}
+
+.tod-choice {
+  min-height: 5.75rem;
+  padding: 0.875rem 0.75rem;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-radius: var(--corner-lg);
+  font-size: clamp(0.9375rem, 3.8vw, 1.25rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  transition:
+    transform var(--duration-fast) var(--curve-out),
+    box-shadow var(--duration-base) var(--curve-out);
+}
+
+.tod-choice svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  filter: drop-shadow(0 0 6px rgb(255 255 255 / 0.35));
+}
+
+.tod-choice.button--truth svg {
+  animation: tod-bob 2.8s var(--curve-in-out) infinite alternate;
+}
+
+.tod-choice.button--dare svg {
+  transform-origin: 50% 90%;
+  animation: tod-flicker 1.6s var(--curve-in-out) infinite alternate;
+}
+
+.tod-choice.button--truth:not(:disabled):hover {
+  transform: translateY(-3px) rotate(-1.5deg);
+}
+
+.tod-choice.button--dare:not(:disabled):hover {
+  transform: translateY(-3px) rotate(1.5deg);
+}
+
+.tod-choices .tod-choice:not(:disabled):active {
+  transform: scale(0.95);
+}
+
+/* Keep a soft halo on the side that was drawn last. */
+.tod:has(.tod-card[data-choice='truth'])
+  .button--truth:not(:hover, :focus-visible)::after,
+.tod:has(.tod-card[data-choice='dare'])
+  .button--dare:not(:hover, :focus-visible)::after {
+  opacity: 0.7;
+}
+
+.tod-choices__or {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--surface-raised);
+  box-shadow:
+    var(--highlight),
+    -6px 0 16px -8px var(--game-accent),
+    6px 0 16px -8px var(--game-accent-2);
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+@keyframes tod-bob {
+  from {
+    transform: translateY(1px) rotate(-6deg);
+  }
+
+  to {
+    transform: translateY(-2px) rotate(6deg);
+  }
+}
+
+@keyframes tod-flicker {
+  from {
+    transform: scale(0.94) rotate(-3deg);
+  }
+
+  to {
+    transform: scale(1.06) rotate(3deg);
+  }
+}
+
+@media (min-width: 48rem) {
+  .tod-choice {
+    min-height: 7rem;
+    gap: 0.625rem;
+  }
+
+  .tod-choice svg {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tod-choice svg {
+    animation: none !important;
+  }
+
+  .tod-choice.button--truth:not(:disabled):hover,
+  .tod-choice.button--dare:not(:disabled):hover {
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .tod-card {
+    border: 1px solid CanvasText;
+  }
+
+  .tod-card::after {
+    display: none;
+  }
+
+  .tod-choices__or {
+    border-color: CanvasText;
+  }
+}

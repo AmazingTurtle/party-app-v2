@@ -1,10 +1,9 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Outfit } from 'next/font/google';
 import Image from 'next/image';
-import { AnimatePresence, motion } from 'framer-motion';
-import { MousePointerClick } from 'lucide-react';
+import { AnimatePresence, motion, type Transition } from 'framer-motion';
+import { Crown, MousePointerClick } from 'lucide-react';
 import { GameStage } from '@/_components/game-stage/game-stage';
 import { RouteTint } from '@/_components/route-tint/route-tint';
 import {
@@ -18,7 +17,15 @@ import { useSessionRandomPool } from '@/games/random-pool/use-session-random-poo
 import { playAudio } from '@/lib/audio';
 import contentJson from './content.json';
 
-const outfit = Outfit({ subsets: ['latin'] });
+// The drawn card flips up off the deck; the previous one is flung away.
+const cardDealTransition: Transition = {
+  type: 'spring',
+  stiffness: 260,
+  damping: 22,
+  mass: 0.9,
+};
+const cardDiscardTransition: Transition = { duration: 0.24, ease: 'easeIn' };
+const ruleTransition: Transition = { duration: 0.2, ease: 'easeInOut' };
 
 function getCardKey(card: CardId) {
   return card;
@@ -59,7 +66,7 @@ export default function BigKingsCupGame() {
 
   return (
     <>
-      <RouteTint darkColor="#4d356c" lightColor="#e5d6f6" />
+      <RouteTint darkColor="#8a4dff" lightColor="#dcc6ff" />
       <GameStage gameId="big-kings-cup">
         <audio src="/sounds/whoosh.mp3" ref={whooshAudioRef} />
         <div className="kings-game">
@@ -75,40 +82,54 @@ export default function BigKingsCupGame() {
               disabled={getNextCard === undefined}
               onClick={onClickNext}
             >
-              <AnimatePresence initial={false} mode="wait">
-                {card !== undefined && (
-                  <motion.span
-                    key={card}
-                    className="kings-card__face"
-                    initial={{
-                      translateX: '-150%',
-                      rotateZ: '-35deg',
-                      opacity: 0,
-                    }}
-                    animate={{ translateX: 0, rotateZ: 0, opacity: 1 }}
-                    exit={{
-                      translateX: '150%',
-                      rotateZ: '35deg',
-                      opacity: 0,
-                    }}
-                  >
-                    <Image
-                      src={getCardAssetUrl(card)}
-                      alt=""
-                      fill
-                      sizes="(max-width: 768px) 50vw, 240px"
-                      className="rounded-xl"
-                    />
-                  </motion.span>
-                )}
-              </AnimatePresence>
+              <span className="kings-card__lift">
+                <AnimatePresence initial={false} mode="wait">
+                  {card !== undefined && (
+                    <motion.span
+                      key={card}
+                      className="kings-card__face"
+                      initial={{
+                        x: '-6%',
+                        y: '3%',
+                        rotate: -5,
+                        rotateY: 90,
+                        scale: 0.94,
+                      }}
+                      animate={{
+                        x: 0,
+                        y: 0,
+                        rotate: 0,
+                        rotateY: 0,
+                        scale: 1,
+                        transition: cardDealTransition,
+                      }}
+                      exit={{
+                        x: '135%',
+                        y: '-6%',
+                        rotate: 26,
+                        opacity: 0,
+                        transition: cardDiscardTransition,
+                      }}
+                    >
+                      <Image
+                        src={getCardAssetUrl(card)}
+                        alt=""
+                        fill
+                        sizes="(max-width: 768px) 50vw, 240px"
+                        className="kings-card__image"
+                      />
+                    </motion.span>
+                  )}
+                </AnimatePresence>
+              </span>
             </button>
             <span className="kings-game__hint">
               <MousePointerClick aria-hidden="true" />
               Karte antippen
             </span>
           </div>
-          <div className={`kings-rule ${outfit.className}`} aria-live="polite">
+          <div className="kings-rule" aria-live="polite">
+            <Crown className="kings-rule__crown" aria-hidden="true" />
             <AnimatePresence mode="wait">
               {explanation === undefined ? (
                 <p>Karten werden gemischt …</p>
@@ -116,10 +137,10 @@ export default function BigKingsCupGame() {
                 <motion.div
                   key={card}
                   className="kings-rule__content"
-                  transition={{ duration: 0.2, ease: 'easeInOut' }}
-                  initial={{ opacity: 0, translateY: 8 }}
-                  animate={{ opacity: 1, translateY: 0 }}
-                  exit={{ opacity: 0, translateY: -8 }}
+                  transition={ruleTransition}
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -8 }}
                 >
                   <h2>{explanation.title}</h2>
                   <p>{explanation.text}</p>

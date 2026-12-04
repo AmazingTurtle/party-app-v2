@@ -19,6 +19,7 @@ export function GameStage({ children, gameId }: GameStageProps) {
       data-game={gameId}
       aria-labelledby={headingId}
     >
+      <div className="game-stage__aura" aria-hidden="true" />
       <header className="game-stage__header">
         <Link
           href="/"

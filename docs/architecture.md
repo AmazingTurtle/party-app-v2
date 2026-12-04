@@ -20,9 +20,20 @@ coordination remain server-owned where possible.
 
 The app shell uses `next-themes` to apply a light or dark root class before
 hydration. The browser stores only the selected System, light, or dark
-preference. System mode follows live `prefers-color-scheme` changes. Route
-background transitions animate a dedicated low-opacity tint over the neutral
-canvas rather than replacing it.
+preference. System mode follows live `prefers-color-scheme` changes. The root
+`<html>` class belongs to the theme provider alone; `next/font` variables
+(Inter body, Unbounded display) live on `<body>`, where the font tokens
+resolve. Route transitions animate a dedicated tint token that colors the
+ambient background layers rather than replacing the canvas.
+
+Styling is plain CSS under `src/styles`, imported once from the root layout in
+cascade order. `foundation.css` owns the light and dark tokens and ambient
+background. `shell.css`, `primitives.css` (buttons, prompt cards, chips), and
+`surfaces.css` own shared building blocks. `game-identity.css` owns the per-game
+`[data-game]` neon tokens, which `game-stage.css`, `launcher/`, and route-owned
+files under `games/` consume. Route-owned style files style only their own
+game. Custom tokens avoid Tailwind theme namespaces so unlayered values do not
+override Tailwind utilities.
 
 One app-local typed game catalog owns launcher routes, display names,
 descriptions, Lucide icons, and appearance identities. The shared site shell

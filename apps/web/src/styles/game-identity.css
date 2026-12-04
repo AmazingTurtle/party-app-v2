@@ -1,0 +1,170 @@
+/*
+ * Game identity: one neon hue per game, set on any element with data-game
+ * (GameStage section, launcher GameLink). Everything inside reads these tokens.
+ *
+ *   --game-accent     main hue; AA (4.5:1) as text/icons on --surface and canvas
+ *   --game-accent-2   gradient partner; fills go accent -> accent-2
+ *   --game-glow       translucent glow color for box-shadow, text-shadow, drop-shadow
+ *   --game-on-accent  text color on an accent or accent-2 fill (AA on both stops)
+ *   --game-control    solid fill paired with --game-on-accent (legacy name, kept)
+ *
+ * Derived tokens, resolved on :root and on every [data-game] element:
+ *   --game-gradient   linear-gradient(135deg, accent, accent-2)
+ *   --game-tint       accent at 14% alpha, for tinted surfaces
+ *   --game-edge       accent at 45% alpha, for borders and outlines
+ * Derived tokens resolve where they are declared. If you override --game-accent
+ * on a descendant, write the gradient against the raw tokens instead.
+ *
+ * Dark uses bright neon stops with dark on-accent text. Light ("daylight pop")
+ * uses deeper saturated stops with white on-accent text.
+ */
+
+:root,
+[data-game] {
+  --game-gradient: linear-gradient(
+    135deg,
+    var(--game-accent),
+    var(--game-accent-2)
+  );
+  --game-tint: color-mix(in srgb, var(--game-accent) 14%, transparent);
+  --game-edge: color-mix(in srgb, var(--game-accent) 45%, transparent);
+}
+
+/*
+ * Wahrheit / Pflicht side hues, shared by .button--truth/.button--dare
+ * (primitives.css) and the truth-or-dare prompt card. On-accent text is AA on
+ * both gradient stops; the accent is AA as text on surface and canvas.
+ */
+:root {
+  --truth-accent: #0b6fa8;
+  --truth-accent-2: #2d52d6;
+  --truth-glow: rgb(45 82 214 / 0.32);
+  --truth-on-accent: #ffffff;
+  --dare-accent: #c8157a;
+  --dare-accent-2: #c2362a;
+  --dare-glow: rgb(200 21 122 / 0.32);
+  --dare-on-accent: #ffffff;
+}
+
+:root.dark {
+  --truth-accent: #38dcff;
+  --truth-accent-2: #6f9bff;
+  --truth-glow: rgb(56 170 255 / 0.55);
+  --truth-on-accent: #050a1f;
+  --dare-accent: #ff4fa8;
+  --dare-accent-2: #ff7a59;
+  --dare-glow: rgb(255 79 168 / 0.55);
+  --dare-on-accent: #1f0512;
+}
+
+[data-game='never-have-i-ever'] {
+  --game-accent: #05705c;
+  --game-accent-2: #0b6f8c;
+  --game-glow: rgb(5 112 92 / 0.3);
+  --game-on-accent: #ffffff;
+  --game-control: #05705c;
+}
+
+[data-game='truth-or-dare'] {
+  --game-accent: #2d52d6;
+  --game-accent-2: #c8157a;
+  --game-glow: rgb(45 82 214 / 0.3);
+  --game-on-accent: #ffffff;
+  --game-control: #2d52d6;
+}
+
+[data-game='big-kings-cup'] {
+  --game-accent: #6d28d9;
+  --game-accent-2: #a35200;
+  --game-glow: rgb(109 40 217 / 0.3);
+  --game-on-accent: #ffffff;
+  --game-control: #6d28d9;
+}
+
+[data-game='bus-driver'] {
+  --game-accent: #b24a00;
+  --game-accent-2: #c2410c;
+  --game-glow: rgb(194 65 12 / 0.3);
+  --game-on-accent: #ffffff;
+  --game-control: #b24a00;
+}
+
+[data-game='five-seconds'] {
+  --game-accent: #cf1f45;
+  --game-accent-2: #b5138a;
+  --game-glow: rgb(207 31 69 / 0.3);
+  --game-on-accent: #ffffff;
+  --game-control: #cf1f45;
+}
+
+[data-game='wer-wuerde-eher'] {
+  --game-accent: #0a6e9e;
+  --game-accent-2: #3150d0;
+  --game-glow: rgb(10 110 158 / 0.3);
+  --game-on-accent: #ffffff;
+  --game-control: #0a6e9e;
+}
+
+[data-game='gigalo'] {
+  --game-accent: #c22a1c;
+  --game-accent-2: #a34b00;
+  --game-glow: rgb(194 42 28 / 0.3);
+  --game-on-accent: #ffffff;
+  --game-control: #c22a1c;
+}
+
+.dark [data-game='never-have-i-ever'] {
+  --game-accent: #34f5c5;
+  --game-accent-2: #14c8e0;
+  --game-glow: rgb(52 245 197 / 0.45);
+  --game-on-accent: #04140f;
+  --game-control: #34f5c5;
+}
+
+.dark [data-game='truth-or-dare'] {
+  --game-accent: #6f9bff;
+  --game-accent-2: #ff4fa8;
+  --game-glow: rgb(111 155 255 / 0.5);
+  --game-on-accent: #050a1f;
+  --game-control: #6f9bff;
+}
+
+.dark [data-game='big-kings-cup'] {
+  --game-accent: #b48cff;
+  --game-accent-2: #ffcc4d;
+  --game-glow: rgb(180 140 255 / 0.5);
+  --game-on-accent: #130824;
+  --game-control: #b48cff;
+}
+
+.dark [data-game='bus-driver'] {
+  --game-accent: #ffb02e;
+  --game-accent-2: #ff7033;
+  --game-glow: rgb(255 150 40 / 0.45);
+  --game-on-accent: #1c0d00;
+  --game-control: #ffb02e;
+}
+
+.dark [data-game='five-seconds'] {
+  --game-accent: #ff5876;
+  --game-accent-2: #ff3fc8;
+  --game-glow: rgb(255 88 118 / 0.5);
+  --game-on-accent: #1f040b;
+  --game-control: #ff5876;
+}
+
+.dark [data-game='wer-wuerde-eher'] {
+  --game-accent: #3ee0ff;
+  --game-accent-2: #7cb2ff;
+  --game-glow: rgb(62 224 255 / 0.45);
+  --game-on-accent: #021820;
+  --game-control: #3ee0ff;
+}
+
+.dark [data-game='gigalo'] {
+  --game-accent: #ff6152;
+  --game-accent-2: #ffaa33;
+  --game-glow: rgb(255 97 82 / 0.5);
+  --game-on-accent: #1f0503;
+  --game-control: #ff6152;
+}

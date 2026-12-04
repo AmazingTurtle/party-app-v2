@@ -1,7 +1,6 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Outfit } from 'next/font/google';
 import {
   animate,
   AnimatePresence,
@@ -13,6 +12,7 @@ import {
   type MotionStyle,
   type MotionValue,
 } from 'framer-motion';
+import { Play, SkipForward } from 'lucide-react';
 import { GameStage } from '@/_components/game-stage/game-stage';
 import { RouteTint } from '@/_components/route-tint/route-tint';
 import { getCaseInsensitiveContentKey } from '@/games/random-pool/random-pool';
@@ -20,7 +20,6 @@ import { useSessionRandomPool } from '@/games/random-pool/use-session-random-poo
 import { playAudio, stopAudio } from '@/lib/audio';
 import contentJson from './content.json';
 
-const outfit = Outfit({ subsets: ['latin'] });
 const timerDurationSeconds = 5;
 const promptTransition = {
   duration: 0.2,
@@ -141,43 +140,54 @@ export default function FiveSecondsPage() {
 
   return (
     <>
-      <RouteTint darkColor="#71384b" lightColor="#f2cdd8" />
+      <RouteTint darkColor="#ff2d55" lightColor="#ffc2cf" />
       <GameStage gameId="five-seconds">
         <audio src="/sounds/clock-ticking.mp3" ref={clockTickingAudioRef} />
         <audio src="/sounds/bing.mp3" ref={bingAudioRef} />
-        <div className="flex w-full flex-col items-center gap-8">
+        <div className="five-seconds" data-status={timer.status}>
           <div role="status" aria-live="polite" className="sr-only">
             {statusMessage}
           </div>
-          <div className="relative size-[min(72vw,42dvh,22rem)] text-center text-lg lg:text-2xl">
+          <div className="five-seconds__dial">
             <motion.div
               aria-hidden="true"
-              className="radial-progress absolute inset-0"
+              className="radial-progress"
               style={animatedProgressStyle}
             />
-            <AnimatePresence initial={false}>
-              <motion.div
-                key={prompt}
-                initial="enter"
-                animate="visible"
-                exit="exit"
-                variants={promptVariants}
-                transition={promptTransition}
-                onAnimationComplete={handlePromptAnimationComplete}
-                className={`${outfit.className} absolute inset-0 flex items-center justify-center p-8`}
-              >
-                {prompt}
-              </motion.div>
-            </AnimatePresence>
+            <div className="five-seconds__window">
+              <AnimatePresence initial={false}>
+                <motion.div
+                  key={prompt}
+                  initial="enter"
+                  animate="visible"
+                  exit="exit"
+                  variants={promptVariants}
+                  transition={promptTransition}
+                  onAnimationComplete={handlePromptAnimationComplete}
+                  className={
+                    timer.status === 'idle'
+                      ? 'five-seconds__prompt five-seconds__prompt--idle'
+                      : 'five-seconds__prompt'
+                  }
+                >
+                  {prompt}
+                </motion.div>
+              </AnimatePresence>
+            </div>
           </div>
           <button
             type="button"
-            className="button"
+            className="button button--lg five-seconds__start"
             disabled={
               getNextItem === undefined || timer.status === 'transitioning'
             }
             onClick={handleNext}
           >
+            {timer.status === 'idle' ? (
+              <Play aria-hidden="true" />
+            ) : (
+              <SkipForward aria-hidden="true" />
+            )}
             {timer.status === 'idle' ? 'Starten' : 'Weiter'}
           </button>
         </div>

@@ -19,6 +19,7 @@ move the directory to `completed`, and update this registry.
 ## Active
 
 - [M05 Better Party Rounds](active/m05-better-party-rounds/milestone.md)
+- [M06 Neon Nightclub Redesign](active/m06-neon-nightclub-redesign/milestone.md)
 
 ## Completed
 

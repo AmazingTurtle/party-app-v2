@@ -1,16 +1,14 @@
 'use client';
 
 import { useCallback, useRef, useState } from 'react';
-import { Outfit } from 'next/font/google';
 import { AnimatePresence, motion, useTime } from 'framer-motion';
+import { Flame, MessageCircleQuestionMark } from 'lucide-react';
 import { GameStage } from '@/_components/game-stage/game-stage';
 import { RouteTint } from '@/_components/route-tint/route-tint';
 import { getCaseInsensitiveContentKey } from '@/games/random-pool/random-pool';
 import { useSessionRandomPool } from '@/games/random-pool/use-session-random-pool';
 import { playAudio } from '@/lib/audio';
 import contentJson from './content.json';
-
-const outfit = Outfit({ subsets: ['latin'] });
 
 const promptTranslation = {
   truth: 'Wahrheit',
@@ -20,6 +18,15 @@ const promptTranslation = {
 interface Prompt {
   type: keyof typeof promptTranslation;
   text: string;
+}
+
+/** Presentation only: long prompts get a smaller type step so they fit. */
+function getPromptLength(text: string) {
+  if (text.length > 220) {
+    return 'long';
+  }
+
+  return text.length > 110 ? 'medium' : 'short';
 }
 
 export default function TruthOrDarePage() {
@@ -67,16 +74,16 @@ export default function TruthOrDarePage() {
 
   const darkColor =
     prompt?.type === 'truth'
-      ? '#354a8c'
+      ? '#1f8fff'
       : prompt?.type === 'dare'
-        ? '#71354f'
-        : '#303b69';
+        ? '#ff2f9a'
+        : '#4a5cff';
   const lightColor =
     prompt?.type === 'truth'
-      ? '#cdd8fa'
+      ? '#b5dcff'
       : prompt?.type === 'dare'
-        ? '#f1cfdd'
-        : '#dce2f5';
+        ? '#ffc0e0'
+        : '#c4ccff';
 
   return (
     <>
@@ -84,54 +91,62 @@ export default function TruthOrDarePage() {
       <GameStage gameId="truth-or-dare">
         <audio src="/sounds/whoosh.mp3" ref={whoosh1AudioRef} />
         <audio src="/sounds/whoosh2.mp3" ref={whoosh2AudioRef} />
-        <div className="w-full max-w-2xl">
-          <div className="relative h-20">
-            {prompt && (
+        <div className="tod stagger">
+          <div className="prompt-card tod-card" data-choice={prompt?.type}>
+            <div className="tod-card__label">
               <AnimatePresence>
-                <motion.div
-                  key={prompt.type}
+                {prompt && (
+                  <motion.span
+                    key={prompt.type}
+                    initial={{ translateX: '-50%', opacity: 0 }}
+                    animate={{ translateX: 0, opacity: 1 }}
+                    exit={{ translateX: '50%', opacity: 0 }}
+                    className="chip chip--solid tod-card__chip"
+                  >
+                    {promptTranslation[prompt.type]}
+                  </motion.span>
+                )}
+              </AnimatePresence>
+            </div>
+            <div className="tod-card__stack">
+              <AnimatePresence>
+                <motion.p
+                  key={prompt?.text ?? 'choice'}
                   initial={{ translateX: '-50%', opacity: 0 }}
                   animate={{ translateX: 0, opacity: 1 }}
                   exit={{ translateX: '50%', opacity: 0 }}
-                  className={`absolute inset-0 text-center text-5xl ${outfit.className}`}
-                >
-                  {promptTranslation[prompt.type]}
-                </motion.div>
-              </AnimatePresence>
-            )}
-          </div>
-          <div className="relative mb-8 min-h-50 md:min-h-40">
-            <AnimatePresence>
-              <motion.div
-                key={prompt?.text ?? 'choice'}
-                initial={{ translateX: '-50%', opacity: 0 }}
-                animate={{ translateX: 0, opacity: 1 }}
-                exit={{ translateX: '50%', opacity: 0 }}
-              >
-                <div
-                  className={`absolute inset-0 text-center text-xl ${outfit.className}`}
+                  className={
+                    prompt
+                      ? 'prompt-card__text tod-card__text'
+                      : 'tod-card__idle gradient-text'
+                  }
+                  data-length={
+                    prompt ? getPromptLength(prompt.text) : undefined
+                  }
                 >
                   {prompt?.text ?? 'Wahrheit oder Pflicht?'}
-                </div>
-              </motion.div>
-            </AnimatePresence>
+                </motion.p>
+              </AnimatePresence>
+            </div>
           </div>
-          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6">
+          <div className="tod-choices">
             <button
               type="button"
-              className="button button--truth"
+              className="button button--truth tod-choice"
               disabled={getNextTruth === undefined}
               onClick={onClickNextTruth}
             >
+              <MessageCircleQuestionMark aria-hidden="true" />
               Wahrheit
             </button>
-            <span className="text-sm opacity-60">oder</span>
+            <span className="tod-choices__or">oder</span>
             <button
               type="button"
-              className="button button--dare"
+              className="button button--dare tod-choice"
               disabled={getNextDare === undefined}
               onClick={onClickNextDare}
             >
+              <Flame aria-hidden="true" />
               Pflicht
             </button>
           </div>

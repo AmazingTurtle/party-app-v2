@@ -1,51 +1,87 @@
+/*
+ * Theme control: the floating bottom-right toggle and its popover. The floater
+ * is a glass disc with a brand-gradient ring; the popover is a glass sheet that
+ * rises in when it opens.
+ */
+
 .theme-floater {
   position: fixed;
   z-index: 50;
   right: max(1rem, env(safe-area-inset-right));
   bottom: max(1rem, env(safe-area-inset-bottom));
   display: inline-flex;
-  width: 3rem;
-  height: 3rem;
+  width: 3.25rem;
+  height: 3.25rem;
   cursor: pointer;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--border);
-  border-radius: 0.875rem;
-  background: var(--surface);
-  box-shadow: var(--shadow-md);
+  border: 1.5px solid transparent;
+  border-radius: var(--corner-pill);
+  background:
+    linear-gradient(var(--surface-raised), var(--surface-raised)) padding-box,
+    var(--brand-gradient) border-box;
+  backdrop-filter: blur(var(--glass-blur));
+  box-shadow:
+    var(--elevation-md),
+    0 0 22px -6px var(--brand-glow);
   color: var(--text);
-  transition:
-    border-color 140ms ease,
-    transform 140ms ease;
+  transition: transform var(--duration-fast) var(--curve-out);
 }
 
 .theme-floater:hover {
   transform: translateY(-2px);
-  border-color: var(--border-strong);
 }
 
 .theme-floater:active {
-  transform: translateY(0);
+  transform: scale(0.94);
 }
 
 .theme-floater svg {
   width: 1.375rem;
   height: 1.375rem;
+  transition: transform var(--duration-slow) var(--curve-spring);
+}
+
+.theme-floater:hover svg {
+  transform: rotate(-24deg);
 }
 
 .theme-popover {
   position: fixed;
   inset: auto max(1rem, env(safe-area-inset-right))
-    calc(max(1rem, env(safe-area-inset-bottom)) + 3.75rem) auto;
-  width: 12rem;
+    calc(max(1rem, env(safe-area-inset-bottom)) + 4rem) auto;
+  width: 13rem;
   margin: 0;
   padding: 0.5rem;
-  border: 1px solid var(--border);
-  border-radius: 1rem;
-  background: color-mix(in srgb, var(--surface) 94%, transparent);
-  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--corner-lg);
+  background: var(--surface-raised);
+  box-shadow:
+    var(--highlight),
+    var(--elevation-lg),
+    0 0 40px -16px var(--brand-glow);
   color: var(--text);
-  backdrop-filter: blur(16px);
+  backdrop-filter: blur(var(--glass-blur)) saturate(160%);
+  opacity: 0;
+  transform: translateY(0.5rem) scale(0.96);
+  transform-origin: bottom right;
+  transition:
+    opacity var(--duration-base) var(--curve-out),
+    transform var(--duration-base) var(--curve-out),
+    overlay var(--duration-base) allow-discrete,
+    display var(--duration-base) allow-discrete;
+}
+
+.theme-popover:popover-open {
+  opacity: 1;
+  transform: none;
+}
+
+@starting-style {
+  .theme-popover:popover-open {
+    opacity: 0;
+    transform: translateY(0.5rem) scale(0.96);
+  }
 }
 
 .theme-popover__options {
@@ -54,6 +90,7 @@
 }
 
 .theme-option {
+  position: relative;
   display: grid;
   min-height: 2.75rem;
   padding: 0.625rem 0.75rem;
@@ -61,16 +98,29 @@
   grid-template-columns: 1.125rem 1fr 1.125rem;
   align-items: center;
   gap: 0.625rem;
-  border-radius: 0.625rem;
+  border: 1px solid transparent;
+  border-radius: var(--corner-sm);
   color: var(--text-muted);
   font-size: 0.875rem;
   font-weight: 650;
   text-align: left;
+  transition:
+    background-color var(--duration-fast) var(--curve-out),
+    color var(--duration-fast) var(--curve-out);
 }
 
-.theme-option:hover,
-.theme-option--active {
+.theme-option:hover {
   background: var(--surface-muted);
+  color: var(--text);
+}
+
+.theme-option--active {
+  border-color: color-mix(in srgb, var(--brand-2) 45%, transparent);
+  background: linear-gradient(
+    120deg,
+    color-mix(in srgb, var(--brand-1) 16%, transparent),
+    color-mix(in srgb, var(--brand-3) 12%, transparent)
+  );
   color: var(--text);
 }
 
@@ -81,4 +131,8 @@
 
 .theme-option__check {
   color: var(--focus);
+}
+
+.theme-option:focus-visible {
+  outline-offset: -2px;
 }

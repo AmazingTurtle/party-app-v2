@@ -3,7 +3,7 @@
 import { type ReactNode } from 'react';
 import { useLinkStatus } from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowUpRight, LoaderCircle } from 'lucide-react';
+import { ArrowRight, LoaderCircle } from 'lucide-react';
 
 export interface GameLinkContentProps {
   description: string;
@@ -30,20 +30,25 @@ export function GameLinkContent({
       >
         {pending ? (
           <div className="game-link__pending" role="status">
-            <LoaderCircle aria-hidden="true" className="size-6 animate-spin" />
+            <span className="game-link__spinner" aria-hidden="true">
+              <LoaderCircle className="size-6 animate-spin" />
+            </span>
             Das Spiel wird gestartet...
           </div>
         ) : (
           <>
-            <div className="game-link__topline">
-              <span className="game-link__icon">{icon}</span>
-              <ArrowUpRight aria-hidden="true" className="game-link__arrow" />
+            <span className="game-link__icon">{icon}</span>
+            <div className="game-link__body">
+              <h2 className="game-link__title">{title}</h2>
+              <p className="game-link__description">{description}</p>
             </div>
-            <div>
-              <h2>{title}</h2>
-              <p>{description}</p>
-            </div>
-            <span className="game-link__action">Spielen</span>
+            <span className="game-link__action">
+              Spielen
+              <ArrowRight aria-hidden="true" className="game-link__arrow" />
+            </span>
+            <span className="game-link__watermark" aria-hidden="true">
+              {icon}
+            </span>
           </>
         )}
       </motion.div>

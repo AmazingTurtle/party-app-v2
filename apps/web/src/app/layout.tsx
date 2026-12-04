@@ -1,17 +1,39 @@
+// sort-imports-ignore
+// Stylesheet import order is the cascade order: tokens, shell, primitives,
+// surfaces, game identity, shared stage, launcher, content pages, per-game
+// styles, theme control, then Tailwind. Alphabetical sorting would break it.
 import type { ReactNode } from 'react';
 import type { Metadata, Viewport } from 'next';
-import { Inter } from 'next/font/google';
+import { Inter, Unbounded } from 'next/font/google';
 import { AppProviders } from '@/_components/app-providers';
 import { SiteFooter } from '@/_components/shell/site-footer';
 import { SiteHeader } from '@/_components/shell/site-header';
-import '@/styles/content.css';
 import '@/styles/foundation.css';
+import '@/styles/shell.css';
+import '@/styles/primitives.css';
+import '@/styles/surfaces.css';
+import '@/styles/game-identity.css';
 import '@/styles/game-stage.css';
-import '@/styles/launcher.css';
+import '@/styles/launcher/launcher.css';
+import '@/styles/launcher/game-link.css';
+import '@/styles/content.css';
+import '@/styles/games/bus-driver.css';
+import '@/styles/games/five-seconds.css';
+import '@/styles/games/kings-cup.css';
+import '@/styles/games/kings-cup-rule.css';
+import '@/styles/games/never-have-i-ever.css';
+import '@/styles/games/never-have-i-ever-mix.css';
+import '@/styles/games/truth-or-dare.css';
+import '@/styles/games/wer-wuerde-eher.css';
 import '@/styles/theme-control.css';
 import './globals.css';
 
-const inter = Inter({ subsets: ['latin'] });
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
+const unbounded = Unbounded({
+  subsets: ['latin'],
+  variable: '--font-unbounded',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://new.thepartyapp.xyz'),
@@ -57,15 +79,17 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f5f7fa' },
-    { media: '(prefers-color-scheme: dark)', color: '#0b1118' },
+    { media: '(prefers-color-scheme: light)', color: '#f7f2ff' },
+    { media: '(prefers-color-scheme: dark)', color: '#0b0614' },
   ],
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="de" suppressHydrationWarning>
-      <body className={`${inter.className} relative`}>
+      <body
+        className={`${inter.className} ${inter.variable} ${unbounded.variable} relative`}
+      >
         <AppProviders>
           <div className="site-shell">
             <SiteHeader />

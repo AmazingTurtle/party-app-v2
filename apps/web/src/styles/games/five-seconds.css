@@ -1,0 +1,238 @@
+/*
+ * 5 Sekunden Regel: game-specific styles. Owned by the five-seconds route.
+ *
+ *   .five-seconds[data-status=idle|transitioning|running|expired]
+ *     .five-seconds__dial          glass disc, size container for the prompt
+ *       .radial-progress           neon countdown ring; reads --progress-percent
+ *       .five-seconds__window      round clip for the sliding prompt
+ *         .five-seconds__prompt    (--idle for the start hint)
+ *     .five-seconds__start         hero action
+ *
+ * The ring is a conic gradient masked to a tube and notched into five
+ * one-second segments. Its glow and the inner wash grow with
+ * --progress-percent, so urgency builds from the existing countdown value
+ * alone. --progress-percent is set by framer-motion on .radial-progress only.
+ */
+
+.five-seconds {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(1.25rem, 3.5dvh, 2rem);
+}
+
+.five-seconds__dial {
+  --dial-size: min(78vw, 42dvh, 22rem);
+
+  position: relative;
+  width: var(--dial-size);
+  height: var(--dial-size);
+  flex: none;
+  border-radius: 50%;
+  background:
+    radial-gradient(
+      circle at 50% 30%,
+      color-mix(in srgb, var(--game-accent) 12%, transparent),
+      transparent 70%
+    ),
+    var(--surface);
+  backdrop-filter: blur(var(--glass-blur)) saturate(150%);
+  box-shadow: var(--highlight), var(--elevation-lg);
+  container-type: size;
+  text-align: center;
+}
+
+.radial-progress {
+  --ring-width: max(0.625rem, 4.2cqi);
+  --ring-progress: var(--progress-percent, 0%);
+  --ring-glow: color-mix(
+    in srgb,
+    var(--game-glow) calc(30% + var(--ring-progress) * 0.7),
+    transparent
+  );
+
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow:
+    0 0 calc(var(--ring-width) * 2.4) var(--ring-glow),
+    inset 0 0 calc(var(--ring-width) * 2) var(--ring-glow);
+  pointer-events: none;
+}
+
+/* The tube: filled arc (accent into accent-2), hot head, dim track, notches. */
+.radial-progress::before {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background:
+    conic-gradient(
+      transparent max(0%, calc(var(--ring-progress) - 4%)),
+      var(--ring-head) var(--ring-progress),
+      transparent 0
+    ),
+    conic-gradient(
+      var(--game-accent) 0%,
+      var(--game-accent-2) var(--ring-progress),
+      color-mix(in srgb, var(--game-accent) 18%, transparent) 0
+    );
+  content: '';
+  mask:
+    radial-gradient(
+      farthest-side,
+      transparent calc(100% - var(--ring-width) - 0.5px),
+      #000 calc(100% - var(--ring-width))
+    ),
+    repeating-conic-gradient(from 1deg, #000 0deg 70deg, transparent 0deg 72deg);
+  mask-composite: intersect;
+}
+
+/* Inner wash that heats up toward the end of the countdown. */
+.radial-progress::after {
+  position: absolute;
+  inset: var(--ring-width);
+  border-radius: inherit;
+  background: radial-gradient(
+    circle,
+    transparent 35%,
+    color-mix(
+        in srgb,
+        var(--game-accent) calc(var(--ring-progress) * 0.16),
+        transparent
+      )
+      100%
+  );
+  content: '';
+}
+
+.radial-progress {
+  --ring-head: color-mix(in srgb, #ffffff 35%, var(--game-accent-2));
+}
+
+.dark .radial-progress {
+  --ring-head: color-mix(in srgb, #ffffff 70%, var(--game-accent-2));
+}
+
+.five-seconds__window {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.five-seconds__prompt {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  padding: 15%;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  font-size: clamp(1rem, 7cqi, 1.625rem);
+  font-weight: 750;
+  hyphens: auto;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+
+.five-seconds__prompt--idle {
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: clamp(0.9375rem, 5.6cqi, 1.25rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.five-seconds__start {
+  min-width: min(100%, 13rem);
+}
+
+.five-seconds__start svg {
+  width: 1.375rem;
+  height: 1.375rem;
+}
+
+/* Idle: the start button breathes to invite the first tap. */
+.five-seconds[data-status='idle'] .five-seconds__start:not(:disabled)::after {
+  animation: five-seconds-beckon 1.8s var(--curve-in-out) infinite alternate;
+}
+
+/* Running: the ring ticks along with the clock sound. */
+.five-seconds[data-status='running'] .radial-progress {
+  animation: five-seconds-tick 1s var(--curve-out) infinite;
+}
+
+/* Expired: full ring flashes a few times. */
+.five-seconds[data-status='expired'] .radial-progress {
+  animation: five-seconds-alarm 0.45s var(--curve-in-out) 4 alternate;
+}
+
+.five-seconds[data-status='expired'] .five-seconds__dial {
+  box-shadow:
+    var(--highlight),
+    var(--elevation-lg),
+    0 0 90px -10px var(--game-glow);
+}
+
+@keyframes five-seconds-beckon {
+  from {
+    opacity: 0.2;
+  }
+
+  to {
+    opacity: 0.9;
+  }
+}
+
+@keyframes five-seconds-tick {
+  0% {
+    transform: scale(1.012);
+  }
+
+  30%,
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes five-seconds-alarm {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  to {
+    opacity: 0.55;
+    transform: scale(1.03);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .five-seconds[data-status] .five-seconds__start::after,
+  .five-seconds[data-status] .radial-progress {
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .five-seconds__dial {
+    border: 1px solid CanvasText;
+  }
+
+  .radial-progress {
+    box-shadow: none;
+  }
+
+  .radial-progress::before {
+    background: conic-gradient(Highlight var(--ring-progress), GrayText 0);
+    forced-color-adjust: none;
+  }
+
+  .radial-progress::after {
+    display: none;
+  }
+}

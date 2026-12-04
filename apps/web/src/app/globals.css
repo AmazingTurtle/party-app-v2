@@ -1,3 +1,28 @@
 @import 'tailwindcss';
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Tailwind aliases for the Neon Nightclub tokens defined in
+ * src/styles/foundation.css and src/styles/game-identity.css. `inline` makes
+ * utilities reference the live CSS variables, so `text-accent` follows the
+ * nearest [data-game] and the active theme. No theme variables are emitted.
+ * --font-display repeats the foundation stack because a self-referencing
+ * `var(--font-display)` value would make Tailwind emit a cyclic variable.
+ */
+@theme inline {
+  --font-display:
+    var(--font-unbounded), 'Arial Black', ui-sans-serif, system-ui, sans-serif;
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-solid: var(--surface-solid);
+  --color-surface-muted: var(--surface-muted);
+  --color-fg: var(--text);
+  --color-fg-muted: var(--text-muted);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-focus: var(--focus);
+  --color-accent: var(--game-accent);
+  --color-accent-2: var(--game-accent-2);
+  --color-on-accent: var(--game-on-accent);
+}

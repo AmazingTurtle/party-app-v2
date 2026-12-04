@@ -29,11 +29,21 @@ The shared app shell offers System, light, and dark themes. System is the
 default and follows browser or operating-system color changes. An explicit
 choice persists in local browser storage.
 
-The shell uses a neutral canvas and surface hierarchy in both themes. Each game
-has one accent identity used by its launcher icon, controls, progress, borders,
-and a restrained route tint. The launcher presents the six available games in
-a deliberate responsive grid. Shared navigation, legal links, and appearance
-controls remain available on every route without covering game controls.
+The visual identity is "Neon Nightclub". Dark is the signature theme: a deep
+violet night canvas with slowly drifting ambient light, glass surfaces, a
+magenta-violet-cyan brand gradient, and neon glows. Light is a "daylight pop"
+variant of the same system with pastel ambience and colored soft shadows.
+Headings use a bold display font; body text uses Inter.
+
+Each game has one neon identity (an accent, a gradient partner, a glow, and a
+readable on-accent text color). It colors the launcher card, the stage aura,
+controls, progress, borders, and the route tint. Text meets WCAG AA contrast in
+both themes, and glow or color never carries meaning alone. Ambient and
+entrance motion is decorative and stops under reduced-motion preferences.
+
+The launcher presents the six available games in a responsive grid. Shared
+navigation, legal links, and appearance controls remain available on every
+route without covering game controls.
 
 ## Content Ownership
 

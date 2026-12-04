@@ -26,11 +26,12 @@ export default async function MissingGamePage({
 
   return (
     <>
-      <RouteTint darkColor="#304354" lightColor="#d8e3ec" />
-      <div className="status-panel">
+      <RouteTint darkColor="#5a6b8c" lightColor="#d6dcf0" />
+      <div className="status-panel stagger">
         <span className="status-panel__icon">
           <Construction aria-hidden="true" />
         </span>
+        <span className="status-panel__tube" aria-hidden="true" />
         <h1>Spiel nicht verfügbar</h1>
         <p>Das Spiel {gameName} gibt es leider noch nicht.</p>
       </div>

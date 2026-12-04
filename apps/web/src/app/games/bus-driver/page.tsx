@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useRef, useState } from 'react';
+import { RotateCcw } from 'lucide-react';
 import { CardTemplate1 } from '@/_components/bus-driver/card-template-1';
 import { CardTemplate2 } from '@/_components/bus-driver/card-template-2';
 import { CardTemplate3 } from '@/_components/bus-driver/card-template-3';
@@ -55,16 +56,18 @@ export default function BusDriverPage() {
     playAudio(flipCardAudioRef.current, 0.3);
   }, [getNextCard]);
 
+  const nextIndex = game.phase === 'round' ? game.revealedCount : 0;
+
   return (
     <>
-      <RouteTint darkColor="#66532a" lightColor="#f5e6b7" />
+      <RouteTint darkColor="#d9700f" lightColor="#ffd8a8" />
       <GameStage gameId="bus-driver">
         <audio src="/sounds/flip-card.mp3" ref={flipCardAudioRef} />
-        <div className="w-full max-w-4xl">
+        <div className="bus-game">
           <button
             type="button"
             aria-label="Nächste Karte aufdecken"
-            className="grid w-full cursor-pointer grid-cols-4 gap-2 rounded-xl sm:gap-3"
+            className="bus-table"
             disabled={getNextCard === undefined}
             onClick={handleAdvance}
           >
@@ -73,21 +76,21 @@ export default function BusDriverPage() {
                 key={index}
                 card={game.phase === 'round' ? game.cards[index] : undefined}
                 isFlipped={game.phase === 'round' && index < game.revealedCount}
+                isNext={index === nextIndex}
               >
                 {cardTemplates[index]}
               </FlippableCard>
             ))}
           </button>
-          <div className="mt-10 flex justify-center sm:mt-12">
-            <button
-              type="button"
-              className="button button--secondary"
-              disabled={getNextCard === undefined}
-              onClick={handleStartGame}
-            >
-              Neu starten
-            </button>
-          </div>
+          <button
+            type="button"
+            className="button button--secondary"
+            disabled={getNextCard === undefined}
+            onClick={handleStartGame}
+          >
+            <RotateCcw aria-hidden="true" />
+            Neu starten
+          </button>
         </div>
       </GameStage>
     </>

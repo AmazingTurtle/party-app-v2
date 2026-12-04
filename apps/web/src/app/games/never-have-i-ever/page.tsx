@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Outfit } from 'next/font/google';
+import { ArrowRight } from 'lucide-react';
 import { GameStage } from '@/_components/game-stage/game-stage';
 import { RouteTint } from '@/_components/route-tint/route-tint';
 import type { RandomPoolState } from '@/games/random-pool/random-pool';
@@ -15,9 +15,7 @@ import {
   type MixWeights,
 } from './categorized-pool';
 import contentJson from './content.json';
-import { MixControls } from './mix-controls';
-
-const outfit = Outfit({ subsets: ['latin'] });
+import { categoryIcons, MixControls } from './mix-controls';
 
 export default function NeverHaveIEverPage() {
   const historyRef =
@@ -59,36 +57,39 @@ export default function NeverHaveIEverPage() {
     }
   }
 
+  const CategoryIcon = prompt ? categoryIcons[prompt.category] : undefined;
+
   return (
     <>
-      <RouteTint darkColor="#194b4d" lightColor="#bcebea" />
+      <RouteTint darkColor="#0c9a7e" lightColor="#9ff0dc" />
       <GameStage gameId="never-have-i-ever">
         <audio src="/sounds/pop.mp3" ref={popAudioRef} />
-        <div className="w-full max-w-2xl space-y-4 p-3 sm:p-5">
+        <div className="nhie stagger">
           <div
-            className="flex min-h-44 flex-col items-center justify-center gap-3 text-center"
+            className="prompt-card nhie-card"
+            data-category={prompt?.category}
             role="status"
             aria-atomic="true"
           >
             {prompt && (
-              <span className="rounded-full border border-(--border) px-3 py-1 text-xs font-medium">
+              <span className="chip nhie-chip" data-category={prompt.category}>
+                {CategoryIcon && <CategoryIcon aria-hidden="true" />}
                 {categoryLabels[prompt.category]}
               </span>
             )}
-            <p
-              className={`${outfit.className} text-2xl wrap-break-word sm:text-3xl`}
-            >
+            <p key={prompt?.id} className="prompt-card__text nhie-card__text">
               {prompt?.question ?? 'Inhalte werden geladen …'}
             </p>
           </div>
-          <div className="flex justify-center">
+          <div className="nhie__actions">
             <button
               type="button"
-              className="button"
+              className="button button--lg nhie__next"
               disabled={prompt === undefined}
               onClick={handleNext}
             >
               Weiter
+              <ArrowRight aria-hidden="true" />
             </button>
           </div>
           <MixControls mix={mix} onApply={handleApplyMix} />

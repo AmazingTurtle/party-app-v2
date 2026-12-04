@@ -1,6 +1,6 @@
 import { type ReactNode } from 'react';
 import Image from 'next/image';
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, motion, type Transition } from 'framer-motion';
 import {
   getCardAssetUrl,
   getCardLabel,
@@ -11,62 +11,59 @@ export interface FlippableCardProps {
   card: CardId | undefined;
   children: ReactNode;
   isFlipped: boolean;
+  /** Marks the card the next tap reveals, for a highlight. Presentation only. */
+  isNext?: boolean;
 }
+
+// Both sides turn together; backface-visibility hides each past 90 degrees.
+const flipTransition: Transition = {
+  duration: 0.6,
+  ease: [0.22, 1, 0.36, 1],
+};
+
 export function FlippableCard({
   card,
   children,
   isFlipped,
+  isNext = false,
 }: FlippableCardProps) {
-  const cardClassNames =
-    'absolute inset-0 overflow-hidden rounded-xl bg-white p-1 text-black shadow-xl lg:p-2';
-
   return (
-    <div className="relative">
-      {/* just a placeholder to maintain the aspect ratio */}
-      <svg
-        width="100%"
-        height="100%"
-        viewBox="0 0 225 314"
-        className="opacity-0"
-      >
-        <use href={`#${card}`} />
-      </svg>
-
+    <span className="bus-card" data-next={isNext ? 'true' : undefined}>
       <AnimatePresence initial={false}>
         {!isFlipped && (
-          <motion.div
+          <motion.span
             key="placeholder"
-            className={cardClassNames}
-            initial={{ rotateY: '180deg' }}
-            animate={{ rotateY: '0deg' }}
-            exit={{ rotateY: '180deg' }}
+            className="bus-card__side bus-card__back"
+            initial={{ rotateY: -180 }}
+            animate={{ rotateY: 0 }}
+            exit={{ rotateY: -180 }}
+            transition={flipTransition}
           >
-            <div className="flex h-full w-full items-center justify-center rounded-lg bg-[#3b340d]/20">
-              {children}
-            </div>
-          </motion.div>
+            <span className="bus-card__prompt">{children}</span>
+          </motion.span>
         )}
         {isFlipped && (
-          <motion.div
+          <motion.span
             key={card ?? 'empty-card'}
-            className={cardClassNames}
-            initial={{ rotateY: '180deg' }}
-            animate={{ rotateY: '0deg' }}
-            exit={{ rotateY: '180deg' }}
+            className="bus-card__side bus-card__face"
+            initial={{ rotateY: 180 }}
+            animate={{ rotateY: 0 }}
+            exit={{ rotateY: 180 }}
+            transition={flipTransition}
           >
             {card === undefined ? null : (
-              <div className="relative h-full w-full overflow-hidden rounded-lg">
+              <span className="bus-card__art">
                 <Image
                   src={getCardAssetUrl(card)}
                   alt={getCardLabel(card)}
                   fill
-                  sizes="(max-width: 1024px) 25vw, 12rem"
+                  sizes="(max-width: 640px) 45vw, (max-width: 1024px) 25vw, 12rem"
                 />
-              </div>
+              </span>
             )}
-          </motion.div>
+          </motion.span>
         )}
       </AnimatePresence>
-    </div>
+    </span>
   );
 }

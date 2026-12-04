@@ -26,7 +26,7 @@ export function RouteTint({ darkColor, lightColor }: RouteTintProps) {
     }
 
     const controls = animate(currentColor || targetColor, targetColor, {
-      duration: 0.25,
+      duration: 0.6,
       ease: 'easeInOut',
       onUpdate(value) {
         root.style.setProperty('--route-tint', value);

@@ -1,31 +1,135 @@
+/*
+ * Foundation: Neon Nightclub design tokens, base element rules, the ambient
+ * background, and the global reduced-motion clamp. Shell chrome lives in
+ * shell.css, reusable primitives in primitives.css, game hues in
+ * game-identity.css.
+ *
+ * Token contract (stable names other style files rely on):
+ *   --canvas, --canvas-deep            page background colors
+ *   --surface                          translucent glass surface (use with backdrop blur)
+ *   --surface-solid                    opaque surface for text-heavy or nested areas
+ *   --surface-muted, --surface-raised  quieter and stronger glass layers
+ *   --text, --text-muted               body copy (AA on every surface token)
+ *   --border, --border-strong          hairlines; strong is for control boundaries
+ *   --focus                            focus-visible outline color
+ *   --link                             inline link color
+ *   --route-tint                       written by <RouteTint>; colors the ambience
+ *   --brand-1..3, --brand-gradient     magenta -> violet -> cyan brand
+ *   --brand-glow                       brand glow color
+ *   --game-*                           default identity; [data-game] overrides it
+ *   --corner-*, --elevation-*, --highlight, --glass-blur
+ *   --curve-*, --duration-*            motion
+ *   --font-display, --font-body        typography
+ *
+ * Radius, shadow and easing tokens deliberately avoid Tailwind's --radius-*,
+ * --shadow-* and --ease-* theme namespaces: these unlayered :root values would
+ * otherwise override Tailwind's layered theme and silently resize every
+ * rounded-*, shadow-* and ease-* utility.
+ */
+
 :root {
-  --canvas: #f5f7fa;
-  --surface: #ffffff;
-  --surface-muted: #eef2f6;
-  --text: #111827;
-  --text-muted: #596579;
-  --border: #d9e0e8;
-  --border-strong: #b8c2cf;
-  --focus: #0f766e;
-  --route-tint: #c9eef1;
-  --shadow-sm: 0 1px 2px rgb(15 23 42 / 0.06);
-  --shadow-md: 0 12px 32px rgb(15 23 42 / 0.08);
   color-scheme: light;
+
+  --corner-xs: 0.5rem;
+  --corner-sm: 0.75rem;
+  --corner-md: 1rem;
+  --corner-lg: 1.5rem;
+  --corner-xl: 2rem;
+  --corner-pill: 999px;
+
+  --curve-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --curve-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --curve-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 480ms;
+  --duration-ambient: 38s;
+
+  --glass-blur: 18px;
+
+  --canvas: #f7f2ff;
+  --canvas-deep: #ebe1ff;
+  --surface: rgb(255 255 255 / 0.72);
+  --surface-solid: #ffffff;
+  --surface-muted: rgb(239 231 255 / 0.78);
+  --surface-raised: rgb(255 255 255 / 0.9);
+  --text: #1a1030;
+  --text-muted: #5b4f78;
+  --border: rgb(76 45 140 / 0.14);
+  --border-strong: rgb(76 45 140 / 0.34);
+  --focus: #7e22ce;
+  --link: #8a1fc4;
+  --route-tint: #e6b8ff;
+
+  --brand-1: #c0128f;
+  --brand-2: #6b3cf0;
+  --brand-3: #08728f;
+  --brand-gradient: linear-gradient(
+    115deg,
+    var(--brand-1) 0%,
+    var(--brand-2) 52%,
+    var(--brand-3) 100%
+  );
+  --brand-glow: rgb(192 18 143 / 0.24);
+
+  --game-accent: var(--brand-2);
+  --game-accent-2: var(--brand-1);
+  --game-glow: rgb(107 60 240 / 0.3);
+  --game-on-accent: #ffffff;
+  --game-control: var(--brand-2);
+
+  --ambient-1: #ff9fe8;
+  --ambient-2: #b9a0ff;
+  --ambient-3: #8fe6ff;
+  --ambient-opacity: 0.62;
+  --grain-opacity: 0.09;
+
+  --elevation-sm:
+    0 1px 2px rgb(60 30 120 / 0.08), 0 2px 8px rgb(60 30 120 / 0.06);
+  --elevation-md:
+    0 2px 6px rgb(76 40 160 / 0.08), 0 16px 40px -10px rgb(76 40 160 / 0.24);
+  --elevation-lg:
+    0 4px 12px rgb(76 40 160 / 0.08), 0 32px 80px -24px rgb(76 40 160 / 0.4);
+  --highlight: inset 0 1px 0 rgb(255 255 255 / 0.85);
 }
 
 :root.dark {
-  --canvas: #0b1118;
-  --surface: #121a24;
-  --surface-muted: #1a2430;
-  --text: #f5f7fa;
-  --text-muted: #a9b4c2;
-  --border: #2a3645;
-  --border-strong: #445368;
-  --focus: #5eead4;
-  --route-tint: #14353a;
-  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.24);
-  --shadow-md: 0 16px 40px rgb(0 0 0 / 0.28);
   color-scheme: dark;
+
+  --canvas: #0b0614;
+  --canvas-deep: #05020b;
+  --surface: rgb(26 16 46 / 0.66);
+  --surface-solid: #170e2a;
+  --surface-muted: rgb(46 30 78 / 0.55);
+  --surface-raised: rgb(38 24 66 / 0.82);
+  --text: #f7f2ff;
+  --text-muted: #b9add6;
+  --border: rgb(200 170 255 / 0.14);
+  --border-strong: rgb(214 190 255 / 0.32);
+  --focus: #5ef0ff;
+  --link: #8ff4ff;
+  --route-tint: #7c4dff;
+
+  --brand-1: #ff2bd6;
+  --brand-2: #9b6bff;
+  --brand-3: #22e4ff;
+  --brand-glow: rgb(255 43 214 / 0.5);
+
+  --game-on-accent: #12041a;
+  --game-glow: rgb(155 107 255 / 0.5);
+
+  --ambient-1: #ff2bd6;
+  --ambient-2: #6d28ff;
+  --ambient-3: #00c2e8;
+  --ambient-opacity: 0.46;
+  --grain-opacity: 0.13;
+
+  --elevation-sm: 0 1px 2px rgb(0 0 0 / 0.45), 0 2px 10px rgb(0 0 0 / 0.25);
+  --elevation-md:
+    0 2px 8px rgb(0 0 0 / 0.35), 0 20px 50px -12px rgb(0 0 0 / 0.65);
+  --elevation-lg:
+    0 4px 14px rgb(0 0 0 / 0.4), 0 40px 90px -24px rgb(0 0 0 / 0.75);
+  --highlight: inset 0 1px 0 rgb(255 255 255 / 0.08);
 }
 
 html {
@@ -33,16 +137,128 @@ html {
   background: var(--canvas);
 }
 
+/*
+ * body is positioned (Tailwind `relative`) without a z-index, so its vignette
+ * background paints above the z-index -1 ambient layers and below content.
+ */
+/*
+ * next/font exposes --font-inter and --font-unbounded on <body>, so the font
+ * tokens resolve here. <html> classes belong to the theme provider alone.
+ */
 body {
+  --font-display:
+    var(--font-unbounded), 'Arial Black', ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
   min-height: 100dvh;
   color: var(--text);
+  background: radial-gradient(
+    ellipse 120% 95% at 50% 35%,
+    transparent 50%,
+    color-mix(in srgb, var(--canvas-deep) 72%, transparent) 100%
+  );
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--brand-1) 34%, transparent);
+  color: var(--text);
+}
+
+/*
+ * Ambient nightclub light. Three fixed, non-interactive layers sit behind all
+ * content (z-index -1 in the root stacking context): two drifting blob fields
+ * made of soft radial gradients (no blur filter, so the compositor only moves
+ * pre-rasterized layers) and a static grain layer on top of them. The vignette is the body background.
+ */
+html::before,
+body::before,
+body::after {
+  position: fixed;
+  z-index: -1;
+  pointer-events: none;
+  content: '';
+}
+
+html::before,
+body::before {
+  inset: -18vmax;
+  opacity: var(--ambient-opacity);
+  will-change: transform;
+}
+
+html::before {
   background:
     radial-gradient(
-      circle at 50% 0,
-      color-mix(in srgb, var(--route-tint) 7%, transparent) 0,
-      transparent min(64vw, 52rem)
+      circle 46vmax at 50% 18%,
+      color-mix(in oklab, var(--route-tint) 80%, transparent) 0%,
+      color-mix(in oklab, var(--route-tint) 34%, transparent) 42%,
+      transparent 72%
     ),
-    var(--canvas);
+    radial-gradient(
+      circle 34vmax at 84% 82%,
+      color-mix(in oklab, var(--ambient-1) 80%, transparent) 0%,
+      transparent 70%
+    );
+  animation: ambient-drift-a var(--duration-ambient) var(--curve-in-out)
+    infinite alternate;
+}
+
+body::before {
+  background:
+    radial-gradient(
+      circle 30vmax at 16% 74%,
+      color-mix(in oklab, var(--ambient-3) 70%, transparent) 0%,
+      transparent 70%
+    ),
+    radial-gradient(
+      circle 32vmax at 86% 22%,
+      color-mix(in oklab, var(--ambient-2) 80%, transparent) 0%,
+      transparent 70%
+    ),
+    radial-gradient(
+      circle 24vmax at 64% 66%,
+      color-mix(in oklab, var(--route-tint) 55%, transparent) 0%,
+      transparent 70%
+    );
+  animation: ambient-drift-b calc(var(--duration-ambient) * 1.3)
+    var(--curve-in-out) infinite alternate;
+}
+
+body::after {
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")
+    0 0 / 180px 180px repeat;
+  opacity: var(--grain-opacity);
+}
+
+@keyframes ambient-drift-a {
+  0% {
+    transform: translate3d(-4%, -3%, 0) rotate(0deg) scale(1);
+  }
+
+  50% {
+    transform: translate3d(3%, 2%, 0) rotate(8deg) scale(1.08);
+  }
+
+  100% {
+    transform: translate3d(5%, -2%, 0) rotate(-6deg) scale(1.02);
+  }
+}
+
+@keyframes ambient-drift-b {
+  0% {
+    transform: translate3d(4%, 3%, 0) rotate(0deg) scale(1.05);
+  }
+
+  50% {
+    transform: translate3d(-3%, -4%, 0) rotate(-10deg) scale(0.96);
+  }
+
+  100% {
+    transform: translate3d(-5%, 2%, 0) rotate(6deg) scale(1.06);
+  }
 }
 
 button,
@@ -50,116 +266,9 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
-:where(a, button):focus-visible {
+:where(a, button, summary, input, select, textarea, [tabindex]):focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 3px;
-}
-
-.site-shell {
-  display: grid;
-  min-height: 100dvh;
-  max-height: 100dvh;
-  grid-template-rows: auto minmax(0, 1fr) auto;
-}
-
-.site-header {
-  border-bottom: 1px solid var(--border);
-  background: color-mix(in srgb, var(--canvas) 88%, transparent);
-  backdrop-filter: blur(16px);
-}
-
-.site-header__inner,
-.site-footer__inner {
-  display: flex;
-  width: min(100% - 2rem, 70rem);
-  margin-inline: auto;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.site-header__inner {
-  min-height: 4.5rem;
-}
-
-.brand-link {
-  display: inline-flex;
-  min-height: 2.75rem;
-  align-items: center;
-  border-radius: 0.5rem;
-}
-
-.brand-logo {
-  width: min(15rem, 62vw);
-  height: auto;
-  filter: invert(1);
-}
-
-.dark .brand-logo {
-  filter: none;
-}
-
-.site-footer {
-  border-top: 1px solid var(--border);
-  color: var(--text-muted);
-  font-size: 0.75rem;
-}
-
-.site-footer__inner {
-  min-height: 3.75rem;
-  padding-right: 4.5rem;
-}
-
-.legal-links {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-a.link,
-.legal-container a {
-  color: color-mix(in srgb, var(--focus) 88%, var(--text));
-  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
-  text-underline-offset: 0.2em;
-}
-
-a.link {
-  border-radius: 0.375rem;
-  padding: 0.5rem;
-}
-
-a.link:hover,
-.legal-container a:hover {
-  text-decoration: underline;
-}
-
-.index-main,
-.games-main {
-  min-width: 0;
-  width: 100%;
-  overflow-y: auto;
-}
-
-@media (min-width: 64rem) {
-  .site-header__inner,
-  .site-footer__inner {
-    width: min(100% - 4rem, 70rem);
-  }
-}
-
-@media (max-width: 35rem) {
-  .site-footer__inner {
-    align-items: flex-start;
-    flex-direction: column;
-    justify-content: center;
-  }
-
-  .site-footer__inner > span {
-    display: none;
-  }
-
-  .legal-links {
-    flex-wrap: wrap;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -170,5 +279,18 @@ a.link:hover,
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+  }
+
+  html::before,
+  body::before {
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  html::before,
+  body::before,
+  body::after {
+    display: none;
   }
 }

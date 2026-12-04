@@ -12,6 +12,7 @@ export function GameLink({ gameId }: GameLinkProps) {
 
   return (
     <Link href={definition.href} className="game-link" data-game={gameId}>
+      <span className="game-link__spotlight" aria-hidden="true" />
       <GameLinkContent
         title={definition.title}
         description={definition.description}

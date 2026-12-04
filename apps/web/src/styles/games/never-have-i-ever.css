@@ -1,0 +1,151 @@
+/*
+ * Ich hab noch nie: neon prompt card and hero "Weiter" action. The mix panel
+ * (details.nhie-mix) lives in never-have-i-ever-mix.css.
+ * Markup: .nhie > .prompt-card.nhie-card[role=status] (.chip.nhie-chip,
+ * .prompt-card__text.nhie-card__text), .nhie__actions, details.nhie-mix.
+ *
+ * Category tint: any element inside .nhie with data-category (lame, sixteen,
+ * naughty) re-points the identity tokens to its category hue, so the shared
+ * .chip/.button primitives recolor themselves. The card itself only borrows
+ * the category hue for its second edge stop and glow. Labels and icons always
+ * name the category, so the hue never carries meaning alone. All category
+ * pairs were contrast-checked: on-accent >= 5.7:1 on both stops, accent as
+ * text >= 4.7:1 on surface and canvas in both themes.
+ */
+
+.nhie [data-category='lame'] {
+  --nhie-cat: #05705c;
+  --nhie-cat-2: #0b6f8c;
+  --nhie-cat-glow: rgb(5 112 92 / 0.3);
+  --nhie-cat-on: #ffffff;
+}
+
+.nhie [data-category='sixteen'] {
+  --nhie-cat: #9a4a00;
+  --nhie-cat-2: #b4361a;
+  --nhie-cat-glow: rgb(180 80 0 / 0.3);
+  --nhie-cat-on: #ffffff;
+}
+
+.nhie [data-category='naughty'] {
+  --nhie-cat: #c0126f;
+  --nhie-cat-2: #8e24c9;
+  --nhie-cat-glow: rgb(192 18 111 / 0.3);
+  --nhie-cat-on: #ffffff;
+}
+
+.dark .nhie [data-category='lame'] {
+  --nhie-cat: #34f5c5;
+  --nhie-cat-2: #14c8e0;
+  --nhie-cat-glow: rgb(52 245 197 / 0.45);
+  --nhie-cat-on: #04140f;
+}
+
+.dark .nhie [data-category='sixteen'] {
+  --nhie-cat: #ffb83d;
+  --nhie-cat-2: #ff7a3d;
+  --nhie-cat-glow: rgb(255 160 50 / 0.5);
+  --nhie-cat-on: #1c0d00;
+}
+
+.dark .nhie [data-category='naughty'] {
+  --nhie-cat: #ff4fa8;
+  --nhie-cat-2: #c77dff;
+  --nhie-cat-glow: rgb(255 79 168 / 0.55);
+  --nhie-cat-on: #1f0512;
+}
+
+.nhie [data-category]:not(.nhie-card) {
+  --game-accent: var(--nhie-cat);
+  --game-accent-2: var(--nhie-cat-2);
+  --game-glow: var(--nhie-cat-glow);
+  --game-on-accent: var(--nhie-cat-on);
+  --game-control: var(--nhie-cat);
+}
+
+.nhie-card:is([data-category='sixteen'], [data-category='naughty']) {
+  --game-accent-2: var(--nhie-cat);
+  --game-glow: var(--nhie-cat-glow);
+}
+
+.nhie {
+  display: flex;
+  width: 100%;
+  max-width: 42rem;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Prompt card */
+
+.nhie-card {
+  min-height: clamp(13rem, 40vh, 20rem);
+  transition: box-shadow var(--duration-slow) var(--curve-out);
+}
+
+.nhie-card__text {
+  font-size: clamp(1.5rem, 6.4vw, 2.5rem);
+  animation: nhie-prompt-in var(--duration-slow) var(--curve-spring) both;
+}
+
+.nhie-chip {
+  min-height: 2.25rem;
+  padding-inline: 1rem;
+  box-shadow:
+    var(--highlight),
+    0 0 18px -6px var(--game-glow);
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.nhie-chip svg {
+  color: var(--game-accent);
+  filter: drop-shadow(0 0 4px var(--game-glow));
+}
+
+/* Hero action */
+
+.nhie__actions {
+  display: flex;
+  justify-content: center;
+}
+
+.nhie__next {
+  width: 100%;
+  max-width: 22rem;
+}
+
+.nhie__next svg {
+  transition: transform var(--duration-base) var(--curve-spring);
+}
+
+.nhie__next:hover svg {
+  transform: translateX(4px);
+}
+
+.dark .nhie__next:not(:disabled)::after {
+  opacity: 0.55;
+}
+
+.dark .nhie__next:not(:disabled):is(:hover, :focus-visible)::after {
+  opacity: 1;
+}
+
+@keyframes nhie-prompt-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem) scale(0.97);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nhie-card__text {
+    animation: none !important;
+  }
+
+  .nhie__next svg {
+    transition: none;
+  }
+}
