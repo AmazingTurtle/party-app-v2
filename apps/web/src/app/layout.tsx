@@ -23,6 +23,7 @@ import '@/styles/games/kings-cup.css';
 import '@/styles/games/kings-cup-rule.css';
 import '@/styles/games/never-have-i-ever.css';
 import '@/styles/games/never-have-i-ever-mix.css';
+import '@/styles/games/never-have-i-ever-weights.css';
 import '@/styles/games/truth-or-dare.css';
 import '@/styles/games/wer-wuerde-eher.css';
 import '@/styles/theme-control.css';
@@ -85,8 +86,11 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
+  // `dark` is the fallback when the theme script cannot run. With JavaScript,
+  // next-themes replaces it with the stored choice or the system preference
+  // before the first paint.
   return (
-    <html lang="de" suppressHydrationWarning>
+    <html lang="de" className="dark" suppressHydrationWarning>
       <body
         className={`${inter.className} ${inter.variable} ${unbounded.variable} relative`}
       >

@@ -91,8 +91,8 @@ export default function NeverHaveIEverPage() {
               Weiter
               <ArrowRight aria-hidden="true" />
             </button>
+            <MixControls mix={mix} onApply={handleApplyMix} />
           </div>
-          <MixControls mix={mix} onApply={handleApplyMix} />
         </div>
       </GameStage>
     </>

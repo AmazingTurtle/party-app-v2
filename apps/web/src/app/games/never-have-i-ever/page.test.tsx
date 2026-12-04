@@ -1,4 +1,4 @@
-import { render, screen, within } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
 import { getCaseInsensitiveContentKey } from '@/games/random-pool/random-pool';
@@ -9,6 +9,21 @@ import NeverHaveIEverPage from './page';
 vi.mock('@/_components/route-tint/route-tint', () => ({
   RouteTint: () => null,
 }));
+
+// jsdom has no modal dialog support; mirror the open-attribute contract.
+Object.defineProperty(HTMLDialogElement.prototype, 'showModal', {
+  configurable: true,
+  value(this: HTMLDialogElement) {
+    this.setAttribute('open', '');
+  },
+});
+
+Object.defineProperty(HTMLDialogElement.prototype, 'close', {
+  configurable: true,
+  value(this: HTMLDialogElement) {
+    this.removeAttribute('open');
+  },
+});
 
 describe('Never Have I Ever', () => {
   it('publishes a populated deck per category with unique IDs and text', () => {
@@ -43,41 +58,59 @@ describe('Never Have I Ever', () => {
     expect(screen.getByRole('status').textContent).not.toBe(second);
   });
 
-  it('keeps adult cards off until confirmed, immediately removes them at zero, and resets consent on remount', async () => {
+  it('applies presets from the mix dialog at once, adult cards included, and removes them at zero', async () => {
     const random = vi.spyOn(Math, 'random').mockReturnValue(0);
     const user = userEvent.setup();
-    const view = render(<NeverHaveIEverPage />);
+    render(<NeverHaveIEverPage />);
     const card = screen.getByRole('status');
-    await user.click(screen.getByText('Mix anpassen'));
-    const adult = screen.getByRole('button', { name: 'Fucking naughty · 18+' });
+    expect(screen.queryByRole('dialog')).toBeNull();
 
+    let dialog = await openMix(user);
+    const adult = within(dialog).getByRole('button', {
+      name: 'Fucking naughty · 18+',
+    });
     await user.click(adult);
-    expect(within(card).getByText('Lame')).toBeVisible();
-    await user.click(screen.getByRole('button', { name: 'Abbrechen' }));
-    expect(adult).toHaveAttribute('aria-pressed', 'false');
+    expect(screen.queryByRole('dialog')).toBeNull();
+    expect(adult).toHaveAttribute('aria-pressed', 'true');
 
-    await user.click(adult);
-    await user.click(
-      screen.getByRole('button', { name: '18+ bestätigen und anwenden' }),
-    );
     random.mockReturnValue(0.99);
     await user.click(screen.getByRole('button', { name: 'Weiter' }));
     expect(within(card).getByText('Fucking naughty · 18+')).toBeVisible();
 
-    await user.click(screen.getByRole('button', { name: 'Lame' }));
+    dialog = await openMix(user);
+    await user.click(within(dialog).getByRole('button', { name: 'Lame' }));
     expect(within(card).getByText('Lame')).toBeVisible();
     expect(
       within(card).queryByText('Fucking naughty · 18+'),
     ).not.toBeInTheDocument();
-    view.unmount();
+  });
 
+  it('discards an unapplied slider draft when the dialog closes', async () => {
+    const user = userEvent.setup();
     render(<NeverHaveIEverPage />);
-    await user.click(screen.getByText('Mix anpassen'));
-    await user.click(
-      screen.getByRole('button', { name: 'Fucking naughty · 18+' }),
-    );
+
+    let dialog = await openMix(user);
+    fireEvent.change(within(dialog).getByRole('slider', { name: 'Lame' }), {
+      target: { value: '0' },
+    });
     expect(
-      screen.getByRole('button', { name: '18+ bestätigen und anwenden' }),
+      within(dialog).getByRole('button', { name: 'Mix anwenden' }),
+    ).toBeDisabled();
+    expect(
+      within(dialog).getByText('Wähle mindestens eine Kategorie.'),
     ).toBeVisible();
+
+    await user.click(within(dialog).getByRole('button', { name: 'Schließen' }));
+    expect(screen.queryByRole('dialog')).toBeNull();
+
+    dialog = await openMix(user);
+    expect(within(dialog).getByRole('slider', { name: 'Lame' })).toHaveValue(
+      '100',
+    );
   });
 });
+
+async function openMix(user: ReturnType<typeof userEvent.setup>) {
+  await user.click(screen.getByRole('button', { name: 'Mix anpassen' }));
+  return screen.getByRole('dialog', { name: 'Mix anpassen' });
+}

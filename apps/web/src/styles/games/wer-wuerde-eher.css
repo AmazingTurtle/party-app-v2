@@ -252,6 +252,54 @@
   }
 }
 
+/*
+ * Phones: the whole round must fit one screen. The how-to hint only shows on
+ * the start screen, the card and orb shrink, and the two actions share a row.
+ */
+@media (max-width: 39.999rem) {
+  .wwe {
+    gap: 0.875rem;
+  }
+
+  .wwe:not([data-phase='idle']) .wwe__hint {
+    display: none;
+  }
+
+  .wwe__hint {
+    font-size: 0.875rem;
+  }
+
+  .wwe-card {
+    min-height: clamp(9rem, 30dvh, 15rem);
+  }
+
+  .wwe-count {
+    min-width: 4.5rem;
+    height: 4.5rem;
+  }
+
+  .wwe-count__number {
+    font-size: 2.25rem;
+  }
+
+  .wwe__actions {
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+
+  .wwe__actions > .button {
+    min-width: 0;
+    flex: 1 1 0;
+    padding-inline: 0.5rem;
+    font-size: 0.875rem;
+  }
+
+  /* The labels carry the action; side by side there is no room for icons. */
+  .wwe__actions > .button svg {
+    display: none;
+  }
+}
+
 @media (min-width: 40rem) {
   .wwe-count {
     min-width: 7rem;

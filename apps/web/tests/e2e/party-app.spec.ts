@@ -45,24 +45,32 @@ test('supports the mix with keyboard controls on a narrow phone', async ({
   await page.goto('/games/never-have-i-ever');
   await expect(page.getByRole('status')).toContainText('Lame');
 
-  const mix = page.getByText('Mix anpassen', { exact: true });
-  await mix.focus();
+  const mixButton = page.getByRole('button', { name: 'Mix anpassen' });
+  const dialog = page.getByRole('dialog', { name: 'Mix anpassen' });
+  await mixButton.focus();
   await page.keyboard.press('Enter');
-  const lame = page.getByRole('slider', { name: 'Lame' });
+  await expect(dialog).toBeVisible();
+  const lame = dialog.getByRole('slider', { name: 'Lame' });
   await lame.focus();
   await page.keyboard.press('Home');
   await expect(
-    page.getByRole('button', { name: 'Mix anwenden' }),
+    dialog.getByRole('button', { name: 'Mix anwenden' }),
   ).toBeDisabled();
   await expect(
-    page.getByText('Wähle mindestens eine Kategorie.'),
+    dialog.getByText('Wähle mindestens eine Kategorie.'),
   ).toBeVisible();
-  await page.getByRole('button', { name: 'Fucking naughty · 18+' }).click();
-  await expect(
-    page.getByRole('button', { name: '18+ bestätigen und anwenden' }),
-  ).toBeVisible();
-  await page.getByRole('button', { name: 'Abbrechen' }).click();
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeHidden();
+  await expect(mixButton).toBeFocused();
+
+  await mixButton.click();
   await expect(lame).toHaveValue('100');
+  await dialog.getByRole('button', { name: 'Fucking naughty · 18+' }).click();
+  await expect(dialog).toBeHidden();
+  await mixButton.click();
+  await expect(lame).toHaveValue('55');
+  await dialog.getByRole('button', { name: 'Schließen' }).click();
+  await expect(dialog).toBeHidden();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(
     320,
   );
@@ -91,33 +99,27 @@ test('persists explicit themes and follows System color changes', async ({
   await page.goto('/');
 
   const root = page.locator('html');
-  const themeButton = page.getByRole('button', {
-    name: 'Farbschema ändern',
-  });
+  const themeButton = page.getByRole('button', { name: 'Dunkles Design' });
   await expect(root).toHaveClass('light');
-  await themeButton.click();
-  await expect(page.getByRole('button', { name: 'System' })).toHaveAttribute(
-    'aria-pressed',
-    'true',
-  );
-
-  await page.getByRole('button', { name: 'Dunkel' }).click();
-  await expect(root).toHaveClass('dark');
-
-  await page.reload();
-  await expect(root).toHaveClass('dark');
-
-  await themeButton.click();
-  await page.getByRole('button', { name: 'Hell' }).click();
-  await expect(root).toHaveClass('light');
+  await expect(themeButton).toHaveAttribute('aria-pressed', 'false');
 
   await page.emulateMedia({ colorScheme: 'dark' });
-  await themeButton.click();
-  await page.getByRole('button', { name: 'System' }).click();
   await expect(root).toHaveClass('dark');
+  await expect(themeButton).toHaveAttribute('aria-pressed', 'true');
+
+  await themeButton.click();
+  await expect(root).toHaveClass('light');
+  await expect(themeButton).toHaveAttribute('aria-pressed', 'false');
+
+  await page.reload();
+  await expect(root).toHaveClass('light');
 
   await page.emulateMedia({ colorScheme: 'light' });
-  await expect(root).toHaveClass('light');
+  await themeButton.click();
+  await expect(root).toHaveClass('dark');
+  await expect(
+    page.evaluate(() => window.localStorage.getItem('theme')),
+  ).resolves.toBe('dark');
 });
 
 test('renders legal content and unknown-game fallback routes', async ({

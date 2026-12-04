@@ -25,9 +25,12 @@ remains available as an explanatory page.
 
 ## Appearance
 
-The shared app shell offers System, light, and dark themes. System is the
-default and follows browser or operating-system color changes. An explicit
-choice persists in local browser storage.
+A single floating button switches between light and dark. Until the first
+switch, the page follows the browser or operating-system color preference,
+with dark as the fallback when no preference can be applied. A switch persists
+in local browser storage. The new theme is revealed as a fading circle that
+grows from the click point in about 300 ms; reduced-motion preferences and
+browsers without view transitions switch instantly.
 
 The visual identity is "Neon Nightclub". Dark is the signature theme: a deep
 violet night canvas with slowly drifting ambient light, glass surfaces, a
@@ -55,11 +58,13 @@ silently rewrite, deduplicate, normalize, or moderate published content.
 
 ## Quick Play
 
-Ich hab noch nie opens with the Lame deck. Mix anpassen offers presets and
-relative sliders for Lame, 16+, and Fucking naughty · 18+. A weight of zero
-excludes a category. The adult category requires group opt-in on each visit;
-settings and consent are not persisted. A category that runs out waits until
-the other enabled categories also run out.
+Ich hab noch nie opens with the Lame deck. Mix anpassen opens a modal with
+presets and relative sliders for Lame, 16+, and Fucking naughty · 18+. A
+preset applies at once; slider changes apply with Mix anwenden, and closing
+the modal otherwise discards them. A weight of zero excludes a category. All
+categories, including the adult one, apply without an extra confirmation.
+Settings are not persisted. A category that runs out waits until the other
+enabled categories also run out.
 
 5 Sekunden uses short prompts that call for three answers. In Wer würde eher?,
 one person reads a card aloud, then everyone points at their choice after a

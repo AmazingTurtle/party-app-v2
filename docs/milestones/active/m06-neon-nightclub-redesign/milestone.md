@@ -19,8 +19,15 @@ content catalog, mechanic, and offline behavior intact.
 ## Locked Decisions
 
 - Dark is the signature theme. Light remains a supported, fully legible
-  "daylight pop" variant of the same system. System/light/dark switching, its
-  storage key, and the bottom-right theme popover keep their behavior.
+  "daylight pop" variant of the same system.
+- Operator follow-up on 2026-12-04: the theme popover and its System option
+  are replaced by one bottom-right light/dark toggle. Without a stored choice
+  the system preference applies, with dark as the fallback. Switching reveals
+  the new theme as a fading circle growing from the click (about 300 ms) via
+  the View Transition API. The `theme` storage key is unchanged.
+- Operator follow-up on 2026-12-04: Mix anpassen becomes a modal dialog, and
+  the per-visit 18+ confirmation is removed. This supersedes the M05 locked
+  decision to confirm adult-group consent on each visit.
 - Each game keeps one accent identity, now a saturated neon hue with a second
   gradient stop and a glow token. Game color may tint the stage background and
   launcher card surfaces, not only icons and controls.

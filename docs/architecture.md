@@ -19,8 +19,12 @@ components; layouts, metadata, manifests, static fallback pages, and route
 coordination remain server-owned where possible.
 
 The app shell uses `next-themes` to apply a light or dark root class before
-hydration. The browser stores only the selected System, light, or dark
-preference. System mode follows live `prefers-color-scheme` changes. The root
+hydration. The server markup ships `dark` as the fallback class. Without a
+stored choice, the theme follows live `prefers-color-scheme` changes; the
+toggle stores an explicit light or dark choice. The toggle wraps the theme
+update in a view transition and commits it with `flushSync`, so the new root
+snapshot already carries the new class; it animates that snapshot's
+`clip-path` from the click point. The root
 `<html>` class belongs to the theme provider alone; `next/font` variables
 (Inter body, Unbounded display) live on `<body>`, where the font tokens
 resolve. Route transitions animate a dedicated tint token that colors the
@@ -64,8 +68,8 @@ the cycle boundary, and never mutates imported content. Separate browser
 adapters persist each prompt category and card game independently. The
 route-local Ich hab noch nie drawer picks a category by relative weight, then
 picks an unseen card uniformly within it. Its stable card IDs live in the
-catalog, and it reuses the versioned session-history adapter. Its draft mix
-and adult opt-in never leave the mounted game.
+catalog, and it reuses the versioned session-history adapter. Its mix lives
+in a native modal `<dialog>`; the draft mix never leaves the mounted game.
 
 ## Verification
 
