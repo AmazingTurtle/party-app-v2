@@ -67,6 +67,7 @@ test('matches the fixed Kings Cup mobile stage', async ({ page }) => {
       name: 'Nächste Karte ziehen. Aktuelle Karte: König Pik',
     }),
   ).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Hofnarr' })).toBeVisible();
   await waitForLocalFonts(page);
 
   await expect(page).toHaveScreenshot('kings-cup-mobile-dark.png', {

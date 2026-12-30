@@ -179,7 +179,7 @@ test('keeps the five-second game and its start control inside the viewport', asy
   ).toBe(true);
 });
 
-test('keeps the Kings Cup card and long rule inside a mobile stage', async ({
+test('keeps the Kings Cup card and Hofnarr rule inside a mobile stage', async ({
   page,
 }) => {
   await page.addInitScript(() => {
@@ -199,7 +199,7 @@ test('keeps the Kings Cup card and long rule inside a mobile stage', async ({
     name: 'Nächste Karte ziehen. Aktuelle Karte: König Pik',
   });
   await expect(kingCard).toBeVisible();
-  await expect(page.getByRole('heading', { name: "King's Cup" })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Hofnarr' })).toBeVisible();
   await expect(page.getByText('Karte antippen')).toBeVisible();
   const kingCardTop = (await kingCard.boundingBox())?.y;
   expect(firstCardTop).toBeDefined();
@@ -211,16 +211,27 @@ test('keeps the Kings Cup card and long rule inside a mobile stage', async ({
     ),
   ).toBe(true);
 
+  await kingCard.focus();
+  await page.keyboard.press('Enter');
+  await expect(kingCard).toHaveCount(0);
+});
+
+test('keeps long Kings Cup rules scrollable on mobile', async ({ page }) => {
+  await page.addInitScript(() => {
+    Math.random = () => 0.65;
+  });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/games/big-kings-cup');
+  await expect(
+    page.getByRole('heading', { name: 'Regel ausdenken' }),
+  ).toBeVisible();
+
   const ruleText = page.locator('.kings-rule p');
   expect(
     await ruleText.evaluate(
       (element) => element.scrollHeight > element.clientHeight,
     ),
   ).toBe(true);
-
-  await kingCard.focus();
-  await page.keyboard.press('Enter');
-  await expect(kingCard).toHaveCount(0);
 });
 
 test('publishes route-specific titles, canonicals, and no-index metadata', async ({
