@@ -70,12 +70,20 @@ export default function WerWuerdeEherPage() {
             Ab 3 Personen. Lest die Frage laut vor. Sobald „Jetzt zeigen!“
             erscheint, zeigt gleichzeitig auf die Person, die am besten passt.
           </p>
-          <div className="prompt-card wwe-card">
-            {round.phase === 'idle' ? (
+          {round.phase === 'idle' ? (
+            <button
+              type="button"
+              className="prompt-card wwe-card"
+              aria-label="Spiel starten"
+              disabled={draw === undefined}
+              onClick={handleNext}
+            >
               <span className="wwe-card__idle" aria-hidden="true">
                 <Pointer />
               </span>
-            ) : (
+            </button>
+          ) : (
+            <div className="prompt-card wwe-card">
               <h2
                 className="prompt-card__text wwe-card__text"
                 aria-live="polite"
@@ -84,8 +92,8 @@ export default function WerWuerdeEherPage() {
                   {round.prompt}
                 </span>
               </h2>
-            )}
-          </div>
+            </div>
+          )}
           <p className="wwe-count" role="status" aria-atomic="true">
             {round.phase === 'counting' ? (
               <span key={round.seconds} className="neon-text wwe-count__number">

@@ -76,11 +76,31 @@ test('supports the mix with keyboard controls on a narrow phone', async ({
   );
 });
 
+test('starts from the keyboard and keeps the countdown ripple circular', async ({
+  page,
+}) => {
+  await page.goto('/games/wer-wuerde-eher');
+  const startCard = page.getByRole('button', { name: 'Spiel starten' });
+  await expect(startCard).toBeEnabled();
+  await startCard.press('Enter');
+  await page.getByRole('button', { name: 'Abstimmen' }).click();
+
+  const number = page.getByRole('status').getByText('1', { exact: true });
+  const ring = await number.evaluate((element) => {
+    const style = getComputedStyle(element, '::after');
+    return { width: style.width, height: style.height, radius: style.borderRadius };
+  });
+  expect(ring.width).toBe(ring.height);
+  expect(ring.radius).toBe('50%');
+});
+
 test('starts, skips and votes on a group question', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   await page.getByRole('link', { name: /Wer würde eher/i }).click();
-  await page.getByRole('button', { name: 'Start', exact: true }).click();
+  await page
+    .getByRole('button', { name: 'Spiel starten' })
+    .click({ position: { x: 40, y: 40 } });
   const card = page.getByRole('heading', { level: 2 });
   const first = await card.textContent();
   await page.getByRole('button', { name: 'Überspringen' }).click();

@@ -60,10 +60,11 @@ describe('Wer würde eher?', () => {
     expect(status).toBeEmptyDOMElement();
   });
 
-  it('can skip to another card before voting', () => {
+  it('starts from the card and allows skipping before voting', () => {
     render(<WerWuerdeEherPage />);
 
-    clickButton('Start');
+    clickButton('Spiel starten');
+    expect(screen.queryByRole('button', { name: 'Spiel starten' })).toBeNull();
     const prompt = screen.getByRole('heading', { level: 2 }).textContent;
     clickButton('Überspringen');
 
